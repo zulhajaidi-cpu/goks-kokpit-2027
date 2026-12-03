@@ -119,6 +119,15 @@
   .brief li b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
   .brief .empty { color: #b0aa92; font-style: italic; }
   .muted { color: var(--muted); }
+  .dlive { margin-top: 22px; } .dlive .dh { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; } .dlive .dh h2 { margin: 0; }
+  .dlive .chips { margin: 0; }
+  .dgrid { columns: 4 190px; column-gap: 12px; margin-top: 14px; }
+  .di { display: block; break-inside: avoid; margin-bottom: 12px; border: var(--line); border-radius: 14px; overflow: hidden; background: #fff; color: inherit; text-decoration: none; }
+  .di img { width: 100%; display: block; background: #eee; min-height: 80px; } .di div { padding: 7px 9px 9px; font-size: 12px; line-height: 1.35; } .di .pill { font-size: 10.5px; margin-bottom: 4px; }
+  .di:hover { box-shadow: 0 4px 0 var(--ink); transform: translateY(-2px); transition: .15s; }
+  .dthemes { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; margin-top: 14px; }
+  .dthemes .card { padding: 14px; } .dthemes .ex { display: flex; gap: 5px; margin: 8px 0; } .dthemes .ex img { width: 48px; height: 48px; object-fit: cover; border-radius: 8px; border: 1px solid #ddd; }
+  .dsc { float: right; min-width: 38px; height: 38px; border-radius: 50%; border: var(--line); display: grid; place-items: center; font-weight: 800; font-size: 13px; }
   .drop { display: flex; gap: 10px; align-items: center; justify-content: center; border: 1.5px dashed #9a9aa6; border-radius: 14px; padding: 14px; font-size: 13px; cursor: pointer; background: #fff; margin: 0; font-weight: 400; }
   .drop.over { background: var(--lime); border-color: var(--ink); }
   .refs { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; } .refs:empty { display: none; }
@@ -307,7 +316,7 @@
 
     <!-- ===== RADAR TREN ===== -->
     <section class="view" id="v-radar">
-      <div class="between"><div><h1>Radar tren visual</h1><p class="sub">Dirangkum AI tiap Senin dari Pinterest Trends, Behance, dan laporan tren Adobe & Canva.</p></div><span class="pill vi">Minggu 49 · 2026</span></div>
+      <div class="between"><div><h1>Radar tren visual</h1><p class="sub">Tiap Senin: karya terbaru dari Behance, Pinterest, Dribbble & blog desain, plus laporan tren Adobe & Canva.</p></div><span class="pill vi">Minggu 49 · 2026</span></div>
       <div class="trends">
         <div class="card"><span class="pill ok">▲ naik</span><h2 style="margin-top:8px">Local Flavor</h2><p class="sub" style="margin:0">Rasa Indonesia yang membumi: motif, warna pasar, tipografi tangan.</p>
           <div class="mood">
@@ -344,6 +353,7 @@
           <button class="btn lime" data-toast="Moodboard 'Tipografi Besar' dibuat">Jadikan moodboard</button></div>
       </div>
       <div class="fit"><img src="../assets/ikon/robot.webp" alt=""><div><b>Cocok untuk GODA minggu ini:</b> kolase + tipografi besar untuk KV 12.12. Pinterest Predicts 2027 rilis 10 Desember, aku rangkum begitu keluar.</div><button class="btn lime" style="margin-left:auto" data-toast="Saran dikirim ke brief KV 12.12">Pakai di KV 12.12</button></div>
+      <div class="card dlive" id="dlive"></div>
     </section>
 
     <!-- ===== BANK ASET ===== -->
@@ -445,6 +455,26 @@ function brief() {
   else { w.className = 'warn okk'; w.innerHTML = `✓ Brief lengkap dan siap masuk antrean · ${outs.length} output. PIC: <b>${pic}</b> ${pic === 'Raihan' ? '(beban 80%, deadline bisa mundur)' : '(beban 60%, paling longgar)'}${outs.length > 4 ? '. Output banyak, AI menyarankan deadline +1 hari.' : '.'}`; }
 }
 renderJenis();
+
+/* ---- radar desain live: data/radar-desain.json (RSS Behance, Pinterest, Dribbble, blog · tiap Senin 06.30 WIB) ---- */
+let DR = null, drSrc = 'Semua', drAll = false;
+function renderDR() {
+  const el = $('#dlive');
+  if (!DR) { el.innerHTML = '<div class="dh"><h2>Inspirasi minggu ini</h2><span class="pill">belum ada data</span></div><p class="sub">Tiap Senin pukul 06.30 WIB, Radar menarik karya terbaru dari Behance, Pinterest, Dribbble, dan blog desain (gratis lewat RSS).</p>'; return; }
+  const when = new Date(DR.updatedAt).toLocaleString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const srcs = ['Semua', ...new Set(DR.items.map((i) => i.src))];
+  const list = DR.items.filter((i) => drSrc === 'Semua' || i.src === drSrc), shown = drAll ? list : list.slice(0, 24), byId = Object.fromEntries(DR.items.map((i) => [i.id, i]));
+  const img = (u) => `<img src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('.di')?.remove(); this.remove()">`;
+  el.innerHTML = `<div class="dh"><div><h2>Inspirasi minggu ini</h2><span class="sub" style="font-size:12.5px">diperbarui ${when} · ${DR.sources.filter((x) => x.n).map((x) => esc(x.name)).join(', ')}</span></div>
+      <div class="chips" id="dsrc">${srcs.map((x) => `<button data-ds="${esc(x)}" class="${x === drSrc ? 'on' : ''}">${esc(x)} ${x === 'Semua' ? DR.items.length : DR.items.filter((i) => i.src === x).length}</button>`).join('')}</div></div>
+    ${DR.themes?.length ? `<div class="dthemes">${DR.themes.map((t) => `<div class="card"><span class="dsc" style="background:${t.score >= 70 ? 'var(--lime)' : '#fff'}">${t.score}</span><b>${esc(t.name)}</b><p class="sub" style="margin:4px 0 0;font-size:12.5px">${esc(t.what)}</p>
+        <div class="ex">${t.examples.map((id) => byId[id] ? `<a href="${esc(byId[id].url)}" target="_blank" rel="noopener"><img src="${esc(byId[id].img)}" alt="" referrerpolicy="no-referrer"></a>` : '').join('')}</div>${t.angle ? `<div style="font-size:12.5px"><b>✦ Angle GODA:</b> ${esc(t.angle)}</div>` : ''}</div>`).join('')}</div>`
+      : '<p class="sub" style="font-size:12.5px;margin:10px 0 0">Ringkasan tema visual oleh AI (dengan skor cocok GODA) aktif setelah secret GEMINI_API_KEY dipasang. Klik gambar untuk membuka karya aslinya.</p>'}
+    <div class="dgrid">${shown.map((i) => `<a class="di" href="${esc(i.url)}" target="_blank" rel="noopener">${img(i.img)}<div><span class="pill">${esc(i.from)}</span><br>${esc(i.title)}</div></a>`).join('')}</div>
+    ${list.length > shown.length ? `<button class="btn ghost" id="dmore">Tampilkan semua (${list.length})</button>` : ''}`;
+}
+$('#dlive').addEventListener('click', (e) => { const b = e.target.closest('[data-ds]'); if (b) { drSrc = b.dataset.ds; drAll = false; renderDR(); } if (e.target.id === 'dmore') { drAll = true; renderDR(); } });
+fetch('../data/radar-desain.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => { if (d?.items?.length) DR = d; renderDR(); });
 
 /* ---- referensi: upload gambar/PDF atau tempel link (simulasi: disimpan di browser saja, tidak dikirim ke server) ---- */
 const REFS = [];

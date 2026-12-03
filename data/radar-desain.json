@@ -1,0 +1,783 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-03T05:00:02.112Z",
+ "ai": false,
+ "sources": [
+  {
+   "name": "Behance · proyek pilihan",
+   "src": "Behance",
+   "n": 12
+  },
+  {
+   "name": "Dribbble",
+   "src": "Dribbble",
+   "n": 12
+  },
+  {
+   "name": "Behance di Pinterest",
+   "src": "Pinterest",
+   "n": 12
+  },
+  {
+   "name": "Creative Bloq",
+   "src": "Pinterest",
+   "n": 12
+  },
+  {
+   "name": "Abduzeedo",
+   "src": "Blog",
+   "n": 12
+  },
+  {
+   "name": "Designboom",
+   "src": "Blog",
+   "n": 10
+  },
+  {
+   "name": "Creative Boom",
+   "src": "Blog",
+   "n": 12
+  }
+ ],
+ "themes": [],
+ "items": [
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Crushgrind",
+   "url": "https://www.behance.net/gallery/259141381/Crushgrind",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/db668d259141381.Y3JvcCwxMTc4LDkyMiwxMjUsMA.png",
+   "date": "2026-12-03T01:00:06.000Z",
+   "id": "d0"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "my most played request.",
+   "url": "https://www.pinterest.com/pin/565342559498878783/",
+   "img": "https://i.pinimg.com/564x/cb/59/b8/cb59b845c16c4f2d5c709040222b6989.jpg",
+   "date": "2026-12-03T04:57:28.000Z",
+   "id": "d1"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229925/",
+   "img": "https://i.pinimg.com/564x/44/62/f0/4462f045258c6a1a7ae6ec216302ec17.jpg",
+   "date": "2026-12-02T19:01:43.000Z",
+   "id": "d2"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Our artist has been testing out the new iPad mini (A20 Pro) model and listed 5 things they love about it so far. Would. you buy one? And wha",
+   "url": "https://www.pinterest.com/pin/130252614219400584/",
+   "img": "https://i.pinimg.com/564x/3c/df/51/3cdf515cbf69c0e85158baed325f57e6.jpg",
+   "date": "2026-12-02T22:34:03.000Z",
+   "id": "d3"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Paul Lacour’s Radial Dial Web Design for Any Given Moment",
+   "url": "https://abduzeedo.com/paul-lacours-radial-dial-web-design-any-given-moment/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_any-given-moment-hover-states.jpg",
+   "date": "2026-12-02T22:10:02.000Z",
+   "id": "d4"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "how design studios host image-heavy portfolios and large client files without slowdowns",
+   "url": "https://www.designboom.com/readers/design-studios-image-heavy-portfolios-large-client-files-without-slowdowns-bluevps/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/bluevps-design-studios-portfolios-client-files-slowdowns-designboom-700-500x400-22b08q85r746.jpg",
+   "date": "2026-12-03T02:45:05.000Z",
+   "id": "d5"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "How Art&Graft made clinical AI feel human",
+   "url": "https://www.creativeboom.com/news/how-artgraft-made-clinical-ai-feel-human/",
+   "img": "https://media.creativeboom.com/e52eaceb-ef19-4e0e-8db3-b36e801e30d4/conversions/e64ddd04c11b4d6e66dceabd4dc81dd620b0d82c-medium.webp",
+   "date": "2026-12-02T07:15:00.000Z",
+   "id": "d6"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Red Skin",
+   "url": "https://www.behance.net/gallery/259309607/Red-Skin",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/f31770259309607.Y3JvcCw1MTcsNDA0LDQzMCwyNDE.jpg",
+   "date": "2026-12-02T21:00:05.000Z",
+   "id": "d7"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "with actual heartbeats and all🫀",
+   "url": "https://www.pinterest.com/pin/565342559498874656/",
+   "img": "https://i.pinimg.com/564x/77/3c/8d/773c8d7f69b15a7d962ddf488494dd20.jpg",
+   "date": "2026-12-02T14:15:07.000Z",
+   "id": "d8"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229924/",
+   "img": "https://i.pinimg.com/564x/1c/a1/61/1ca161b79066f30be0a3d4973f79b841.jpg",
+   "date": "2026-12-02T19:00:47.000Z",
+   "id": "d9"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "We're not sure if the Dune Part 3 x KFC campaign is a match made in heaven or the most ridiculously contrived brand-movie collab yet. KFC is",
+   "url": "https://www.pinterest.com/pin/130252614219399746/",
+   "img": "https://i.pinimg.com/564x/8c/3d/fd/8c3dfd4f12e46488c3426ade5ff66305.jpg",
+   "date": "2026-12-02T17:00:12.000Z",
+   "id": "d10"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Branding: The Little Bohemian, a 1959 Motel Reimagined",
+   "url": "https://abduzeedo.com/branding-little-bohemian-1959-motel-reimagined/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_little-bohemian-little-bohemian_3.jpg",
+   "date": "2026-12-02T21:31:40.000Z",
+   "id": "d11"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "PLP Architecture’s maritime-inspired facade shapes NYK’s new tokyo headquarters",
+   "url": "https://www.designboom.com/architecture/plp-architectures-maritime-inspired-facade-shapes-nyks-new-tokyo-headquarters/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/plp-architecture-nyk-tokyo-headquarters-designboom-700-1-500x400-22b08q85r506.jpg",
+   "date": "2026-12-02T19:10:39.000Z",
+   "id": "d12"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Wade and Leta want you to climb, spin and play with their sculptures",
+   "url": "https://www.creativeboom.com/inspiration/wade-and-leta-want-you-to-climb-spin-and-play-with-their-sculptures/",
+   "img": "https://media.creativeboom.com/9d00013d-39c5-46f0-bbe1-7341e03e4be0/conversions/c792fa205609fd60b96bd86f511b64ef0a41114f-medium.webp",
+   "date": "2026-12-02T07:00:00.000Z",
+   "id": "d13"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "The Light Between The Trees, Pt. VI",
+   "url": "https://www.behance.net/gallery/259056709/The-Light-Between-The-Trees-Pt-VI",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/510bb2259056709.Y3JvcCwxOTE3LDE1MDAsMTQyLDA.jpg",
+   "date": "2026-12-02T17:00:05.000Z",
+   "id": "d14"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "how are you btw? ❤️‍🩹",
+   "url": "https://www.pinterest.com/pin/565342559498868084/",
+   "img": "https://i.pinimg.com/564x/9e/bd/3d/9ebd3ddbbc9c56f0a25e3188b021d6a9.jpg",
+   "date": "2026-12-01T14:15:18.000Z",
+   "id": "d15"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229923/",
+   "img": "https://i.pinimg.com/564x/a5/a2/bd/a5a2bdf492e2fe57d3ee7f0f445f8b40.jpg",
+   "date": "2026-12-02T19:00:42.000Z",
+   "id": "d16"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Rayman Legends in 3D? I had my doubts, but Ubisoft surprised me. My review: The hand-drawn original is hard to beat, but this new dimension ",
+   "url": "https://www.pinterest.com/pin/130252614219399176/",
+   "img": "https://i.pinimg.com/564x/48/d9/14/48d914fc7f72d50c2712ed60be9cf8bd.jpg",
+   "date": "2026-12-02T11:00:07.000Z",
+   "id": "d17"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Inside Mucho’s 30th-Anniversary Brand Identity for MACBA",
+   "url": "https://abduzeedo.com/inside-muchos-30th-anniversary-brand-identity-macba/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_macba-mucho.jpg",
+   "date": "2026-12-02T19:06:08.000Z",
+   "id": "d18"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "electric blue punctuates ale estudio’s madrid apartment with two equal bedrooms",
+   "url": "https://www.designboom.com/architecture/ale-estudio-casa-ricardos-madrid-apartment-twin-bedrooms/",
+   "img": "https://www.designboom.com/wp-content/dbsub/467890/2026-11-11/casa-ricardos-700-6af445e83b1a8-500x400-22b08q85r352.jpg",
+   "date": "2026-12-02T14:56:39.000Z",
+   "id": "d19"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Livia Falcaru on turning heartbreak, August sunsets and dark days into colourful illustrations",
+   "url": "https://www.creativeboom.com/inspiration/livia-falcaru-on-turning-heartbreak-august-sunsets-and-everyday-oddities-into-colourful-illustrations/",
+   "img": "https://media.creativeboom.com/23333eb2-2c59-49f4-ba5f-741b5dcd6e31/conversions/c5a5389a8dc9cbf0d82b802c3142d081e98b8861-medium.webp",
+   "date": "2026-12-02T06:30:00.000Z",
+   "id": "d20"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Swatch - Abstract Notion - Illustration Series",
+   "url": "https://www.behance.net/gallery/259010545/Swatch-Abstract-Notion-Illustration-Series",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/3e734d259010545.Y3JvcCwxNjE2LDEyNjQsMCww.png",
+   "date": "2026-12-02T13:00:06.000Z",
+   "id": "d21"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Designers wanted! 🙌 Apply on Dribbble. 🏀",
+   "url": "https://www.pinterest.com/pin/565342559498842588/",
+   "img": "https://i.pinimg.com/564x/8e/a9/a8/8ea9a89a0ae1314cfc3b113c231e7b9e.jpg",
+   "date": "2026-11-27T14:15:06.000Z",
+   "id": "d22"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229922/",
+   "img": "https://i.pinimg.com/564x/43/18/74/431874feda7efc41734eab69f479a84e.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d23"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "I've been testing 2.85mm TPU with fidget toys using the Bambu Lab H3C and it's sooo satisfying 🤩 #3dprinting #TPU #squishy #squishies #Bamb",
+   "url": "https://www.pinterest.com/pin/130252614219399077/",
+   "img": "https://i.pinimg.com/564x/de/44/7e/de447e5965e667950d9648bf136bf83c.jpg",
+   "date": "2026-12-02T08:59:08.000Z",
+   "id": "d24"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Bimmi Brand Identity: Inside Bedow's Typewriter Packaging",
+   "url": "https://abduzeedo.com/bimmi-brand-identity-inside-bedows-typewriter-packaging/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_84.jpg",
+   "date": "2026-12-02T18:20:40.000Z",
+   "id": "d25"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "objects of common interest dots miami streets with floating sculptures and moving marble",
+   "url": "https://www.designboom.com/design/objects-of-common-interest-dots-miami-streets-with-floating-sculptures-and-moving-marble/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/objects-of-common-interest-miami-design-district-art-week-designboom-700-500x400-22b08q85r508.jpg",
+   "date": "2026-12-02T12:43:41.000Z",
+   "id": "d26"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Ever feel like objects are staring back at you? Well, Janne Marie Dauer’s paintings bring them to life",
+   "url": "https://www.creativeboom.com/inspiration/ever-feel-like-objects-are-staring-back-at-you-well-janne-marie-dauers-paintings-bring-them-to-life/",
+   "img": "https://media.creativeboom.com/45e6eefe-bc78-4c07-b974-83d2b0ba8ac1/conversions/c08bfaf23adf432b574407373e6f67ea27ba92ae-medium.webp",
+   "date": "2026-12-02T06:15:00.000Z",
+   "id": "d27"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "?????????????????",
+   "url": "https://www.behance.net/gallery/259220399/_",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/a70fdb259220399.Y3JvcCwzNzUxLDI5MzMsMCwxMTIz.jpg",
+   "date": "2026-12-02T09:00:06.000Z",
+   "id": "d28"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Do what you love AND invoice accordingly 💸 Get hired on Dribbble 🏀",
+   "url": "https://www.pinterest.com/pin/565342559498822622/",
+   "img": "https://i.pinimg.com/564x/b3/a1/a2/b3a1a2e180e31788c5da74611b8abf9d.jpg",
+   "date": "2026-11-24T14:15:10.000Z",
+   "id": "d29"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229921/",
+   "img": "https://i.pinimg.com/564x/88/bc/37/88bc379c4c5b4e34700708844934712a.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d30"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "I just discovered that cross-legged chairs designed for people with ADHD exist, and I can't stop thinking about them. Would you find this ki",
+   "url": "https://www.pinterest.com/pin/130252614219399073/",
+   "img": "https://i.pinimg.com/564x/2d/9d/b4/2d9db4d556242ca610e2373151e0485a.jpg",
+   "date": "2026-12-02T08:40:54.000Z",
+   "id": "d31"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Smart Insulin Pen: Reductionist Industrial Design by BLOND",
+   "url": "https://abduzeedo.com/smart-insulin-pen-reductionist-industrial-design-blond/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_smart-insulin-pen-design-blond.jpg",
+   "date": "2026-12-02T14:05:22.000Z",
+   "id": "d32"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "who gets to move freely through the city?",
+   "url": "https://www.designboom.com/architecture/freely-city-urban-mobility-right/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/freely-city-urban-mobility-right-designboom-700-500x400-22b08q85r172.jpg",
+   "date": "2026-12-02T11:50:31.000Z",
+   "id": "d33"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Pantone names Aqua Splash its Colour of the Year for 2027, and colour is officially back",
+   "url": "https://www.creativeboom.com/news/pantones-colour-of-the-year-for-2027/",
+   "img": "https://media.creativeboom.com/e3cb9282-314c-4ee2-a12c-604e0f88ff45/conversions/a5bc605b165bd15bd13c9d1cc97814ac99a2d25b-medium.webp",
+   "date": "2026-12-01T10:45:00.000Z",
+   "id": "d34"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Raising Moxy",
+   "url": "https://www.behance.net/gallery/258275661/Raising-Moxy",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/997716258275661.Y3JvcCwxOTk5LDE1NjQsMCwyMTc.png",
+   "date": "2026-12-02T05:00:06.000Z",
+   "id": "d35"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Save this one 🇯🇵🇰🇷🇨🇳 The East Asian Graphics Archive brings together posters, packaging and more from Japan, Korea, China and beyond. ",
+   "url": "https://www.pinterest.com/pin/565342559498815476/",
+   "img": "https://i.pinimg.com/564x/d3/74/c5/d374c5ee55434043075999eeff64b356.jpg",
+   "date": "2026-11-23T14:18:27.000Z",
+   "id": "d36"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229920/",
+   "img": "https://i.pinimg.com/564x/fa/68/2a/fa682aa5d38c7be26abd577ed58ffa6b.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d37"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "I just discovered that cross-legged chairs designed for people with ADHD exist, and I can't stop thinking about them. Would you find this ki",
+   "url": "https://www.pinterest.com/pin/130252614219397603/",
+   "img": "https://i.pinimg.com/564x/30/7a/92/307a92c1af19921ed9aaf2a22bf6bc80.jpg",
+   "date": "2026-12-01T19:00:19.000Z",
+   "id": "d38"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Flamengo Brand Identity: Ana Couto's Sportainment System",
+   "url": "https://abduzeedo.com/flamengo-brand-identity-ana-coutos-sportainment-system/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_83.jpg",
+   "date": "2026-12-02T04:35:44.000Z",
+   "id": "d39"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "wind chimes, bone conduction robots and dozens more installations headline DESIGNART TOKYO",
+   "url": "https://www.designboom.com/design/designart-tokyo-2026/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/designart-tokyo-2026-designboom-700-03-500x400-22b08q85r676.jpg",
+   "date": "2026-12-02T11:00:27.000Z",
+   "id": "d40"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Traditional illustrator Gaia Alari loses control of her pencils and pastels to create uniquely intimate artwork",
+   "url": "https://www.creativeboom.com/inspiration/traditional-illustrator-gaia-alari-loses-control-of-her-pencils-and-pastels-to-create-uniquely-intimate-artwork/",
+   "img": "https://media.creativeboom.com/3e3847f6-d30b-409a-9350-7dce7942159b/conversions/6cef633b0ed811daf1171ef05e235e3db6ebc5ef-medium.webp",
+   "date": "2026-12-01T07:00:00.000Z",
+   "id": "d41"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Printine",
+   "url": "https://www.behance.net/gallery/257623753/Printine",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/98562d257623753.Y3JvcCwzOTcxLDMxMDYsMCwzMTI2.jpg",
+   "date": "2026-12-02T01:00:05.000Z",
+   "id": "d42"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Your next paid project could be right here. 🏀",
+   "url": "https://www.pinterest.com/pin/565342559498794933/",
+   "img": "https://i.pinimg.com/564x/03/75/7d/03757debc9b6b0fe51a26c92996eff81.jpg",
+   "date": "2026-11-20T14:15:06.000Z",
+   "id": "d43"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229919/",
+   "img": "https://i.pinimg.com/564x/62/2f/a5/622fa5119aad11be50b2bca21348cd8f.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d44"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Cyber Monday is over, but you can still save big with these cool retro speakers before Christmas.",
+   "url": "https://www.pinterest.com/pin/130252614219396557/",
+   "img": "https://i.pinimg.com/564x/a3/ee/7b/a3ee7b867e2296dc79f975033ea51ceb.jpg",
+   "date": "2026-12-01T10:12:49.000Z",
+   "id": "d45"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Together’s Visual Identity for Sphere Decodes Tax Law",
+   "url": "https://abduzeedo.com/togethers-visual-identity-sphere-decodes-tax-law/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_together-centres-sphere-s-identity-idea-decoding-brand-identity.jpg",
+   "date": "2026-12-02T04:05:52.000Z",
+   "id": "d46"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "a swimming pool of oversized pills fills Cj hendry’s pharmacy in miami design district",
+   "url": "https://www.designboom.com/art/swimming-pool-oversized-pills-beads-cj-hendry-pharmacy-miami-design-district/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/cj-hendry-pastel-pharmacy-miami-art-week-designboom-700-500x400-22b08q85r488.jpg",
+   "date": "2026-12-02T10:44:09.000Z",
+   "id": "d47"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "How Among Equals brought contraception into the 21st century with a campaign made by women",
+   "url": "https://www.creativeboom.com/news/how-among-equals-brought-contraception-into-the-21st-century-with-a-campaign-made-by-women/",
+   "img": "https://media.creativeboom.com/6ed140bd-8c55-407a-b41c-5d3a8c7cb557/conversions/27ae62a6c96e55375fca0f617869530096a73a08-medium.webp",
+   "date": "2026-12-01T06:45:00.000Z",
+   "id": "d48"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Illustrations Collection IV",
+   "url": "https://www.behance.net/gallery/256558029/Illustrations-Collection-IV",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/b81f0b256558029.Y3JvcCwyNTAwLDE5NTUsMCwyNA.png",
+   "date": "2026-12-01T21:00:05.000Z",
+   "id": "d49"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "happy final_final. release day! 💵🚗🏃",
+   "url": "https://www.pinterest.com/pin/565342559498788341/",
+   "img": "https://i.pinimg.com/564x/58/0d/00/580d0039cec8021417129e05394e635b.jpg",
+   "date": "2026-11-19T17:45:15.000Z",
+   "id": "d50"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229918/",
+   "img": "https://i.pinimg.com/564x/4c/43/63/4c436343f6871700bc10cf62f5a229d6.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d51"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Has DreamWorks Animation made a pig's ear of its most famous franchise? A new teaser for Shrek 5 reveals new looks for characters such as th",
+   "url": "https://www.pinterest.com/pin/130252614219395224/",
+   "img": "https://i.pinimg.com/564x/d4/46/cd/d446cd93ebbcb287edf78d7411215c2a.jpg",
+   "date": "2026-11-30T20:00:13.000Z",
+   "id": "d52"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Packaging: 5MAN Brand Identity by Snask",
+   "url": "https://abduzeedo.com/packaging-5man-brand-identity-snask/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_82.jpg",
+   "date": "2026-12-02T00:35:48.000Z",
+   "id": "d53"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "designboom listens: six n. five traces the flow of matter through music",
+   "url": "https://www.designboom.com/design/designboom-listens-sixnfive-ezequiel-pini-flow-matter-music/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/designboom-listens-sixnfive-ezequiel-pini-flow-matter-music-700-500x400-22b08q85r156.jpg",
+   "date": "2026-12-02T10:25:44.000Z",
+   "id": "d54"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "This Backstreet Boys ad is the silliest thing I’ve seen all year - and fans will love it",
+   "url": "https://www.creativeboom.com/news/this-backstreet-boys-ad-is-the-silliest-thing-ive-seen-all-year-and-their-fans-will-love-it/",
+   "img": "https://media.creativeboom.com/7829e23b-9268-4bb2-af05-170fde5e5063/conversions/3f4a406b46efead4e3fb5e4812d0a20730a77aac-medium.webp",
+   "date": "2026-12-01T06:30:00.000Z",
+   "id": "d55"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Observations | Autumn & Winter",
+   "url": "https://www.behance.net/gallery/259202913/Observations-Autumn-Winter",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/127c17259202913.Y3JvcCwxMTkyLDkzMywxMDMsMA.jpg",
+   "date": "2026-12-01T10:01:45.000Z",
+   "id": "d56"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "A few rabbit holes for you to jump into. 🐇🏀 feat: Collective The Branded Agency MAVRK Studio Afternow",
+   "url": "https://www.pinterest.com/pin/565342559498787182/",
+   "img": "https://i.pinimg.com/564x/67/fd/1a/67fd1a710f5f10d39c259d00b6898bc6.jpg",
+   "date": "2026-11-19T14:15:05.000Z",
+   "id": "d57"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "On today’s menu: a fresh take on plant-based branding. 🍊 Hilan Diener brings Vegetè to life with expressive colors, bold typography and a p",
+   "url": "https://www.pinterest.com/pin/59883870041229917/",
+   "img": "https://i.pinimg.com/564x/0d/b6/e4/0db6e499804e1d6796cd3eff7d89c3a6.jpg",
+   "date": "2026-12-02T19:00:01.000Z",
+   "id": "d58"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "The Switch 2 Sports Resort bundle now comes with Zelda Ocarina of Time, Lego Batman, Hogwarts and Hot Wheels for free!",
+   "url": "https://www.pinterest.com/pin/130252614219391837/",
+   "img": "https://i.pinimg.com/564x/72/1b/ed/721bed2872780ec383a7ddbb1e359b30.jpg",
+   "date": "2026-11-29T09:17:11.000Z",
+   "id": "d59"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Graphic Design: PostNord Svenska Innovationer Stamps by Bedow",
+   "url": "https://abduzeedo.com/graphic-design-postnord-svenska-innovationer-stamps-bedow/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_postnord-svenska-innovationer-postage-stamps-www-bedow-se.jpg",
+   "date": "2026-12-01T22:05:03.000Z",
+   "id": "d60"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "SICIS turns pools into architectural signature using mosaic, glass and light",
+   "url": "https://www.designboom.com/design/sicis-pools-art-architectural-signature/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/01-Villa-Privata-Piscina-Petroleum-copia-1-500x400-22b08q85r225.jpeg",
+   "date": "2026-12-02T09:50:19.000Z",
+   "id": "d61"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Why is a Swedish pharmacy chain turning human pee into vitamin gummies?",
+   "url": "https://www.creativeboom.com/news/why-is-a-swedish-pharmacy-chain-turning-human-pee-into-vitamin-gummies/",
+   "img": "https://media.creativeboom.com/5ca70f35-460b-4ee9-821c-98708a4a9b9f/conversions/8f6cc9dd07bbce6bab7ca790ee151daf67a0a629-medium.webp",
+   "date": "2026-12-01T06:15:00.000Z",
+   "id": "d62"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Maschmanns Identity",
+   "url": "https://www.behance.net/gallery/251850063/Maschmanns-Identity",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/59202f251850063.Y3JvcCwyNTg4LDIwMjQsMTg1LDU3.png",
+   "date": "2026-12-01T06:00:05.000Z",
+   "id": "d63"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "People making things move 💗",
+   "url": "https://www.pinterest.com/pin/565342559498780131/",
+   "img": "https://i.pinimg.com/564x/6c/e9/c9/6ce9c9182f090c4dcea63d64e9b684b4.jpg",
+   "date": "2026-11-18T14:16:27.000Z",
+   "id": "d64"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Winter essentials on a whole new scale. 🏔️ In his conceptual advertising campaign, Jahirul Islam uses Adobe Photoshop to take winter gear b",
+   "url": "https://www.pinterest.com/pin/59883870041227898/",
+   "img": "https://i.pinimg.com/564x/9f/f5/3a/9ff53af15a4f5b5923cdd297a04932ff.jpg",
+   "date": "2026-12-01T22:35:59.000Z",
+   "id": "d65"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "We're talking audiophile, hi-res quality sound here people.",
+   "url": "https://www.pinterest.com/pin/130252614219389688/",
+   "img": "https://i.pinimg.com/564x/f1/25/86/f12586ccb6d3aee83f42fa3647cc35be.jpg",
+   "date": "2026-11-28T13:14:59.000Z",
+   "id": "d66"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Color Design: Pantone’s 2027 Aqua Splash Makes Waves",
+   "url": "https://abduzeedo.com/color-design-pantones-2027-aqua-splash-makes-waves/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_pantone-color-of-the-year-2027-aqua-splash.jpg",
+   "date": "2026-12-01T20:36:50.000Z",
+   "id": "d67"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "herzog & de meuron’s memphis art museum opens on the mississippi riverfront",
+   "url": "https://www.designboom.com/architecture/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/herzogdemeuron-memphis-art-museum-mississippi-riverfront-olin-archimania-designboom-700-500x400-22b08q85r668.jpg",
+   "date": "2026-12-02T09:01:40.000Z",
+   "id": "d68"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Creative jobs are changing faster than students can train for them, says D&AD",
+   "url": "https://www.creativeboom.com/insight/creative-jobs-are-changing-faster-than-students-can-train-for-them-says-dad/",
+   "img": "https://media.creativeboom.com/aa4e7bec-ed8b-46b2-9713-ce4b2c6b8395/conversions/6f7e0f59ee3063e6ee29249aa74d99e8da8ee256-medium.webp",
+   "date": "2026-11-30T13:00:00.000Z",
+   "id": "d69"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Winter",
+   "url": "https://www.behance.net/gallery/259165591/Winter",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/9b784b259165591.Y3JvcCw5MjUsNzIzLDI5NywxNjI.jpg",
+   "date": "2026-12-01T02:00:06.000Z",
+   "id": "d70"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "xoxo",
+   "url": "https://www.pinterest.com/pin/565342559498772911/",
+   "img": "https://i.pinimg.com/564x/da/47/39/da4739c135c17999065b600877742457.jpg",
+   "date": "2026-11-17T14:15:10.000Z",
+   "id": "d71"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Winter essentials on a whole new scale. 🏔️ In his conceptual advertising campaign, Jahirul Islam uses Adobe Photoshop to take winter gear b",
+   "url": "https://www.pinterest.com/pin/59883870041227897/",
+   "img": "https://i.pinimg.com/564x/75/66/d4/7566d47ef157a321f7dd01e65558f3ff.jpg",
+   "date": "2026-12-01T22:35:59.000Z",
+   "id": "d72"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Here's how to get it.",
+   "url": "https://www.pinterest.com/pin/130252614219388562/",
+   "img": "https://i.pinimg.com/564x/5e/3b/39/5e3b39477cce0ba6583c3c1c19d3a8e7.jpg",
+   "date": "2026-11-27T22:00:06.000Z",
+   "id": "d73"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "How NB Studio Reimagined the London Sinfonietta Brand Identity",
+   "url": "https://abduzeedo.com/how-nb-studio-reimagined-london-sinfonietta-brand-identity/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_81.jpg",
+   "date": "2026-12-01T20:17:44.000Z",
+   "id": "d74"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Handsome Frank’s new website puts faces to the work – and pines for the fun of Flash",
+   "url": "https://www.creativeboom.com/news/new-handsome-frank-website/",
+   "img": "https://media.creativeboom.com/90cd042b-a10c-4524-bc87-d39cd008494d/conversions/21922b3872f93677f9c3c9a25c990a8aed55abf1-medium.webp",
+   "date": "2026-11-30T07:00:00.000Z",
+   "id": "d75"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Hotel Plaza Athénée - Menus & tableware design",
+   "url": "https://www.behance.net/gallery/257452755/Hotel-Plaza-Athne-Menus-tableware-design",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/2bac33257452755.Y3JvcCwzMTU0LDI0NjcsNDIxLDkz.jpg",
+   "date": "2026-11-30T22:00:30.000Z",
+   "id": "d76"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Need this 🧱",
+   "url": "https://www.pinterest.com/pin/565342559498766100/",
+   "img": "https://i.pinimg.com/564x/e5/de/15/e5de1568f1f83889bed2a732c13b1453.jpg",
+   "date": "2026-11-16T14:15:15.000Z",
+   "id": "d77"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Winter essentials on a whole new scale. 🏔️ In his conceptual advertising campaign, Jahirul Islam uses Adobe Photoshop to take winter gear b",
+   "url": "https://www.pinterest.com/pin/59883870041227896/",
+   "img": "https://i.pinimg.com/564x/ef/47/49/ef474921190b2f8912e3972561aabfa4.jpg",
+   "date": "2026-12-01T22:35:59.000Z",
+   "id": "d78"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "This beautiful headphone dongle comes with 10-band PEQ and costs under $90 | Creative Bloq",
+   "url": "https://www.pinterest.com/pin/130252614219387640/",
+   "img": "https://i.pinimg.com/564x/ed/47/04/ed47042a72bd0b524a70fb1cf2e7dabd.jpg",
+   "date": "2026-11-27T15:44:09.000Z",
+   "id": "d79"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Vast Space: Orbital Habitation Brand Identity by Manual",
+   "url": "https://abduzeedo.com/vast-space-orbital-habitation-brand-identity-manual/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_vast-space-manual.jpg",
+   "date": "2026-12-01T19:06:41.000Z",
+   "id": "d80"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Rosemaund, a single-malt brand backed by Guy Ritchie, leans into a landmark year for English whisky",
+   "url": "https://www.creativeboom.com/news/rosemaund-a-single-malt-brand-backed-by-guy-ritchie-leans-into-a-landmark-year-for-english-whisky/",
+   "img": "https://media.creativeboom.com/8c748c86-ae3b-45aa-9164-d3fc3e3a4227/conversions/b9abc92b5d61fe7908e9df9aef6215caf6ddd143-medium.webp",
+   "date": "2026-11-30T06:45:00.000Z",
+   "id": "d81"
+  }
+ ]
+}
