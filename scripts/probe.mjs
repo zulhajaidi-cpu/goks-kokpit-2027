@@ -7,5 +7,5 @@ async function run(id, input) {
   try { const j = JSON.parse(t); console.log(`items: ${Array.isArray(j) ? j.length : 'bukan array'}`); console.log(JSON.stringify(Array.isArray(j) ? j.slice(0, 3) : j).slice(0, 2000)); }
   catch { console.log(t.slice(0, 800)); }
 }
-await run('eunit~tiktok-trends-scraper', { trendTypes: ['sounds'], regions: ['ID'], period: 7, maxItems: 8, soundChartType: 'breakout' });
-await run('memo23~tiktok-trends-scraper', { trendTypes: ['sound'], countries: ['ID'], periods: ['7'], maxResults: 8 });
+await run('eunit~tiktok-trends-scraper', { trendTypes: ['sounds'], regions: ['ID'], period: '7', maxItems: 8, soundChartType: 'breakout' });
+await run('eunit~tiktok-trends-scraper', { trendTypes: ['sounds'], regions: ['ID'], period: '7', maxItems: 8, soundChartType: 'popular' });
