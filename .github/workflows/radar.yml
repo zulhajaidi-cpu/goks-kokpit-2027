@@ -1,8 +1,8 @@
-name: Radar Tren harian
+name: Radar Tren mingguan
 
 on:
   schedule:
-    - cron: '0 23 * * 0,3'   # Min & Rab 23.00 UTC = Senin & Kamis 06.00 WIB (hemat kredit gratis Apify)
+    - cron: '0 23 * * 0'   # Minggu 23.00 UTC = Senin 06.00 WIB (±$0,45 per tarikan, hemat kredit gratis Apify $5)
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Tarik tren format TikTok Indonesia (Apify + Gemini)
+      - name: Tarik tren per format TikTok Indonesia (Apify + Gemini)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
