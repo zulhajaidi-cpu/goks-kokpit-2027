@@ -193,15 +193,12 @@
   .beat { border-radius: 18px; padding: 12px; font-size: 13px; } .beat b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
   .empty-series { border: 1.4px dashed #ccc; border-radius: 26px; padding: 40px; text-align: center; color: var(--muted); }
 
-  /* performa & kol */
+  /* performa */
   td .th { width: 46px; height: 62px; border-radius: 12px; background: center/cover; display: inline-block; vertical-align: middle; margin-right: 10px; }
   .lib { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
   .lib .card { background: #F4F8FC; border-color: #dbe8f5; }
   .rule { display: flex; align-items: center; gap: 14px; background: linear-gradient(90deg, var(--sky2), var(--lime)); border-radius: 24px; padding: 18px 22px; margin-top: 14px; font-size: 15px; }
   .rule b { font-size: 22px; font-weight: 600; }
-  .kol { display: grid; grid-template-columns: 54px 1.4fr 1fr 1fr 1fr auto; gap: 14px; align-items: center; padding: 12px 16px; border: 1px solid #e6e6e6; border-radius: 22px; margin-top: 10px; font-size: 13.5px; }
-  .kol .av { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 18px; }
-  .kol.best { border: var(--line); background: #FBFDF6; }
 
   .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(30px); background: var(--ink); color: #fff; padding: 11px 20px; border-radius: 99px; font-weight: 600; font-size: 13.5px; opacity: 0; transition: all .3s; z-index: 60; }
   .toast.on { opacity: 1; transform: translateX(-50%); }
@@ -215,7 +212,7 @@
     <span class="sim">Simulasi · data contoh</span>
     <div class="tabs" id="tabs">
       <button class="on" data-v="beranda">Beranda</button><button data-v="radar">Radar Tren</button><button data-v="plan">Konten Plan</button>
-      <button data-v="produksi">Jadwal Produksi</button><button data-v="series">Series</button><button data-v="performa">Performa</button><button data-v="kol">KOL</button>
+      <button data-v="produksi">Jadwal Produksi</button><button data-v="series">Series</button><button data-v="performa">Performa</button>
     </div>
     <div class="me"><img src="../assets/people/felin.webp" alt="">Felin</div>
   </div>
@@ -332,13 +329,6 @@
       <div class="card"><span class="chip p">Series</span><h4 style="margin:10px 0 4px;font-size:17px;font-weight:600">Karakter + roasting</h4><p class="muted" style="margin:0;font-size:13.5px">Format Bokem: share rate 2× rata-rata akun. Layak 2× seminggu.</p></div>
     </div>
   </section>
-
-  <!-- ===== KOL ===== -->
-  <section class="view" id="v-kol">
-    <div class="rule"><b>1 / minggu</b><span>Maksimal 1 konten KOL di-collab ke @godaindonesia. Sisanya tayang sebagai UGC di akun KOL + kode affiliate.</span></div>
-    <div class="sec" style="margin-top:28px"><h2 class="h2">Kandidat <span class="f">minggu ini</span></h2><span class="chip">nama akun = contoh</span></div>
-    <div id="kols"></div>
-  </section>
 </div>
 <p class="foot">Simulasi UI · data contoh · bagian dari GOKS Workdesk · <a href="../">kembali ke daftar kokpit</a></p>
 <div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
@@ -371,7 +361,6 @@ document.addEventListener('click', (e) => {
   const n = e.target.closest('#tabs button'); if (n) return show(n.dataset.v);
   const t = e.target.closest('[data-toast]'); if (t) return toast(t.dataset.toast);
   const g = e.target.closest('[data-go]'); if (g) return show(g.dataset.go);
-  const p = e.target.closest('[data-pick]'); if (p) { $$('.kol').forEach((k) => k.classList.remove('best')); p.closest('.kol').classList.add('best'); toast('Dipilih untuk collab minggu ini'); }
 });
 document.querySelector('.wave i').innerHTML = Array.from({ length: 34 }, (_, i) => `<s style="height:${6 + Math.round(Math.abs(Math.sin(i * 1.7)) * 16)}px"></s>`).join('');
 
@@ -484,7 +473,7 @@ function seed() {
    [7, 'Cara ngecas aman di rumah', 'problem', 'TikTok', 'chandra', 'Naskah'], [9, 'Gocha: mitos vs fakta baterai', 'edukasi', 'TikTok', 'chandra', 'Ide'],
    [10, 'POV pertama kali ke kantor naik GODA', 'entertain', 'TikTok', 'felin', 'Ide'], [12, 'Kampanye 12.12', 'promo', 'Instagram', 'shafa', 'Naskah'],
    [12, 'Live 12.12', 'event', 'TikTok', 'felin', 'Terjadwal'], [14, 'Parkir motor di mal, ribet nggak?', 'problem', 'TikTok', 'rizky', 'Ide'],
-   [17, 'Collab KOL minggu ini', 'entertain', 'Instagram', 'chandra', 'Ide'], [19, 'Reels sinematik 007 Sky', 'promo', 'Instagram', 'felin', 'Ide'],
+   [17, 'Usulan ide KOL ke Branding', 'entertain', 'Instagram', 'chandra', 'Ide'], [19, 'Reels sinematik 007 Sky', 'promo', 'Instagram', 'felin', 'Ide'],
    [21, 'Gocha: rawat motor listrik musim hujan', 'edukasi', 'TikTok', 'chandra', 'Ide'], [23, 'Hari Ibu: antar anak sekolah', 'problem', 'Instagram', 'shafa', 'Ide'],
    [26, 'Natal & libur di jalan', 'entertain', 'TikTok', 'rizky', 'Ide'], [30, 'Rekap 2026 GODA', 'event', 'Instagram', 'shafa', 'Ide'], [31, 'Countdown 2027', 'promo', 'Instagram', 'felin', 'Ide']]
     .forEach(([d, ...r]) => add(`2026-12-${String(d).padStart(2, '0')}`, ...r));
@@ -624,13 +613,6 @@ const PERF = [
   ['Gocha: 3 alasan sepeda listrik buat kampus', 'edukasi', 'TikTok', '58 rb', '52%', '2,2%', '22', 's12', 0], ['Video produk 007 Sky (ala TVC)', 'promo', 'Instagram', '41 rb', '48%', '1,9%', '37', 's07', 0],
   ['Cara ngecas aman di rumah', 'problem', 'TikTok', '36 rb', '57%', '2,8%', '18', 's04', 0], ['Rekap 11.11 GODA', 'event', 'Instagram', '33 rb', '39%', '0,9%', '9', 's09', 0]];
 $('#perf').innerHTML = PERF.map(([t, pl, p, v, r, s, k, img, w]) => `<tr><td><span class="th" style="background-image:url(../assets/art/${img}.webp)"></span>${t}</td><td>${plChip(pl)}</td><td>${p}</td><td><b>${v}</b></td><td>${r}</td><td>${s}</td><td>${k}</td><td>${w ? '<span class="chip l">✦ pola pemenang</span>' : ''}</td></tr>`).join('');
-
-/* ---------- kol ---------- */
-const KOLS = [['@komuter.santai', 'Komuter Jakarta', '312 rb', '6,8%', 'Problem Solving', 1], ['@mamah.antarjemput', 'Ibu & keluarga', '128 rb', '5,1%', 'Problem Solving', 0], ['@anak.kampus.irit', 'Mahasiswa', '205 rb', '4,2%', 'Entertain', 0], ['@ojol.cerita', 'Ojol', '96 rb', '3,9%', 'Edukasi', 0]];
-$('#kols').innerHTML = KOLS.map(([h, n, v, er, p, best], i) => `<div class="kol ${best ? 'best' : ''}"><div class="av" style="background:${['var(--lime)', '#FBE0EC', 'var(--sky2)', '#FFE6D2'][i]}">${h[1].toUpperCase()}</div>
-  <div><b style="font-weight:600">${h}</b><div class="muted" style="font-size:12.5px">${n}</div></div><div><span class="muted" style="font-size:12px">Views</span><br><b>${v}</b></div><div><span class="muted" style="font-size:12px">Engagement</span><br><b>${er}</b></div>
-  <div><span class="muted" style="font-size:12px">Cocok pilar</span><br>${p}</div><div>${best ? '<span class="chip l">✦ terbaik minggu ini</span> ' : ''}<button class="btn ${best ? 'dark' : ''}" data-pick>Pilih untuk collab</button></div></div>`).join('') +
-  '<p class="muted" style="font-size:12.5px;margin:12px 6px">Yang tidak dipilih tetap tayang sebagai UGC di akun KOL masing-masing + kode affiliate.</p>';
 
 renderPlan(); renderPipe();
 </script>
