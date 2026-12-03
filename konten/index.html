@@ -113,6 +113,18 @@
   .lvid span { position: absolute; left: 7px; right: 7px; bottom: 7px; z-index: 2; color: #fff; font-size: 11px; line-height: 1.3; }
   .lvid b { position: absolute; left: 7px; top: 7px; z-index: 2; background: rgba(255,255,255,.92); border-radius: 99px; font-size: 10.5px; padding: 1px 7px; }
   .chip.gr { background: #F1F1F1; color: #888; }
+  .fgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .fmt { background: #fff; border: 1px solid #e6e6e6; border-radius: 22px; padding: 14px; min-width: 0; } .fmt.unsafe { opacity: .55; }
+  .fh { display: flex; gap: 10px; align-items: center; } .fh img { width: 46px; height: 46px; border-radius: 12px; object-fit: cover; background: #eee; flex: none; }
+  .ft { flex: 1; min-width: 0; } .ft b { display: block; font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ft span { font-size: 12px; }
+  .fh .play { border: var(--line); background: #fff; border-radius: 50%; width: 32px; height: 32px; font-size: 11px; flex: none; }
+  .fscore { min-width: 44px; height: 44px; border-radius: 50%; border: 1.4px solid var(--ink); display: grid; place-items: center; font-weight: 600; font-size: 16px; flex: none; }
+  .fchips { display: flex; gap: 5px; flex-wrap: wrap; margin: 10px 0 6px; } .fwhat { font-size: 13px; margin: 4px 0 0; color: #333; }
+  .fmt .angle { margin: 8px 0 0; }
+  .fvids { display: flex; gap: 6px; margin-top: 10px; } .fv { position: relative; width: 62px; aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; background: linear-gradient(160deg, #2F5F93, #121212); cursor: pointer; flex: none; }
+  .fv img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .fv b { position: absolute; left: 4px; bottom: 4px; background: rgba(255,255,255,.92); border-radius: 99px; font-size: 9.5px; padding: 0 5px; }
+  .tog { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; font-weight: 600; }
+  .hangle { grid-column: 1 / -1; font-size: 12.5px; margin: -2px 0 4px 40px; color: #2F5F93; }
   .lempty { font-size: 13.5px; line-height: 1.6; } .lempty code { background: #fff; border: 1px solid #e3e3e3; border-radius: 6px; padding: 0 5px; font-size: 12.5px; }
 
   /* konten plan */
@@ -403,37 +415,60 @@ const HOOKS = (x) => [`POV: pertama kali ${x}`, `Ternyata ${x} itu semudah ini`,
 function genHooks() { $('#hooks').innerHTML = HOOKS($('#topic').value.trim() || 'naik motor listrik').map((h) => `<div class="hk"><span>${esc(h)}</span><button data-toast="Hook disimpan ke draf naskah">Pakai</button></div>`).join(''); }
 $('#gen').addEventListener('click', () => { genHooks(); toast('10 hook dibuat · pilih & tulis ulang'); }); genHooks();
 
-/* ---------- radar live: data/radar.json dari Apify (GitHub Actions tiap 06.00 WIB) ---------- */
+/* ---------- radar live v2: tren FORMAT dari data/radar.json (Apify + Gemini, Senin & Kamis 06.00 WIB) ---------- */
 const fmtN = (n) => n == null ? '—' : n >= 1e9 ? (n / 1e9).toFixed(1).replace('.', ',') + ' M' : n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' jt' : n >= 1e3 ? Math.round(n / 1e3) + ' rb' : String(n);
-let LIVE = null, liveTab = 'hashtags', audio = null;
 const TREND_ID = { rising: ['naik', 'l'], peaking: ['puncak', 'o'], steady: ['stabil', ''], declining: ['turun', 'gr'] };
 function trendChip(h) {
   const [label, cls] = TREND_ID[h.trend] || [h.trend || '', ''];
   const m = h.momentum != null ? ` ${h.momentum > 0 ? '+' : ''}${Math.round(h.momentum)}%` : '';
-  return label || m ? `<span class="chip ${cls}">${esc(label)}${m}</span>` : '<span></span>';
+  return label || m ? `<span class="chip ${cls}">${esc(label)}${m}</span>` : '';
+}
+let LIVE = null, liveTab = 'formats', onlyFit = true, audio = null;
+const sinceLabel = (iso) => iso ? new Date(iso).toLocaleDateString('id-ID', { weekday: 'long' }) : '';
+function fmtCard(f) {
+  const ai = f.ai, unsafe = ai && ai.safe === false;
+  const score = ai && ai.score != null ? `<span class="fscore" style="background:${ai.score >= 70 ? 'var(--lime)' : ai.score >= 40 ? 'var(--sky2)' : '#f1f1f1'}">${ai.score}</span>` : '';
+  return `<div class="fmt ${unsafe ? 'unsafe' : ''}">
+    <div class="fh"><img src="${esc(f.cover)}" alt="" onerror="this.style.visibility='hidden'"><div class="ft"><b>${esc(f.name)}</b><span class="muted">${esc(f.author)}</span></div>
+      ${f.play ? `<button class="play" data-audio="${esc(f.play)}" title="Dengar suara">▶</button>` : ''}${score}</div>
+    <div class="fchips">${ai?.format ? `<span class="chip p">${esc(ai.format)}</span>` : ''}${f.videoCount != null ? `<span class="chip b">${fmtN(f.videoCount)} video pakai suara ini</span>` : ''}
+      ${f.growth ? `<span class="chip l">+${fmtN(f.growth)} sejak ${sinceLabel(f.growthSince)}</span>` : ''}${f.commercial ? '<span class="chip">komersial</span>' : '<span class="chip o">non-komersial</span>'}${unsafe ? '<span class="chip gr">sensitif · lewati</span>' : ''}</div>
+    ${ai?.what ? `<p class="fwhat">${esc(ai.what)}</p>` : ''}
+    ${ai?.angle && !unsafe ? `<div class="angle">✦ <b>Angle GODA:</b> ${esc(ai.angle)}</div>` : ''}
+    ${f.videos?.length ? `<div class="fvids">${f.videos.slice(0, 4).map((v) => `<div class="fv" data-play="${esc(v.url)}"><img src="${esc(v.cover)}" alt="" onerror="this.remove()"><b>${fmtN(v.views)}</b></div>`).join('')}<span class="muted" style="font-size:11.5px;align-self:end">contoh video minggu ini</span></div>`
+      : f.example ? `<button class="btn sm" data-play="${esc(f.example)}">▶ Contoh video</button>` : ''}
+    ${unsafe ? '' : `<button class="btn sm dark" data-fmt="${esc(f.id)}" style="margin-top:10px">Jadikan konten</button>`}</div>`;
 }
 function renderLive() {
   const el = $('#live');
-  if (!LIVE) { el.innerHTML = `<div class="lh"><b>Live dari TikTok Indonesia</b><span class="chip">belum ada data</span></div>
-    <div class="lempty">Radar live mengambil hashtag, suara, dan video yang sedang naik di TikTok Creative Center (Indonesia) lewat Apify, tiap pagi pukul 06.00 WIB.<br>
-    Data pertama muncul setelah token Apify dipasang sebagai secret <code>APIFY_TOKEN</code> di repo dan workflow <code>Radar Tren harian</code> dijalankan. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
+  if (!LIVE) { el.innerHTML = `<div class="lh"><b>Tren yang lagi banyak dibuat orang</b><span class="chip">belum ada data</span></div>
+    <div class="lempty">Radar mengambil suara dan hashtag yang sedang ramai dipakai di TikTok Indonesia lewat Apify, tiap Senin & Kamis pukul 06.00 WIB. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
   const when = new Date(LIVE.updatedAt).toLocaleString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
-  const tabs = [['hashtags', `Hashtag (${LIVE.hashtags.length})`], ['sounds', `Suara (${LIVE.sounds.length})`], ['videos', `Video (${LIVE.videos.length})`]];
-  let body = '';
-  if (liveTab === 'hashtags') body = `<div class="lrows">${LIVE.hashtags.map((h) => `<div class="lrow"><span class="rk">${h.rank ?? ''}</span><a href="${esc(h.url || 'https://www.tiktok.com/tag/' + h.name)}" target="_blank" rel="noopener">#${esc(h.name)}</a>
-      <span class="muted" style="font-size:12px">${fmtN(h.views)} views</span>${trendChip(h)}</div>`).join('')}</div>`;
-  if (liveTab === 'sounds') body = `<div class="lrows">${LIVE.sounds.map((x, i) => `<div class="lrow"><span class="rk">${x.rank ?? i + 1}</span><div style="display:flex;gap:9px;align-items:center;min-width:0"><img src="${esc(x.cover)}" alt="" onerror="this.style.visibility='hidden'"><div style="min-width:0"><b style="font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(x.name)}</b><span class="muted" style="font-size:12px">${esc(x.author)}</span></div></div>
-      ${x.commercial ? '<span class="chip">komersial</span>' : '<span class="chip o">non-komersial</span>'}${x.play ? `<button class="play" data-audio="${esc(x.play)}">▶</button>` : '<span></span>'}</div>`).join('')}</div>
-      <p class="muted" style="font-size:12px;margin:10px 4px 0">Untuk akun bisnis, pilih suara berlabel komersial supaya aman hak cipta.</p>`;
-  if (liveTab === 'videos') body = LIVE.videos.length ? `<div class="lvids">${LIVE.videos.slice(0, 16).map((v) => `<div class="lvid" data-play="${esc(v.url)}"><img src="${esc(v.cover)}" alt="" onerror="this.remove()"><b>${fmtN(v.views)}</b><span>${esc(v.title || '@' + String(v.author || '').replace(/^@/, ''))}</span></div>`).join('')}</div>` : '<p class="muted">Belum ada video. Video diambil tiap Senin & Kamis.</p>';
-  el.innerHTML = `<div class="lh"><div><b><span class="dotlive"></span>Live dari TikTok Indonesia</b> <span class="muted" style="font-size:12.5px">· diperbarui ${when} · 7 hari terakhir</span></div>
-    <div class="seg" id="liveSeg">${tabs.map(([k, n]) => `<button data-lt="${k}" class="${k === liveTab ? 'on' : ''}">${n}</button>`).join('')}</div></div>${body}`;
+  const formats = (LIVE.formats || []).slice(), hasAi = !!LIVE.ai;
+  let list = formats;
+  if (hasAi && onlyFit) list = formats.filter((f) => f.ai && f.ai.safe !== false && (f.ai.score ?? 0) >= 40);
+  list.sort((x, y) => hasAi ? ((y.ai?.score ?? -1) - (x.ai?.score ?? -1)) : ((y.growth ?? -1) - (x.growth ?? -1)) || ((y.videoCount ?? 0) - (x.videoCount ?? 0)) || (x.rank - y.rank));
+  const tags = (LIVE.hashtags || []).filter((h) => h.trend === 'rising' || h.trend === 'peaking').sort((x, y) => (y.momentum ?? 0) - (x.momentum ?? 0));
+  const tabs = [['formats', `Tren format (${formats.length})`], ['hashtags', `Hashtag naik (${tags.length})`]];
+  let body;
+  if (liveTab === 'formats') body = !formats.length ? '<p class="muted">Data tren format muncul setelah tarikan berikutnya.</p>' : list.length ? `<div class="fgrid">${list.map(fmtCard).join('')}</div>`
+    : `<p class="muted">Belum ada tren yang cocok untuk GODA minggu ini. Matikan filter "Cocok GODA saja" untuk melihat semua.</p>`;
+  else body = tags.length ? `<div class="lrows">${tags.map((h) => `<div class="lrow"><span class="rk">${h.rank ?? ''}</span><a href="${esc(h.url || 'https://www.tiktok.com/tag/' + h.name)}" target="_blank" rel="noopener">#${esc(h.name)}</a>
+      <span class="muted" style="font-size:12px">${fmtN(h.posts)} video · ${fmtN(h.views)} views</span>${trendChip(h)}</div>${h.ai?.relevant && h.ai.angle ? `<div class="hangle">✦ ${esc(h.ai.angle)}</div>` : ''}`).join('')}</div>`
+    : '<p class="muted">Tidak ada hashtag yang sedang naik di tarikan ini.</p>';
+  el.innerHTML = `<div class="lh"><div><b><span class="dotlive"></span>Tren yang lagi banyak dibuat orang</b> <span class="muted" style="font-size:12.5px">· TikTok Indonesia · diperbarui ${when}${hasAi ? ' · dinilai AI' : ''}</span></div>
+    <div style="display:flex;gap:8px;align-items:center">${hasAi && liveTab === 'formats' ? `<label class="tog"><input type="checkbox" id="onlyFit" ${onlyFit ? 'checked' : ''}> Cocok GODA saja</label>` : ''}
+    <div class="seg" id="liveSeg">${tabs.map(([k, n]) => `<button data-lt="${k}" class="${k === liveTab ? 'on' : ''}">${n}</button>`).join('')}</div></div></div>
+    ${hasAi ? '' : '<p class="muted" style="font-size:12.5px;margin:0 4px 10px">Penilaian AI (jenis format, cocok GODA, angle) aktif setelah secret GEMINI_API_KEY dipasang.</p>'}${body}`;
 }
 document.addEventListener('click', (e) => {
   const lt = e.target.closest('[data-lt]'); if (lt) { liveTab = lt.dataset.lt; renderLive(); return; }
+  const fm = e.target.closest('[data-fmt]'); if (fm) { const f = LIVE.formats.find((x) => x.id === fm.dataset.fmt);
+    openForm({ judul: `Ikut tren: ${f.ai?.format ? f.ai.format + ' · ' : ''}${f.name}`, pilar: 'entertain', platform: 'TikTok', tanggal: '2026-12-05', status: 'Ide', catatan: [f.ai?.what, f.ai?.angle && 'Angle GODA: ' + f.ai.angle, 'Suara: ' + f.name].filter(Boolean).join('\n') }); return; }
   const au = e.target.closest('[data-audio]'); if (au) { if (audio && audio.src === au.dataset.audio && !audio.paused) { audio.pause(); au.textContent = '▶'; return; } if (audio) audio.pause(); $$('[data-audio]').forEach((b) => (b.textContent = '▶')); audio = new Audio(au.dataset.audio); audio.play().catch(() => toast('Suara tidak bisa diputar di sini')); au.textContent = '❚❚'; }
 });
-fetch('../data/radar.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => { if (d && (d.hashtags || []).length) LIVE = d; renderLive(); });
+document.addEventListener('change', (e) => { if (e.target.id === 'onlyFit') { onlyFit = e.target.checked; renderLive(); } });
+fetch('../data/radar.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((d) => { if (d && ((d.formats || []).length || (d.hashtags || []).length)) LIVE = d; renderLive(); });
 
 /* ---------- konten plan (bisa diisi tim, tersimpan di browser) ---------- */
 const PEOPLE = ['felin', 'rizky', 'chandra', 'shafa'], NAME = { felin: 'Felin', rizky: 'Rizky', chandra: 'Chandra', shafa: 'Shafa' };

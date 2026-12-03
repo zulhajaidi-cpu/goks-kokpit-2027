@@ -2,13 +2,8 @@ name: Radar Tren harian
 
 on:
   schedule:
-    - cron: '0 23 * * *'   # 23.00 UTC = 06.00 WIB
+    - cron: '0 23 * * 0,3'   # Min & Rab 23.00 UTC = Senin & Kamis 06.00 WIB (hemat kredit gratis Apify)
   workflow_dispatch:
-    inputs:
-      force_video:
-        description: 'Ambil video juga hari ini'
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -21,10 +16,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Tarik tren TikTok Indonesia dari Apify
+      - name: Tarik tren format TikTok Indonesia (Apify + Gemini)
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          FORCE_VIDEO: ${{ inputs.force_video && '1' || '' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node scripts/radar.mjs
       - name: Simpan data/radar.json
         run: |
