@@ -1,11 +1,14 @@
-// Diagnosa actor lagu tren: tampilkan jumlah & contoh item mentah. Jalan lewat workflow "Probe actor" (manual).
+// Diagnosa: apakah video dari hashtag tren bisa dikelompokkan per suara (banyak kreator pakai suara sama = tren partisipasi).
 const TOKEN = process.env.APIFY_TOKEN;
-async function run(id, input) {
-  const r = await fetch(`https://api.apify.com/v2/acts/${id}/run-sync-get-dataset-items?timeout=240&clean=true`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${TOKEN}` }, body: JSON.stringify(input) });
-  const t = await r.text();
-  console.log(`\n=== ${id} ${JSON.stringify(input)} → HTTP ${r.status}`);
-  try { const j = JSON.parse(t); console.log(`items: ${Array.isArray(j) ? j.length : 'bukan array'}`); console.log(JSON.stringify(Array.isArray(j) ? j.slice(0, 3) : j).slice(0, 2000)); }
-  catch { console.log(t.slice(0, 800)); }
-}
-await run('eunit~tiktok-trends-scraper', { trendTypes: ['sounds'], regions: ['ID'], period: '7', maxItems: 8, soundChartType: 'breakout' });
-await run('eunit~tiktok-trends-scraper', { trendTypes: ['sounds'], regions: ['ID'], period: '7', maxItems: 8, soundChartType: 'popular' });
+const r = await fetch('https://api.apify.com/v2/acts/clockworks~tiktok-hashtag-scraper/run-sync-get-dataset-items?timeout=280&clean=true', { method: 'POST',
+  headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${TOKEN}` }, body: JSON.stringify({ hashtags: ['trendterbaru', 'jogetviral', 'trendtiktok'], resultsPerPage: 30 }) });
+const items = await r.json();
+console.log('HTTP', r.status, 'items', Array.isArray(items) ? items.length : JSON.stringify(items).slice(0, 500));
+if (!Array.isArray(items)) process.exit(0);
+console.log('keys', Object.keys(items[0] || {}).join(','), '\nmusicMeta', JSON.stringify(items[0]?.musicMeta).slice(0, 400));
+const age = items.map((v) => (Date.now() - new Date(v.createTimeISO).getTime()) / 864e5);
+console.log('umur hari: <7', age.filter((a) => a < 7).length, '<30', age.filter((a) => a < 30).length, '<90', age.filter((a) => a < 90).length);
+const g = {};
+for (const v of items) { const m = v.musicMeta || {}; const k = m.musicId; if (!k) continue; (g[k] ||= { name: m.musicName, author: m.musicAuthor, orig: m.musicOriginal, a: new Set(), n: 0 }); g[k].a.add(v.authorMeta?.name); g[k].n++; }
+Object.values(g).sort((x, y) => y.a.size - x.a.size).slice(0, 15).forEach((x) => console.log(x.a.size, 'kreator |', x.name, '|', x.author, '| orig', x.orig));
+items.slice(0, 6).forEach((v) => console.log('-', v.createTimeISO, v.playCount, (v.text || '').slice(0, 80)));
