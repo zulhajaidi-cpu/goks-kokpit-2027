@@ -104,12 +104,21 @@
   input, select, textarea { width: 100%; font: inherit; font-size: 13.5px; border: var(--line); border-radius: 12px; padding: 9px 12px; background: #fff; }
   textarea { min-height: 96px; resize: vertical; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .jn { display: flex; flex-wrap: wrap; gap: 6px; }
+  .jn button, .uk button { border: 1.3px solid #c9c9d1; background: #fff; border-radius: 99px; padding: 5px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+  .jn button.on { background: var(--ink); color: #fff; border-color: var(--ink); } .jn button.on::before { content: '✓ '; }
+  .uk { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 8px; align-items: start; padding: 9px 0; border-bottom: 1px dashed #d8d8de; }
+  .uk > b { font-size: 12.5px; padding-top: 5px; } .uk > div { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+  .uk button { padding: 4px 10px; font-size: 12px; } .uk button.on { background: var(--lime); border-color: var(--ink); }
+  .uk .fix { font-size: 12px; font-weight: 600; color: var(--muted); padding-top: 4px; } .uk input { width: 150px; padding: 5px 10px; font-size: 12.5px; border-radius: 99px; }
+  #f-ukuran:not(:empty) { margin-top: 8px; border-top: 1px dashed #d8d8de; }
   .brief { background: #FFFDF3; position: relative; }
   .brief ol { padding-left: 0; list-style: none; margin: 8px 0 0; counter-reset: b; }
   .brief li { counter-increment: b; display: grid; grid-template-columns: 30px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #d6d1b8; font-size: 13.5px; }
   .brief li::before { content: counter(b); width: 26px; height: 26px; border-radius: 8px; background: var(--lime); border: 1.2px solid #111; display: grid; place-items: center; font-weight: 800; font-size: 12px; }
   .brief li b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
   .brief .empty { color: #b0aa92; font-style: italic; }
+  .muted { color: var(--muted); }
   .warn { margin-top: 12px; background: #FFE1D6; border: 1.2px solid #FFB89E; color: #8a2f10; border-radius: 12px; padding: 9px 12px; font-size: 12.5px; font-weight: 600; }
   .warn.okk { background: #EAF7C2; border-color: #C6E33F; color: #3f500c; }
   .kanban { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
@@ -254,10 +263,11 @@
           <h2>Form request</h2>
           <div class="two"><div><label>Nama peminta</label><input id="f-nama" value="Dimas"></div>
             <div><label>Divisi</label><select id="f-div"><option>Sales</option><option>Marketing</option><option>Dealer</option><option>E-com</option><option>Lainnya</option></select></div></div>
-          <div class="two"><div><label>Jenis</label><select id="f-jenis"><option>Poster</option><option>Feed</option><option>Story</option><option>Banner e-com</option><option>Video</option><option>Cetak</option></select></div>
-            <div><label>Deadline</label><input id="f-dl" type="date" value="2026-12-12"></div></div>
-          <label>Urgensi</label>
-          <div class="chips" style="margin:0" id="f-urg"><button class="on">Normal (min. 5 hari kerja)</button><button>Mendesak (2–4 hari)</button></div>
+          <label>Jenis output <span class="muted" style="font-weight:600">· bisa pilih lebih dari satu</span></label>
+          <div class="jn" id="f-jenis"></div>
+          <div id="f-ukuran"></div>
+          <div class="two"><div><label>Deadline</label><input id="f-dl" type="date" value="2026-12-12"></div>
+            <div><label>Urgensi</label><div class="chips" style="margin:0" id="f-urg"><button class="on">Normal (min. 5 hari kerja)</button><button>Mendesak (2–4 hari)</button></div></div></div>
           <label>Ceritakan kebutuhanmu</label>
           <textarea id="f-cerita">Mau poster buat dealer Bandung, buat pameran akhir tahun, ada promo cicilan 0% unit GD 003, ukurannya A3 sama versi IG juga ya</textarea>
           <label>Pesan utama (1 kalimat)</label>
@@ -357,6 +367,7 @@
 
 <script>
 const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+const esc = (t) => String(t ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]);
 function show(v) { $$('#nav button').forEach((b) => b.classList.toggle('on', b.dataset.v === v)); $$('.view').forEach((s) => s.classList.toggle('on', s.id === 'v-' + v)); scrollTo({ top: 0, behavior: 'smooth' }); }
 let tt; function toast(m) { $('#toast span').textContent = m; $('#toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('#toast').classList.remove('on'), 2200); }
 document.addEventListener('click', (e) => {
@@ -368,30 +379,63 @@ document.addEventListener('click', (e) => {
   if (e.target.closest('[data-close]') || (!e.target.closest('#drawer') && !a && $('#drawer').classList.contains('on'))) $('#drawer').classList.remove('on');
 });
 
+/* ---- jenis output: bisa pilih banyak, tiap jenis punya pilihan ukuran (fix = ukuran tetap, custom = isi sendiri) ---- */
+const JENIS = [
+  { n: 'Poster', u: ['A4', 'A3', 'A2', 'A1'], custom: true },
+  { n: 'Feed IG', fix: '1080×1350 px' },
+  { n: 'Story / Reels cover', fix: '1080×1920 px' },
+  { n: 'Banner e-com', u: ['Shopee', 'Tokopedia', 'TikTok Shop', 'Lazada'], custom: true },
+  { n: 'Flyer / brosur', u: ['1 muka A5', '1 muka A4', '2 lipat (bifold)', '3 lipat (trifold)'] },
+  { n: 'X-banner / roll-up', u: ['60×160 cm', '80×200 cm', '85×200 cm (roll-up)'], custom: true },
+  { n: 'Spanduk / baliho', custom: true, ph: 'contoh 300×100 cm' },
+  { n: 'Katalog / price list', u: ['A4', 'A5'], custom: true },
+  { n: 'Presentasi sales', fix: '16:9' },
+  { n: 'Kartu nama', fix: '9×5,5 cm' },
+  { n: 'Stiker / label', custom: true, ph: 'contoh 5×5 cm' },
+  { n: 'Voucher / kupon', u: ['DL (21×10 cm)', 'A6'], custom: true },
+  { n: 'Thumbnail YouTube', fix: '1280×720 px' },
+  { n: 'Video pendek', u: ['9:16', '1:1', '16:9'] },
+  { n: 'Merchandise', custom: true, ph: 'kaos, totebag, …' },
+];
+const SEL = { Poster: { u: new Set(['A3']), c: '' }, 'Feed IG': { u: new Set(), c: '' } };   // contoh isian sesuai cerita
+function renderJenis() {
+  $('#f-jenis').innerHTML = JENIS.map((j) => `<button type="button" data-j="${j.n}" class="${SEL[j.n] ? 'on' : ''}">${j.n}</button>`).join('');
+  $('#f-ukuran').innerHTML = JENIS.filter((j) => SEL[j.n]).map((j) => `<div class="uk"><b>${j.n}</b><div>
+    ${j.fix ? `<span class="fix">ukuran tetap · ${j.fix}</span>` : ''}${(j.u || []).map((u) => `<button type="button" data-j="${j.n}" data-u="${u}" class="${SEL[j.n].u.has(u) ? 'on' : ''}">${u}</button>`).join('')}
+    ${j.custom ? `<input data-c="${j.n}" value="${esc(SEL[j.n].c)}" placeholder="${j.ph || 'custom, contoh 120×60 cm'}">` : ''}</div></div>`).join('');
+}
+const outputs = () => JENIS.filter((j) => SEL[j.n]).flatMap((j) => { const x = SEL[j.n], list = [...(j.u || []).filter((u) => x.u.has(u))];
+  if (x.c.trim()) list.push(x.c.trim()); if (j.fix) list.push(j.fix); return list.length ? list.map((u) => `${j.n} ${u}`) : [`${j.n} <span class="empty">(ukuran?)</span>`]; });
+$('#f-jenis').addEventListener('click', (e) => { const b = e.target.closest('[data-j]'); if (!b) return; if (SEL[b.dataset.j]) delete SEL[b.dataset.j]; else SEL[b.dataset.j] = { u: new Set(), c: '' }; renderJenis(); brief(); });
+$('#f-ukuran').addEventListener('click', (e) => { const b = e.target.closest('[data-u]'); if (!b) return; const set = SEL[b.dataset.j].u; set.has(b.dataset.u) ? set.delete(b.dataset.u) : set.add(b.dataset.u); renderJenis(); brief(); });
+$('#f-ukuran').addEventListener('input', (e) => { const i = e.target.closest('[data-c]'); if (i) { SEL[i.dataset.c].c = i.value; brief(); } });
+
 /* ---- brief AI (simulasi): merapikan isian form jadi 6 poin ---- */
 function brief() {
-  const nama = $('#f-nama').value.trim() || '—', div = $('#f-div').value, jenis = $('#f-jenis').value, cerita = $('#f-cerita').value.trim(), pesan = $('#f-pesan').value.trim();
+  const nama = $('#f-nama').value.trim() || '—', div = $('#f-div').value, cerita = $('#f-cerita').value.trim(), pesan = $('#f-pesan').value.trim();
+  const jenis = Object.keys(SEL), outs = outputs();
   const urg = $('#f-urg .on').textContent.startsWith('Mendesak') ? 'Mendesak' : 'Normal';
   const c = cerita.toLowerCase();
   const untuk = /dealer|pameran/.test(c) ? 'Pengunjung pameran & calon pembeli di dealer' : /ig|instagram|feed/.test(c) ? 'Follower Instagram GODA' : 'Calon pembeli GODA';
   const produk = (cerita.match(/(GD ?\d{3}|00\d ?\w+|\d{3} ?Sky|Lemon)/i) || [])[0];
   const promo = /cicilan|0%|diskon|promo/.test(c) ? (cerita.match(/(cicilan[^,.]*|diskon[^,.]*|promo[^,.]*)/i) || [''])[0] : '';
-  const fmt = [/a3/.test(c) && 'A3 cetak', /a4/.test(c) && 'A4 cetak', /ig|instagram/.test(c) && '1080×1350 IG', /story/.test(c) && '1080×1920 story'].filter(Boolean).join(' + ') || 'sesuai jenis ' + jenis;
   const items = [
-    ['Buat apa?', `${jenis} untuk ${/pameran/.test(c) ? 'pameran akhir tahun' : 'kebutuhan ' + div} (${urg})`],
+    ['Buat apa?', `${jenis.join(', ') || '<span class="empty">jenis belum dipilih</span>'} untuk ${/pameran/.test(c) ? 'pameran akhir tahun' : 'kebutuhan ' + div} (${urg})`],
     ['Untuk siapa?', untuk],
     ['Pesan utama', pesan || '<span class="empty">belum diisi peminta</span>'],
     ['Wajib ada', ['Produk: ' + (produk || '—'), promo && 'Promo: ' + promo, 'Logo GODA + kontak dealer'].filter(Boolean).join(' · ')],
-    ['Format & ukuran', fmt],
+    [`Format & ukuran · ${outs.length} output`, outs.length ? outs.join(' · ') + (outs.length > 1 ? '<br><small class="muted">1 master desain, lalu diturunkan ke tiap ukuran</small>' : '') : '<span class="empty">pilih minimal 1 jenis output</span>'],
     ['Referensi', '<span class="empty">opsional, maks. 3</span>'],
   ];
   $('#brief').innerHTML = items.map(([k, v]) => `<li><div><b>${k}</b>${v}</div></li>`).join('');
-  const w = $('#warn');
-  if (!pesan) { w.className = 'warn'; w.innerHTML = '⚠ <b>Pesan utama belum jelas.</b> Saran AI: "Cicilan 0% GD 003, cuma di pameran ini". Request ditahan sampai pesan utama diisi.'; }
-  else { const pic = ($('#picks .on') || {}).dataset?.pic || 'Awan'; w.className = 'warn okk'; w.innerHTML = `✓ Brief lengkap dan siap masuk antrean. PIC: <b>${pic}</b> ${pic === 'Raihan' ? '(beban 80%, deadline bisa mundur)' : '(beban 60%, paling longgar)'}.`; }
+  const w = $('#warn'), pic = ($('#picks .on') || {}).dataset?.pic || 'Awan';
+  if (!jenis.length) { w.className = 'warn'; w.innerHTML = '⚠ <b>Jenis output belum dipilih.</b> Pilih satu atau lebih: poster, feed, flyer, dll.'; }
+  else if (!pesan) { w.className = 'warn'; w.innerHTML = '⚠ <b>Pesan utama belum jelas.</b> Saran AI: "Cicilan 0% GD 003, cuma di pameran ini". Request ditahan sampai pesan utama diisi.'; }
+  else { w.className = 'warn okk'; w.innerHTML = `✓ Brief lengkap dan siap masuk antrean · ${outs.length} output. PIC: <b>${pic}</b> ${pic === 'Raihan' ? '(beban 80%, deadline bisa mundur)' : '(beban 60%, paling longgar)'}${outs.length > 4 ? '. Output banyak, AI menyarankan deadline +1 hari.' : '.'}`; }
 }
-['#f-nama', '#f-div', '#f-jenis', '#f-cerita', '#f-pesan'].forEach((s) => $(s).addEventListener('input', brief));
-$('#kirim').addEventListener('click', () => { if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: ' + (($('#picks .on') || {}).dataset?.pic || 'Awan')); });
+renderJenis();
+['#f-nama', '#f-div', '#f-cerita', '#f-pesan'].forEach((s) => $(s).addEventListener('input', brief));
+$('#kirim').addEventListener('click', () => { if (!Object.keys(SEL).length) toast('Pilih jenis output dulu ya'); else if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: ' + (($('#picks .on') || {}).dataset?.pic || 'Awan')); });
 $('#picks').addEventListener('click', (e) => { const b = e.target.closest('.pick'); if (!b) return; $$('#picks .pick').forEach((x) => x.classList.toggle('on', x === b)); brief(); });
 brief();
 
