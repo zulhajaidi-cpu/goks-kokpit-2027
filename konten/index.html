@@ -123,6 +123,7 @@
   .fmt .angle { margin: 8px 0 0; }
   .fvids { display: flex; gap: 6px; margin-top: 10px; } .fv { position: relative; width: 62px; aspect-ratio: 9 / 16; border-radius: 10px; overflow: hidden; background: linear-gradient(160deg, #2F5F93, #121212); cursor: pointer; flex: none; }
   .fv img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; } .fv b { position: absolute; left: 4px; bottom: 4px; background: rgba(255,255,255,.92); border-radius: 99px; font-size: 9.5px; padding: 0 5px; }
+  .spark { flex: none; }
   .tog { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; font-weight: 600; }
   .hangle { grid-column: 1 / -1; font-size: 12.5px; margin: -2px 0 4px 40px; color: #2F5F93; }
   .lempty { font-size: 13.5px; line-height: 1.6; } .lempty code { background: #fff; border: 1px solid #e3e3e3; border-radius: 6px; padding: 0 5px; font-size: 12.5px; }
@@ -424,14 +425,26 @@ function trendChip(h) {
   return label || m ? `<span class="chip ${cls}">${esc(label)}${m}</span>` : '';
 }
 let LIVE = null, liveTab = 'formats', onlyFit = true, audio = null;
+function chartChips(c = {}) {
+  const out = [];
+  if (c.breakout) { const t = c.breakout; out.push(`<span class="chip l">🔥 Breakout #${t.rank}${t.type === 4 ? ' · baru masuk' : t.type === 1 && t.diff ? ' · ↑' + t.diff : ''}</span>`); }
+  if (c.popular) { const t = c.popular; out.push(`<span class="chip b">Populer #${t.rank}${t.type === 4 ? ' · baru' : t.type === 1 && t.diff ? ' · ↑' + t.diff : t.type === 2 && t.diff ? ' · ↓' + t.diff : ''}</span>`); }
+  return out.join('');
+}
+function spark(vals) {
+  if (!vals || vals.length < 2) return '';
+  const w = 90, h = 26, max = Math.max(...vals, 0.01), pts = vals.map((v, i) => `${(i / (vals.length - 1) * w).toFixed(1)},${(h - v / max * (h - 3) - 1.5).toFixed(1)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><polyline points="${pts}" fill="none" stroke="#2F5F93" stroke-width="2" stroke-linejoin="round"/></svg>`;
+}
+const chartRank = (f) => f.charts?.breakout ? f.charts.breakout.rank : 100 + (f.charts?.popular?.rank ?? f.charts?.explore?.rank ?? 99);
 const sinceLabel = (iso) => iso ? new Date(iso).toLocaleDateString('id-ID', { weekday: 'long' }) : '';
 function fmtCard(f) {
   const ai = f.ai, unsafe = ai && ai.safe === false;
   const score = ai && ai.score != null ? `<span class="fscore" style="background:${ai.score >= 70 ? 'var(--lime)' : ai.score >= 40 ? 'var(--sky2)' : '#f1f1f1'}">${ai.score}</span>` : '';
   return `<div class="fmt ${unsafe ? 'unsafe' : ''}">
     <div class="fh"><img src="${esc(f.cover)}" alt="" onerror="this.style.visibility='hidden'"><div class="ft"><b>${esc(f.name)}</b><span class="muted">${esc(f.author)}</span></div>
-      ${f.play ? `<button class="play" data-audio="${esc(f.play)}" title="Dengar suara">▶</button>` : ''}${score}</div>
-    <div class="fchips">${ai?.format ? `<span class="chip p">${esc(ai.format)}</span>` : ''}${f.videoCount != null ? `<span class="chip b">${fmtN(f.videoCount)} video pakai suara ini</span>` : ''}
+      ${spark(f.trendLine)}${f.play ? `<button class="play" data-audio="${esc(f.play)}" title="Dengar suara">▶</button>` : ''}${score}</div>
+    <div class="fchips">${ai?.format ? `<span class="chip p">${esc(ai.format)}</span>` : ''}${chartChips(f.charts)}${f.videoCount != null ? `<span class="chip b">${fmtN(f.videoCount)} video pakai suara ini</span>` : ''}
       ${f.growth ? `<span class="chip l">+${fmtN(f.growth)} sejak ${sinceLabel(f.growthSince)}</span>` : ''}${f.commercial ? '<span class="chip">komersial</span>' : '<span class="chip o">non-komersial</span>'}${unsafe ? '<span class="chip gr">sensitif · lewati</span>' : ''}</div>
     ${ai?.what ? `<p class="fwhat">${esc(ai.what)}</p>` : ''}
     ${ai?.angle && !unsafe ? `<div class="angle">✦ <b>Angle GODA:</b> ${esc(ai.angle)}</div>` : ''}
@@ -442,12 +455,12 @@ function fmtCard(f) {
 function renderLive() {
   const el = $('#live');
   if (!LIVE) { el.innerHTML = `<div class="lh"><b>Tren yang lagi banyak dibuat orang</b><span class="chip">belum ada data</span></div>
-    <div class="lempty">Radar mengambil suara dan hashtag yang sedang ramai dipakai di TikTok Indonesia lewat Apify, tiap Senin & Kamis pukul 06.00 WIB. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
+    <div class="lempty">Radar mengambil lagu Populer & Breakout (yang sedang melonjak) dan hashtag naik di TikTok Indonesia lewat Apify, tiap Senin & Kamis pukul 06.00 WIB. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
   const when = new Date(LIVE.updatedAt).toLocaleString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   const formats = (LIVE.formats || []).slice(), hasAi = !!LIVE.ai;
   let list = formats;
   if (hasAi && onlyFit) list = formats.filter((f) => f.ai && f.ai.safe !== false && (f.ai.score ?? 0) >= 40);
-  list.sort((x, y) => hasAi ? ((y.ai?.score ?? -1) - (x.ai?.score ?? -1)) : ((y.growth ?? -1) - (x.growth ?? -1)) || ((y.videoCount ?? 0) - (x.videoCount ?? 0)) || (x.rank - y.rank));
+  list.sort((x, y) => (hasAi ? ((y.ai?.score ?? -1) - (x.ai?.score ?? -1)) : 0) || (chartRank(x) - chartRank(y)));
   const tags = (LIVE.hashtags || []).filter((h) => h.trend === 'rising' || h.trend === 'peaking').sort((x, y) => (y.momentum ?? 0) - (x.momentum ?? 0));
   const tabs = [['formats', `Tren format (${formats.length})`], ['hashtags', `Hashtag naik (${tags.length})`]];
   let body;
