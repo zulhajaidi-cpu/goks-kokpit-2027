@@ -1,423 +1,630 @@
 {
  "version": 2,
- "updatedAt": "2026-12-03T04:24:22.643Z",
+ "updatedAt": "2026-12-03T04:27:31.234Z",
  "country": "ID",
  "ai": false,
  "source": "TikTok via Apify",
  "formats": [
   {
-   "id": "7711656522010823432",
-   "rank": 1,
-   "name": "original sound - Ratu Sleep Call",
-   "author": "Ratu Sleep Call",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/9f0f1c4b6e091719819db0b604bb938b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=1f5db666&x-expires=1796443200&x-signature=N3wYZyh8YEIBbpmmtM0jTMrZXqQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/fdb374bfd62aea733838bea05aa94c06/6b12408b/video/tos/alisg/tos-alisg-v-27dcd7/oA2CM8NDoQ0gIYnUeAWAWCgKIGTpEAEeADJAwe/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=ajhqdGs5cmpuZjMzODU8NEBpajhqdGs5cmpuZjMzODU8NEA0Ly5rMmRjcS9hLS1kMS1zYSM0Ly5rMmRjcS9hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00048000",
+   "id": "7712715236407331605",
+   "name": "suara asli - ZulFia Shop",
+   "author": "ZulFia Shop",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/88e631b1b74f0f264d33dcbdc372f38f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=2d75af7c&x-expires=1796443200&x-signature=VVnxyrzsYMPysx47laQa%2BfXnNgI%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/f3ac559c37136286bcad5835924558a1/6b124129/video/tos/alisg/tos-alisg-v-27dcd7/ogeA53EYQBgrjVCf92FQKgIJwgGcCUCRDBRJEm/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=ZTVlZjtnNzg8ZzhmN2lkZEBpM3ZyaW05cjtrZjMzODU8NEBgYy5gYV5iNjQxNl82MWA1YSNwNmkxMmRzMDFhLS1kMS1zcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e000b0000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@queensleepcall_/video/7711656495552695560",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7674412707626814229",
-   "rank": 2,
-   "name": "original sound",
-   "author": "𝑷𝑯𝑨𝑿",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6fbc8c4bc4dbf31e273d2a176509b4f3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=8dc330bf&x-expires=1796443200&x-signature=6dGg36ykNwxY2cxdX%2BmfaGCGCPY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/49516376df0d8b755cd44101a303a4e7/6b12407c/video/tos/alisg/tos-alisg-v-27dcd7/ogAmAfvdDBEqFAdU0BEfPHIbgBQIDM2g0QJ32C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=M3F1dXQ5cmdpZDMzODU8NEBpM3F1dXQ5cmdpZDMzODU8NEBnamktMmQ0by1hLS1kMS1zYSNnamktMmQ0by1hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@t.zen_n/video/7711360515682979092",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7712357091025554194",
-   "rank": 3,
-   "name": "suara asli - Ini Acaa bubb 🧷",
-   "author": "Ini Acaa bubb 🧷",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/c12595c2fe0ca3ed92a436dba374d3bf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=28882ee5&x-expires=1796443200&x-signature=kv2dLgJxtdsEUv9ihd8jZG32uYE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v16m.tiktokcdn.com/8efd1633c446fcc39c80ec83957fdf9d/6b124076/video/tos/alisg/tos-alisg-v-27dcd7/oAeArGeIoAH9sXyATIFfmIJ0AAIYLsQAGeAylP/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=am9ycnk5cnR2ZjMzODU8NEBpam9ycnk5cnR2ZjMzODU8NEBwNS8xMmRzazBhLS1kMS1zYSNwNS8xMmRzazBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@tasya_marantika/video/7712357057223003413",
-   "videoCount": 35,
+   "url": "https://www.tiktok.com/music/x-7712715236407331605",
+   "charts": {
+    "explore": {
+     "rank": 1
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@zulvia.entertain/video/7712715201245711622",
+     "cover": ""
+    }
+   ],
+   "videoCount": 49,
    "growth": null,
    "growthSince": null,
    "videos": [
     {
-     "url": "https://www.tiktok.com/@tasya_marantika/video/7712357057223003413",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/occAlypsGQAesPe2A5LJQFGftFeGsqGQITAyRH~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=QXY%2F9RMZN6miW3QQDe7vvG4gRno%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 1100000,
-     "text": "Hehe ngebett pengen join trendd hm 🥺🫶🏻 #transisi #makeup #aca #fyp #trending ",
-     "created": "2026-11-26T06:04:25.000Z",
-     "author": "tasya_marantika",
+     "url": "https://www.tiktok.com/@zulvia.entertain/video/7712715201245711622",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okfbi6MCgF2RAIFarbI0hJiAERBJURfEBqDEBC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=UdtmvZYd5ZRw225TadIYkBHfY7g%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 33600000,
+     "text": "VIRAL! 😱 BIKIN GEMPAR STUDIO BROWNIS! WANITA CANTIK SETINGGI 5 METER HADIR SEBAGAI BINTANG TAMU SPESIAL! Suasana acara Brownis mendadak semakin meriah saat ked",
+     "created": "2026-11-27T05:14:09.000Z",
+     "author": "zulvia.entertain",
      "tags": [
-      "transisi",
-      "makeup",
-      "aca",
-      "fyp",
-      "trending"
+      "brownistranstv",
+      "wanitatinggi5meter",
+      "wanitaraksasa",
+      "talkshowindonesia",
+      "viralindonesia"
      ]
     },
     {
-     "url": "https://www.tiktok.com/@saifultinjoli/video/7712691782445747508",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4RiL2HRGgZAFQae0wQBrHGsegMLIGlfFAmifI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=BlfGktdW1tn8XpquP0f8rnZYEc8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 139,
+     "url": "https://www.tiktok.com/@aku.kaya.raya39/video/7713820210226122005",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMEXQcifPqvQ7qER5fDraBF4k0qDuIgBAoncZB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=pOyUoPiUf3nwnwm2d%2BUWJFYLcls%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 13100,
+     "text": "orang tertinggi 5 meter di tiktok #Brownistranstv #Wanitatinggi5meter #Wanitaraksasa #Talkshowindonesia  #viralindonesia ",
+     "created": "2026-11-30T04:42:14.000Z",
+     "author": "aku.kaya.raya39",
+     "tags": [
+      "Brownistranstv",
+      "Wanitatinggi5meter",
+      "Wanitaraksasa",
+      "Talkshowindonesia",
+      "viralindonesia"
+     ]
+    },
+    {
+     "url": "https://www.tiktok.com/@alawiahalawiah/video/7712881970195287302",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0YBPmMyIEEuJPES3YaiBJBVWTiqAEwdWlqAp~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=fnd4qdxRcXPpB4XKmTT30dYgLeY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 1260,
      "text": "",
-     "created": "2026-11-27T03:43:20.000Z",
-     "author": "saifultinjoli",
+     "created": "2026-11-27T16:01:42.000Z",
+     "author": "alawiahalawiah",
      "tags": []
     },
     {
-     "url": "https://www.tiktok.com/@kinta_shinta/video/7712783134969859329",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAgBlWJIWCpHBAjGZhgAQLID3PGewEEeoegbao~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=Z4WXc9RDC1%2FGpdXcSDk%2B9WN1SFo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 129,
+     "url": "https://www.tiktok.com/@susan16663gmail.com/video/7713240364454350088",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4fsVeaABBBEJ1gZ5TDCUrQoCIN7X3RNuFqEgP~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=%2BulDx85YWiaSUaqScUP5TbTIvMA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 892,
+     "text": "#assalamualaikum🙏 ",
+     "created": "2026-11-28T15:12:09.000Z",
+     "author": "susan16663gmail.com",
+     "tags": [
+      "assalamualaikum🙏"
+     ]
+    },
+    {
+     "url": "https://www.tiktok.com/@indah_sakura1/video/7713061396837125377",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/0394f157146a40a4ab6862966da3bfed~tplv-photomode-image.jpeg?dr=9616&x-expires=1796443200&x-signature=hTUSxHhQmPW4%2FM6GMCJ%2BPCeuBn0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+     "views": 708,
      "text": "",
-     "created": "2026-11-27T09:37:45.000Z",
-     "author": "kinta_shinta",
+     "created": "2026-11-28T03:37:37.000Z",
+     "author": "indah_sakura1",
      "tags": []
     },
     {
-     "url": "https://www.tiktok.com/@tunnaingwin3240/video/7713468511229709586",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQgDFBPC7Eo4kg7LEAWsEfeAUvCSrIAYUBPRg7~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=6V9xBkNs4RxTUKGHHeuXlzLKikQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 91,
+     "url": "https://www.tiktok.com/@pakaiancowok16/video/7713532646403493140",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/f930387e713e43c5a9a810c1dc1c1ea4~tplv-photomode-image.jpeg?dr=9616&x-expires=1796443200&x-signature=v%2F5Sgf6WBfkRgRLuR0A8PP1NCB0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+     "views": 580,
      "text": "",
-     "created": "2026-11-29T05:57:30.000Z",
-     "author": "tunnaingwin3240",
+     "created": "2026-11-29T10:06:17.000Z",
+     "author": "pakaiancowok16",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "7042173834044164869",
+   "name": "boom clap",
+   "author": "˖ . ݁𝜗𝜚. ݁₊",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-euttp/f4ee785234eac50fa59a4da57a000450~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=cb411c6f&x-expires=1796443200&x-signature=1vsRCt9Me%2BJ1JDiuO2yyxBZTaMk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/d64b66344d6264a421110cefce375910/6b12412b/video/tos/useast2a/tos-useast2a-v-27dcd7/69e92ba494534b31ab203514315a66a0/?a=1180&bti=ODszNWYuMDE6&&bt=120&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mp4&rc=M29qOzo6ZnJnOTMzNzU8M0BpM29qOzo6ZnJnOTMzNzU8M0BgLnNmcjRnNHFgLS1kMTZzYSNgLnNmcjRnNHFgLS1kMTZzcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e00070000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7042173834044164869",
+   "charts": {
+    "explore": {
+     "rank": 2
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@sarwendahofficial/video/7712784854001224981",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": null,
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@sarwendahofficial/video/7712784854001224981",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "7608708990029056798",
+   "name": "original sound",
+   "author": "Noah Pranks",
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/fa797f6c92142efbf8d7237922cf3299~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=d2d36b85&x-expires=1796443200&x-signature=SUbBG5Ao%2Bn6WUX8Q7biUHYx4LGw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/7562336ebc89cb8052184904096fd971/6b124156/video/tos/maliva/tos-maliva-v-27dcd7c799-us/oYplEwHIIA5qBrJUIXAvLECgAJFSfVfalAzDCE/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=ajY6ZXI5cjhzOTMzaTU8NEBpajY6ZXI5cjhzOTMzaTU8NEBuX18vMmRzLl9hLS1kMTJzYSNuX18vMmRzLl9hLS1kMTJzcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e00048000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7608708990029056798",
+   "charts": {
+    "explore": {
+     "rank": 3
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@jacklandd_/video/7711996186479037702",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": null,
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@jacklandd_/video/7711996186479037702",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "7630800423531793155",
+   "name": "son original",
+   "author": "ℒ𝒾𝒽𝓎𝒶 🌷🪷🌺",
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-maliva-avt-0068/a744014744b96859b6bd1ed87e276977~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=a8bb7848&x-expires=1796443200&x-signature=0deQu80auTtN47CPH5tfEpz%2B9QM%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/4d8a16e308e37f6fa8d384fa066c6758/6b124126/video/tos/no1a/tos-no1a-v-2370-no/oAAqDwm4BEDJ0mxZBpiAyrEMXAfm0ACEipwbK8/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M3FkOWs5cjkzOjMzbzU8NUBpM3FkOWs5cjkzOjMzbzU8NUBuZnFwMmRjbWdhLS1kMTFzYSNuZnFwMmRjbWdhLS1kMTFzcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e00070000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7630800423531793155",
+   "charts": {
+    "explore": {
+     "rank": 4
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@dkv1_class/video/7712050165653212434",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": null,
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@dkv1_class/video/7712050165653212434",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "7712731972246326023",
+   "name": "suara asli - cintascl_",
+   "author": "cintascl_",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/44a979592364999e17bb47f317942bfd~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=d177c1cf&x-expires=1796443200&x-signature=dwIzL7SBGaf0u5X6uuCQuPwj0EQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/ce742561fe1f4428d5747083fa7b9079/6b124125/video/tos/alisg/tos-alisg-v-27dcd7/oYEJEADATIQEE7DWAFA1f7ShQGeoeEAAgJkNCV/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M3UzO3g5cnFsZjMzODU8NEBpM3UzO3g5cnFsZjMzODU8NEA1Z14tMmRrLjFhLS1kMS1zYSM1Z14tMmRrLjFhLS1kMS1zcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e00070000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7712731972246326023",
+   "charts": {
+    "explore": {
+     "rank": 5
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@cintascl_/video/7712731920752299265",
+     "cover": ""
+    }
+   ],
+   "videoCount": 23,
+   "growth": null,
+   "growthSince": null,
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@cintascl_/video/7712731920752299265",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocEGXEoGWCIi31vLI4akuAIWIDfJeE8AfjIN4L~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=rw4UoWiCwgz53bNlnmV0AJIqNWg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 6700000,
+     "text": "kenapa ya ngembung gitu",
+     "created": "2026-11-27T06:19:08.000Z",
+     "author": "cintascl_",
      "tags": []
     },
     {
-     "url": "https://www.tiktok.com/@askia.yumi.anjani/video/7712426158960282901",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooiIvCXwgAoEBIYzK4A4axU6VslIsIBAIli6c~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=5sCyFiUwKVLIzS6df2TAbX5svho%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 77,
+     "url": "https://www.tiktok.com/@asep.nurhidayat06/video/7712754156993383698",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8DwSPmEI5i0AwJBmv1NRhiVBCAYEkGA0Iada~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=yCT1CaVQNvCvC7ZILgolZTeVXww%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 46300,
      "text": "",
-     "created": "2026-11-26T10:32:33.000Z",
-     "author": "askia.yumi.anjani",
+     "created": "2026-11-27T07:45:27.000Z",
+     "author": "asep.nurhidayat06",
      "tags": []
     },
     {
-     "url": "https://www.tiktok.com/@bun.nabil/video/7713156798563323154",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oI8CUISIDbhMqBo0gEf0AgCceFbuwrBEotMR8K~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=OVaW0%2FPCTqTxbnDJgKKL7nW%2FyMg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 74,
+     "url": "https://www.tiktok.com/@asep.nurhidayat06/video/7712765830026595592",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8JEmeJIjQpA7ovfh4QHzNDW7n2FEDynCAgePE~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=WFOlmJ%2F%2BK72RMhHO3s4A0HYnpw8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 37700,
      "text": "",
-     "created": "2026-11-28T09:47:51.000Z",
-     "author": "bun.nabil",
+     "created": "2026-11-27T08:30:47.000Z",
+     "author": "asep.nurhidayat06",
      "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@kenan5880/video/7713066047292624148",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osMDFLG8LFfZFUKSsj75ACdIVfJII4CeAWKrcI~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=hzw1vsvAMuoXgTY9%2FwtthcdfnXc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 12300,
+     "text": "",
+     "created": "2026-11-28T03:55:38.000Z",
+     "author": "kenan5880",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@asep.nurhidayat06/video/7713105741393038600",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oEOZIHFR79UdjOAKBBDAITCfRlrgdBwEMnETfv~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=e5v9XQRRrIvVwPRxTUQN5gUGhkk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 8921,
+     "text": "",
+     "created": "2026-11-28T06:29:55.000Z",
+     "author": "asep.nurhidayat06",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@pisangjumbo1/video/7713137494363016455",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osKOwFBRcDrECjEFkg6jAGckQflt7UBEbHQepB~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=pNtjw1%2BHSQ%2Bx37STUV8MJ9nBTT8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 5417,
+     "text": "#fypシ #foryoupage ",
+     "created": "2026-11-28T08:33:06.000Z",
+     "author": "pisangjumbo1",
+     "tags": [
+      "fypシ",
+      "foryoupage"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7713248747316136725",
+   "name": "original sound - ccaaamrsh_",
+   "author": "ccaaamrsh_",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/aa01e454552bab757ffd04ef28e57b23~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=d37750b3&x-expires=1796443200&x-signature=kDT8tnjSaJVhSAHDm%2FqO71MFhyk%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my3",
+   "play": "https://v77.tiktokcdn.com/8cd5c07687cf32c6fe3b6d532d2d511c/6b12412c/video/tos/alisg/tos-alisg-v-27dcd7/os8JAyfBoEyhEH1K39NSAh0XKAtBHitAiAAvEw/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M247bGw5cnFpZjMzODU8NEBpM247bGw5cnFpZjMzODU8NEA2Y2JvMmRzYTJhLS1kMS1zYSM2Y2JvMmRzYTJhLS1kMS1zcw%3D%3D&vvpl=1&l=20261203122711C39921B26B5800017A35&btag=e00070000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7713248747316136725",
+   "charts": {
+    "explore": {
+     "rank": 6
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@chelseagaudaudaa/video/7713248717075270933",
+     "cover": ""
+    }
+   ],
+   "videoCount": 1690,
+   "growth": null,
+   "growthSince": null,
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@chelseagaudaudaa/video/7713248717075270933",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okDeKtfbAqUvrFAEpPlCAbU7ECIB9EmgRgAAuq~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=usSeu0qFFK%2BC0xWGzeUI%2Fum%2Ba6M%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 14000000,
+     "text": "#fyp #chelseagaudahudah #smandasa ",
+     "created": "2026-11-28T15:44:29.000Z",
+     "author": "chelseagaudaudaa",
+     "tags": [
+      "fyp",
+      "chelseagaudahudah",
+      "smandasa"
+     ]
+    },
+    {
+     "url": "https://www.tiktok.com/@pidhacantikk/video/7713791851131604231",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/eaad2fff29bb412ebbcaa7828d149d77~tplv-photomode-image.jpeg?dr=9616&x-expires=1796443200&x-signature=ks%2B3ylrnD1RebkXSw8FXwpI4thU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast5&ftpl=1",
+     "views": 53900,
+     "text": "",
+     "created": "2026-11-30T02:52:11.000Z",
+     "author": "pidhacantikk",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@nikennalee/video/7713548046780370182",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okBBArACeCcEECFRAkIAVyAcGBgfLckMAADExD~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=t7Q0wLm4kdYVyfpd%2F8a%2FjjI2m7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 23100,
+     "text": "",
+     "created": "2026-11-29T11:06:05.000Z",
+     "author": "nikennalee",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@azaliaa.feb/video/7714274771063672070",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osoEgOyDQAwEcmDBKdhDfBqRwVAFG0pgGecrQQ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=vlICFuKQK8Uzmto2HPv2ODvib8I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 16700,
+     "text": "",
+     "created": "2026-12-01T10:06:18.000Z",
+     "author": "azaliaa.feb",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@r3nsaaa__/video/7713459953742236934",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYiVvtWwuB4EBEYv3nAuaKmkXx8IpIBALAi9x~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=J%2FepZqoWGSRfzBdSSH5e0iLW34k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 3933,
+     "text": "",
+     "created": "2026-11-29T05:24:30.000Z",
+     "author": "r3nsaaa__",
+     "tags": []
+    },
+    {
+     "url": "https://www.tiktok.com/@ultramengemas/video/7713837529610456338",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okfuNldAABAiHlwu4mBNu1ImhIMcIDIRoi0CYJ~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=yHoYPR%2Flx3X%2F9WOOoGsd%2BcvvKEw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast5",
+     "views": 1166,
+     "text": "kadaluarsa di draf😤",
+     "created": "2026-11-30T05:49:27.000Z",
+     "author": "ultramengemas",
+     "tags": []
+    }
+   ]
+  },
+  {
+   "id": "7711656522010823432",
+   "name": "original sound - Ratu Sleep Call",
+   "author": "Ratu Sleep Call",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/9f0f1c4b6e091719819db0b604bb938b~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=1f5db666&x-expires=1796443200&x-signature=N3wYZyh8YEIBbpmmtM0jTMrZXqQ%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/dfb059454e20f991027e976109ca95f7/6b124144/video/tos/alisg/tos-alisg-v-27dcd7/oA2CM8NDoQ0gIYnUeAWAWCgKIGTpEAEeADJAwe/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=ajhqdGs5cmpuZjMzODU8NEBpajhqdGs5cmpuZjMzODU8NEA0Ly5rMmRjcS9hLS1kMS1zYSM0Ly5rMmRjcS9hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00048000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7711656522010823432",
+   "charts": {
+    "explore": {
+     "rank": 7
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@queensleepcall_/video/7711656495552695560",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@queensleepcall_/video/7711656495552695560",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "7674412707626814229",
+   "name": "original sound",
+   "author": "𝑷𝑯𝑨𝑿",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6fbc8c4bc4dbf31e273d2a176509b4f3~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=8dc330bf&x-expires=1796443200&x-signature=6dGg36ykNwxY2cxdX%2BmfaGCGCPY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/dfd5a33b8349b241447c982d73ac8064/6b124135/video/tos/alisg/tos-alisg-v-27dcd7/ogAmAfvdDBEqFAdU0BEfPHIbgBQIDM2g0QJ32C/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M3F1dXQ5cmdpZDMzODU8NEBpM3F1dXQ5cmdpZDMzODU8NEBnamktMmQ0by1hLS1kMS1zYSNnamktMmQ0by1hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00078000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7674412707626814229",
+   "charts": {
+    "explore": {
+     "rank": 8
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@t.zen_n/video/7711360515682979092",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@t.zen_n/video/7711360515682979092",
+     "cover": ""
+    }
+   ]
+  },
+  {
+   "id": "7712357091025554194",
+   "name": "suara asli - Ini Acaa bubb 🧷",
+   "author": "Ini Acaa bubb 🧷",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/c12595c2fe0ca3ed92a436dba374d3bf~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=28882ee5&x-expires=1796443200&x-signature=kv2dLgJxtdsEUv9ihd8jZG32uYE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/1745206b9697c5f7214d79d035d039e4/6b12412f/video/tos/alisg/tos-alisg-v-27dcd7/oAeArGeIoAH9sXyATIFfmIJ0AAIYLsQAGeAylP/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=am9ycnk5cnR2ZjMzODU8NEBpam9ycnk5cnR2ZjMzODU8NEBwNS8xMmRzazBhLS1kMS1zYSNwNS8xMmRzazBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00078000",
+   "commercial": true,
+   "url": "https://www.tiktok.com/music/x-7712357091025554194",
+   "charts": {
+    "explore": {
+     "rank": 9
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@tasya_marantika/video/7712357057223003413",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
+   "growth": null,
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@tasya_marantika/video/7712357057223003413",
+     "cover": ""
     }
    ]
   },
   {
    "id": "7710919644627503924",
-   "rank": 4,
    "name": "original sound - dindafirtiany",
    "author": "dindafirtiany",
-   "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6194314f486cd08c39e04a54abe7d412~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=ab9a67ed&x-expires=1796443200&x-signature=QAQdiwP3n6%2BeeZf8kNTwQm%2B6tUE%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/33030f825798d4e6b319069625b753a3/6b124072/video/tos/alisg/tos-alisg-v-27dcd7/oQvJCElak1AAA3KBAYAEsiUYnKCWIadCLwwAi/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=anB2Om85cjdlZjMzODU8NEBpanB2Om85cjdlZjMzODU8NEAyZGBgMmRrLi5hLS1kMS1zYSMyZGBgMmRrLi5hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00070000",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6194314f486cd08c39e04a54abe7d412~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=0de82fa2&x-expires=1796443200&x-signature=kfWHSdk4IyFzjHVtAHBwNuAI1y8%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/c5aa483aebb11ffefdd676424cb21ade/6b12412b/video/tos/alisg/tos-alisg-v-27dcd7/oQvJCElak1AAA3KBAYAEsiUYnKCWIadCLwwAi/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=anB2Om85cjdlZjMzODU8NEBpanB2Om85cjdlZjMzODU8NEAyZGBgMmRrLi5hLS1kMS1zYSMyZGBgMmRrLi5hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00070000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@riweuhmom/video/7710918632603176198",
-   "videoCount": 18300,
+   "url": "https://www.tiktok.com/music/x-7710919644627503924",
+   "charts": {
+    "explore": {
+     "rank": 10
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@riweuhmom/video/7710918632603176198",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
    "growth": null,
-   "growthSince": null,
+   "growthSince": "2026-12-03T04:24:22.643Z",
    "videos": [
     {
-     "url": "https://www.tiktok.com/@nuchan.nurul7/video/7712655168910707976",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQnCDfmJEEfUQita6HrgFBARQgRNAZnmQBAAhG~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=huoa08StCI1oIjh%2BMQjmHjVrO08%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 7900000,
-     "text": "Masya Allah best banget temen2 acyuuu effortnya😍😍😍 Punya temen2 yg supportive itu salah satu nikmat yg tak ternilai harganya😍 Terima kasih bestieee baik🥰😘",
-     "created": "2026-11-27T01:21:18.000Z",
-     "author": "nuchan.nurul7",
-     "tags": [
-      "bismillah",
-      "nuchannurul",
-      "volleyball",
-      "boomclap",
-      "tren"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@gmarthagracielaa/video/7712509542369692946",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogCCQhCQwi72AAuiZ12oIrw8siIYfAtBIJEKkh~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=2VIRsvxahkPMk38U5rxBjEIXk34%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 2400000,
-     "text": "nah ini versi niatnya ya anak anak smwa 🫰🏻 #guraisu #softspoken #cewefeminim ",
-     "created": "2026-11-27T05:00:00.000Z",
-     "author": "gmarthagracielaa",
-     "tags": [
-      "guraisu",
-      "softspoken",
-      "cewefeminim"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@rand_alsh/video/7713912911915273492",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8eppqeAqWdfgAIcSPSLvIzGDJN0Ggj1WGSAID~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=%2F9UDJQyttaZejsbVSNsFloeiICk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 1900000,
-     "text": "اخيرا بعد المحاولة السابعه #رند_الشهيلي ",
-     "created": "2026-11-30T10:41:53.000Z",
-     "author": "rand_alsh",
-     "tags": [
-      "رند_الشهيلي"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@om_aseel08/video/7712981254357962002",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYIBI41eA6XIamIjTAFWnCLWeWaGf8ADArDrKC~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=q7lXnVOe5uGPNkMjzmVGuhPqsN8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 1100000,
-     "text": "Boom#fyp #اكسبلورexplore #viral #fypシ #ترند ",
-     "created": "2026-11-27T22:26:48.000Z",
-     "author": "om_aseel08",
-     "tags": [
-      "fyp",
-      "اكسبلورexplore",
-      "viral",
-      "fypシ",
-      "ترند"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@lureamirae/video/7713507826278173958",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/99df3349909143368298106817b85ec3~tplv-photomode-image.jpeg?dr=9616&x-expires=1796443200&x-signature=1E2KmlMV40TC5NrKVOalBydP0iI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
-     "views": 764400,
-     "text": "#fyp #payday #sale #makeup #issy ",
-     "created": "2026-11-29T08:30:00.000Z",
-     "author": "lureamirae",
-     "tags": [
-      "fyp",
-      "payday",
-      "sale",
-      "makeup",
-      "issy"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@nancyhouranii/video/7712928714350284053",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okAPRTB6lJBIEYl8AAA1SiS5VA9w0iEaAnjAj~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=Nf0Q8t947qjFLITIlOC%2FWG4S7rI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 504100,
-     "text": "الكواليس عند @Elias Chahoud  🤣. #nancyhourani ",
-     "created": "2026-11-27T19:02:46.000Z",
-     "author": "nancyhouranii",
-     "tags": [
-      "nancyhourani"
-     ]
+     "url": "https://www.tiktok.com/@riweuhmom/video/7710918632603176198",
+     "cover": ""
     }
    ]
   },
   {
    "id": "7482306724670605328",
-   "rank": 5,
    "name": "Selalu Ada di Nadimu (Original Soundtrack From “JUMBO\")",
    "author": "Bunga Citra Lestari",
    "cover": "https://p16-sg.tiktokcdn.com/aweme/720x720/tos-alisg-v-2774/osAKoqmrGQKfEeaPFjLAgOzz8CevRADQIBALaX.jpeg",
    "play": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/o4Bdk5ffOHqIpi1tLF5BCHQFiZMBjIHgZgxgGM",
    "commercial": false,
-   "example": "https://www.tiktok.com/@theycallmesaah/video/7711304182690630932",
+   "url": "https://www.tiktok.com/music/x-7482306724670605328",
+   "charts": {
+    "explore": {
+     "rank": 11
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@theycallmesaah/video/7711304182690630932",
+     "cover": ""
+    }
+   ],
    "videoCount": null,
    "growth": null,
-   "growthSince": null,
-   "videos": []
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@theycallmesaah/video/7711304182690630932",
+     "cover": ""
+    }
+   ]
   },
   {
    "id": "7706386774404172562",
-   "rank": 6,
    "name": "original sound - NIVEA Official Store",
    "author": "NIVEA Official Store",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-aiso/d5091fa255153ff01daf1e4a5b7e0cf9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=5ea13dfb&x-expires=1796443200&x-signature=UxE9H%2FJp0Yqi3jIn048L5Vzs2nw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/ef77c6d49146ddb8265316fb7db5b1fb/6b12406e/video/tos/alisg/tos-alisg-v-27dcd7/o4OACZKnE4voSegVTXsCDbIKfIIAIALlAHA5eG/?a=1180&bti=ODszNWYuMDE6&&bt=126&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=M2ZqM3k5cnY8ZTMzODU8NEBpM2ZqM3k5cnY8ZTMzODU8NEBvbzViMmRzX21hLS1kMS1zYSNvbzViMmRzX21hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00070000",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-useast2a-avt-0068-aiso/d5091fa255153ff01daf1e4a5b7e0cf9~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=5ea13dfb&x-expires=1796443200&x-signature=UxE9H%2FJp0Yqi3jIn048L5Vzs2nw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/1705e65429080cbdc360ebd6e32b5b6b/6b124127/video/tos/alisg/tos-alisg-v-27dcd7/o4OACZKnE4voSegVTXsCDbIKfIIAIALlAHA5eG/?a=1180&bti=ODszNWYuMDE6&&bt=126&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M2ZqM3k5cnY8ZTMzODU8NEBpM2ZqM3k5cnY8ZTMzODU8NEBvbzViMmRzX21hLS1kMS1zYSNvbzViMmRzX21hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00070000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@nivea_id/video/7706386734916979975",
+   "url": "https://www.tiktok.com/music/x-7706386774404172562",
+   "charts": {
+    "explore": {
+     "rank": 12
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@nivea_id/video/7706386734916979975",
+     "cover": ""
+    }
+   ],
    "videoCount": null,
    "growth": null,
-   "growthSince": null,
-   "videos": []
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@nivea_id/video/7706386734916979975",
+     "cover": ""
+    }
+   ]
   },
   {
    "id": "7369515285679737616",
-   "rank": 7,
    "name": "오리지널 사운드 - 이다해",
    "author": "이다해",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/274bf4f402f38e07e7d13cb152859526~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=8ea5d2cc&x-expires=1796443200&x-signature=QRHkiFYmHzUD774Gc6%2FTK9M6hxs%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v16m.tiktokcdn.com/52207a02b2d1a9bb3f98c4e130363956/6b124079/video/tos/alisg/tos-alisg-v-27dcd7/oMiFzCUPxAHiFBYlWxpBAAzHAZNEAXkpEJ08d/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=anBwbW45cjp2czMzODU8NEBpanBwbW45cjp2czMzODU8NEBoZl8vMmQ0Yi9gLS1kMS1zYSNoZl8vMmQ0Yi9gLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
+   "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/274bf4f402f38e07e7d13cb152859526~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=f3fc3624&x-expires=1796443200&x-signature=YQhJUL%2BVZ6rrGv71pWtQW%2F9yL%2Fw%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/6a25129e37422d613266852970865beb/6b124132/video/tos/alisg/tos-alisg-v-27dcd7/oMiFzCUPxAHiFBYlWxpBAAzHAZNEAXkpEJ08d/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=anBwbW45cjp2czMzODU8NEBpanBwbW45cjp2czMzODU8NEBoZl8vMmQ0Yi9gLS1kMS1zYSNoZl8vMmQ0Yi9gLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00078000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@gemzoy/video/7707435463296027925",
+   "url": "https://www.tiktok.com/music/x-7369515285679737616",
+   "charts": {
+    "explore": {
+     "rank": 13
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@gemzoy/video/7707435463296027925",
+     "cover": ""
+    }
+   ],
    "videoCount": null,
    "growth": null,
-   "growthSince": null,
-   "videos": []
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@gemzoy/video/7707435463296027925",
+     "cover": ""
+    }
+   ]
   },
   {
    "id": "7712796769775962898",
-   "rank": 8,
    "name": "suara asli - chici.bibirbarbie",
    "author": "chici.bibirbarbie",
-   "cover": "https://p19-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d72bb9dcc68e5888396649e648285d97~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=fc14c596&x-expires=1796443200&x-signature=RN1IfncFCConCOWZyLKOar2XZoA%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/154d43f4f3fa85aa0bfe8bcdba9eb788/6b12407e/video/tos/alisg/tos-alisg-v-27dcd7/okIofCDCeWAB8FJHrovOvAQUgEDJBB7EAAjVEs/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=M3FpM2s5cm1vZjMzODU8NEBpM3FpM2s5cm1vZjMzODU8NEBzYDFuMmRrazFhLS1kMS1zYSNzYDFuMmRrazFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/d72bb9dcc68e5888396649e648285d97~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=0c933e3d&x-expires=1796443200&x-signature=zO%2FocaLbEe9M3RkmJWBlkqMKaEo%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/664cfc967bd158f1d45bfd4ab010a315/6b124137/video/tos/alisg/tos-alisg-v-27dcd7/okIofCDCeWAB8FJHrovOvAQUgEDJBB7EAAjVEs/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M3FpM2s5cm1vZjMzODU8NEBpM3FpM2s5cm1vZjMzODU8NEBzYDFuMmRrazFhLS1kMS1zYSNzYDFuMmRrazFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00078000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@chicicuwhit/video/7712796745863859476",
-   "videoCount": 302,
+   "url": "https://www.tiktok.com/music/x-7712796769775962898",
+   "charts": {
+    "explore": {
+     "rank": 14
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@chicicuwhit/video/7712796745863859476",
+     "cover": ""
+    }
+   ],
+   "videoCount": null,
    "growth": null,
-   "growthSince": null,
+   "growthSince": "2026-12-03T04:24:22.643Z",
    "videos": [
     {
-     "url": "https://www.tiktok.com/@zirashafa_/video/7713982977482689812",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQcJEluDgK6RAQpVrjQYajFfErBbUZfJBFFEDi~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=IaYp3DO3VgNGadztGWeW36BJRRo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 40100,
-     "text": "",
-     "created": "2026-11-30T15:13:47.000Z",
-     "author": "zirashafa_",
-     "tags": []
-    },
-    {
-     "url": "https://www.tiktok.com/@mami__444/video/7712994942053829894",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-i-photomode-sg/8364a9404eb846898a1f543db2f5ebcd~tplv-photomode-image.jpeg?dr=9616&x-expires=1796443200&x-signature=b9znsUDQBAEsFePE1bg7frixLoE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=9b759fb9&idc=useast8&ftpl=1",
-     "views": 5854,
-     "text": "",
-     "created": "2026-11-27T23:23:15.000Z",
-     "author": "mami__444",
-     "tags": []
-    },
-    {
-     "url": "https://www.tiktok.com/@anipun1978/video/7714266734886178069",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oMQCA6R5IIEiNvF2BYaiBOBXL7ijARwYFJlAT~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=2at9ZTyKv3UPhSlSljpEPQ29HCg%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 3891,
-     "text": "#stitch dengan @chici.bibirbarbie #komedi #Encroott ",
-     "created": "2026-12-01T09:34:53.000Z",
-     "author": "anipun1978",
-     "tags": [
-      "stitch",
-      "komedi",
-      "encroott"
-     ]
-    },
-    {
-     "url": "https://www.tiktok.com/@ceuimas16/video/7713417135493500180",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooQGWFCLdSbxICEwwV9DwGKAIE4BLffQQAeLjk~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=cE9f85bbO%2BXkXzQCxIICuH4JLB8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 1924,
-     "text": "wel Saha sih ngaran anu nyieun vidio pke lifstik haram?",
-     "created": "2026-11-29T02:38:04.000Z",
-     "author": "ceuimas16",
-     "tags": []
-    },
-    {
-     "url": "https://www.tiktok.com/@put60950/video/7713019857511451956",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oM1GB4fDUIoVRNrEyJ29YCeiKBtAAEZCFBFdIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=bDRF%2FMEacANsmq27DfC07AgqKDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 543,
-     "text": "",
-     "created": "2026-11-28T00:57:00.000Z",
-     "author": "put60950",
-     "tags": []
-    },
-    {
-     "url": "https://www.tiktok.com/@sehancurinikahrasanya/video/7713157675059547413",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAQFKqlA8oNGxvyPCnfGBjeeReGLKpIsAQ0Q2B~tplv-tiktokx-origin.image?dr=9636&x-expires=1796443200&x-signature=FhNM6OOSFg8vfHJacGvDOzlP23I%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
-     "views": 529,
-     "text": "#fypシ゚viral #sondviraltiktok ",
-     "created": "2026-11-28T09:51:10.000Z",
-     "author": "sehancurinikahrasanya",
-     "tags": [
-      "fypシ゚viral",
-      "sondviraltiktok"
-     ]
+     "url": "https://www.tiktok.com/@chicicuwhit/video/7712796745863859476",
+     "cover": ""
     }
    ]
   },
   {
    "id": "7712744331438033670",
-   "rank": 9,
    "name": "original sound - shasaa",
    "author": "shasaa",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/09659b024e8a5743bfc1b9c1eab2804f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=86ea1e99&x-expires=1796443200&x-signature=3WYNusX4V3iGaLHF%2Bpsewsp7s9w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/f02b14b511d3a7d427ee87a334f3b9ce/6b124074/video/tos/alisg/tos-alisg-v-27dcd7/o4fJb8gCfCEsQwAHADJryBBULEBQFUA4PSAE2m/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=M3Z5eG05cjlsZjMzODU8NEBpM3Z5eG05cjlsZjMzODU8NEBeZV8wMmRzbDFhLS1kMS1zYSNeZV8wMmRzbDFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00070000",
+   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/09659b024e8a5743bfc1b9c1eab2804f~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=86ea1e99&x-expires=1796443200&x-signature=3WYNusX4V3iGaLHF%2Bpsewsp7s9w%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my2",
+   "play": "https://v16m.tiktokcdn.com/6ac6c9c6785962eee2952c4ed9d7256d/6b12412d/video/tos/alisg/tos-alisg-v-27dcd7/o4fJb8gCfCEsQwAHADJryBBULEBQFUA4PSAE2m/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7ThIsB9VXq8Zmo&mime_type=audio_mpeg&rc=M3Z5eG05cjlsZjMzODU8NEBpM3Z5eG05cjlsZjMzODU8NEBeZV8wMmRzbDFhLS1kMS1zYSNeZV8wMmRzbDFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031227117FFE37BC331D16012153&btag=e00070000",
    "commercial": true,
-   "example": "https://www.tiktok.com/@shaszaraa/video/7712744245609925906",
+   "url": "https://www.tiktok.com/music/x-7712744331438033670",
+   "charts": {
+    "explore": {
+     "rank": 15
+    }
+   },
+   "trendLine": [],
+   "examples": [
+    {
+     "url": "https://www.tiktok.com/@shaszaraa/video/7712744245609925906",
+     "cover": ""
+    }
+   ],
    "videoCount": null,
    "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7707196140864686869",
-   "rank": 10,
-   "name": "suara asli - dudutt",
-   "author": "user16602878885",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/39a4fec9b7bb2da346b5fb009a09dd78~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=d1f23e2b&x-expires=1796443200&x-signature=4AA8p4JDZzy%2BVXD%2BqP2aMLHQWQU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v16m.tiktokcdn.com/5eb3d298d33714c1e42d67792a690bd4/6b12418d/video/tos/alisg/tos-alisg-v-27dcd7/oQEX4JJUQBCfbYPwgqCgPakrQBFYFL9DXHgAfo/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=OjtpZjM4Ojo3ODc6O2Q0N0BpajVrNG45cjNxZTMzODU8NEAyLi9gMy1eNmMxNDFjMS8uYSNqX3M2MmQ0YG5hLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00098000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@dubbers17/video/7707195958425029908",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7694730210903542536",
-   "rank": 11,
-   "name": "original sound",
-   "author": "Kutii Essence",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/7500d01f62230eabd348ba94069eca4a~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=992ab387&x-expires=1796443200&x-signature=oXMZE3E50bngKNPsMNzMJ%2FoDov0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/9bbd169e86decd04cd68d6dd478eaa1b/6b12406b/video/tos/alisg/tos-alisg-v-27dcd7/o0f1lJE3KuBZXKki6ViYtIPCAjaAMwA6JEBoYB/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=N2Y6N2k4ZGU2ZDRmZzs7NUBpajd2M3Q5cnBsZTMzODU8NEA0M2EuLTE2XmAxMWNfY2M1YSNlZi9gMmRzbDFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e000b0000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@badarkhakamkhasandi/video/7711324348962983175",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7268701973144095493",
-   "rank": 12,
-   "name": "original sound",
-   "author": "𝙐م𝘼𝙍",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-maliva-avt-0068/ce3c8294053992533938add50acd2c87~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=d0016187&x-expires=1796443200&x-signature=d6q%2BbvrVkaD8%2FXDKLzhUdj6FRnc%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v16m.tiktokcdn.com/42094cc26b4c2550ef438c9b52156bf2/6b12407e/video/tos/useast2a/tos-useast2a-v-27dcd7/o4AQfsdLBnO3kJgfog8NQ3QDJCIJA6ybUABkA5/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=Mzo3MzU6ZnZzbTMzNzU8M0BpMzo3MzU6ZnZzbTMzNzU8M0BgZGstcjRnb2NgLS1kMTZzYSNgZGstcjRnb2NgLS1kMTZzcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@miselmetal/video/7711721066627976455",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7712711325550103317",
-   "rank": 13,
-   "name": "suara asli - SAS HAIR STUDIO",
-   "author": "SAS HAIR STUDIO",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/6cb71ab1f23ff0a6b86bd93d56fb3658~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=ac7cdf61&x-expires=1796443200&x-signature=0GDKyemS6hyodoEJ0G9VxhoSWm0%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/023382d95cfe388c68e6f2e0a6c8c861/6b124081/video/tos/alisg/tos-alisg-v-27dcd7/oQsbfCDCCDABhFJfrLSX4AQUgE1JBbcEAAmQEg/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=M2x4dW05cjhqZjMzODU8NEBpM2x4dW05cjhqZjMzODU8NEAuLWMvMmRzcDFhLS1kMS1zYSMuLWMvMmRzcDFhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00078000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@sas.hairstudio/video/7712711251561811252",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "7712286778345933574",
-   "rank": 14,
-   "name": "original sound - Rijasmine Bachsinar✨",
-   "author": "Rijasmine Bachsinar✨",
-   "cover": "https://p16-common-sign.tiktokcdn.com/tos-alisg-avt-0068/eef813b5dddeed32267e06e7f1a59789~tplv-tiktokx-cropcenter:1080:1080.jpeg?dr=14579&refresh_token=1e98491f&x-expires=1796443200&x-signature=r3gDQe2mhCh%2BNTSTcFNdOiOJ0wU%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=81f88b70&idc=my",
-   "play": "https://v77.tiktokcdn.com/66e1a364df2bdef737dd497c689cdea4/6b1240a0/video/tos/alisg/tos-alisg-v-27dcd7/ogihfdc2QI1XCXtGiHsQTGeFHYFyAfoeAJhLwm/?a=1180&bti=ODszNWYuMDE6&&bt=125&ft=.NpOcInz7Tht~B9VXq8Zmo&mime_type=audio_mpeg&rc=ZjpkOWdoZjc8ODwzZmk5ZEBpanRxOnE5cnZyZjMzODU8NEAvNl4vY2JhXi8xNjU0Y2JiYSNxczFgMmQ0azBhLS1kMS1zcw%3D%3D&vvpl=1&l=202612031224069354C5190B3C5700DC6C&btag=e00088000",
-   "commercial": true,
-   "example": "https://www.tiktok.com/@rijasmine.bachsinar/video/7712286704303951125",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
-  },
-  {
-   "id": "6968789413186783233",
-   "rank": 15,
-   "name": "맛있다 달고나커피",
-   "author": "BGM President",
-   "cover": "https://p16-sg.tiktokcdn.com/aweme/720x720/tos-alisg-v-2774/d2c8482bcf6948509cbc11c72cb605aa.jpeg",
-   "play": "https://sf16-ies-music-sg.tiktokcdn.com/obj/tos-alisg-ve-2774/91b69cee216c439f98ac1c16f21fcbbd",
-   "commercial": false,
-   "example": "https://www.tiktok.com/@chrystal.xaviera/video/7711974772283886869",
-   "videoCount": null,
-   "growth": null,
-   "growthSince": null,
-   "videos": []
+   "growthSince": "2026-12-03T04:24:22.643Z",
+   "videos": [
+    {
+     "url": "https://www.tiktok.com/@shaszaraa/video/7712744245609925906",
+     "cover": ""
+    }
+   ]
   }
  ],
  "hashtags": [
