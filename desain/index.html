@@ -68,6 +68,17 @@
   .req .art { position: relative; }
   .req .art::before { content: ''; position: absolute; right: -30px; top: -30px; bottom: -30px; width: 120px; background: var(--lime); border-radius: 60% 0 0 60%; border-left: var(--line); }
   .req .art img { position: relative; width: 86px; margin-top: 4px; filter: drop-shadow(0 8px 10px rgba(0,0,0,.15)); }
+  .prog { display: flex; align-items: center; gap: 8px; margin-top: 9px; } .prog .bar { flex: 1; height: 8px; } .prog b { font-size: 12.5px; min-width: 34px; text-align: right; }
+  .loadc { display: inline-flex; align-items: center; gap: 5px; border-radius: 99px; padding: 1px 8px; font-size: 10.5px; font-weight: 700; border: 1.1px solid; }
+  .loadc i { width: 30px; height: 5px; border-radius: 9px; background: rgba(0,0,0,.12); overflow: hidden; display: inline-block; } .loadc i::after { content: ''; display: block; height: 100%; width: var(--w); background: currentColor; }
+  .loadc.hi { color: #B5401A; background: #FFE1D6; border-color: #FFB89E; } .loadc.md { color: #4D6110; background: #EAF7C2; border-color: #C6E33F; }
+  .picks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pick { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; border: var(--line); border-radius: 16px; padding: 10px 12px; background: #fff; text-align: left; }
+  .pick img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: top; border: 1.5px solid #111; }
+  .pick b { font-size: 13.5px; display: flex; justify-content: space-between; } .pick small { font-size: 11px; color: var(--muted); display: block; margin-top: 3px; }
+  .pick .bar { height: 7px; margin-top: 5px; } .pick .bar i { background: var(--lime2); } .pick.hi .bar i { background: #FF9B73; }
+  .pick.on { background: var(--lime); box-shadow: 0 4px 0 var(--ink); }
+  .kc .prog { margin-top: 7px; } .kc .prog .bar { height: 6px; } .kc .prog b { font-size: 11px; }
   .seeall { margin-top: 14px; width: 100%; text-align: center; padding: 11px; font-weight: 700; font-size: 13.5px; border-radius: 16px; border: var(--line); background: #fff; }
   .side { display: flex; flex-direction: column; gap: 18px; }
   .streak { transform: rotate(4deg); box-shadow: -10px 14px 0 rgba(0,0,0,.08); margin-top: -8px; z-index: 2; padding: 20px 22px; }
@@ -83,7 +94,7 @@
   .ai img { position: absolute; right: -6px; bottom: -8px; width: 96px; }
   .ai p { margin: 6px 0 14px; font-size: 13.5px; line-height: 1.5; max-width: 78%; }
   .ai h2 { color: #fff; display: flex; gap: 8px; align-items: center; } .ai .btn { background: #fff; color: var(--ink); } .ai .btn.ghost { background: transparent; color: #fff; border-color: #fff; }
-  .load .person { display: grid; grid-template-columns: 34px 1fr 50px; gap: 10px; align-items: center; margin: 10px 0; font-size: 13px; font-weight: 600; }
+  .load .person { display: grid; grid-template-columns: 34px 92px 1fr; gap: 10px; align-items: center; margin: 10px 0; font-size: 13px; font-weight: 600; }
   .load img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: top; border: 1.5px solid #111; }
   .load .bar { height: 10px; } .load .bar i { background: var(--lime2); }
 
@@ -183,7 +194,7 @@
             <div>
               <span class="pill vi">◆ Key Visual · Marketing</span>
               <h3>KV Ramadan & Lebaran 2027</h3>
-              <div class="meta"><b>46%</b> dari 100% · deadline 15 Jan 2027</div>
+              <div class="meta"><b>46%</b> dari 100% · deadline 15 Jan 2027 · PIC Raihan <span class="loadc hi" style="--w:80%">beban 80%<i></i></span></div>
               <div class="bar"><i style="width:46%"></i></div>
             </div>
             <button class="btn" data-toast="Membuka file KV Ramadan…">Lanjutkan</button>
@@ -194,13 +205,17 @@
             <div class="chips" style="margin:0"><button class="on">Semua</button><button>Mendesak</button><button>Belum ada PIC</button></div></div>
           <div class="reqs">
             <div class="card req"><div><div class="tag">▣ Banner e-com</div><h4>Banner 12.12 Shopee · GD 003 Hijau</h4><span class="pill urg">Mendesak · 3 hari</span>
-              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan · dari E-commerce</div></div><div class="art"><img src="../assets/ikon/palette.webp" alt=""></div></div>
-            <div class="card req"><div><div class="tag">▣ Feed</div><h4>Feed promo 001 Lemon</h4><span class="pill">Normal · 5 hari</span>
-              <div class="who"><img src="../assets/people/raihan.webp" alt="">Raihan · dari Marketing</div></div><div class="art"><img src="../assets/ikon/poster.webp" alt=""></div></div>
+              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan <span class="loadc md" style="--w:60%">beban 3/5 · 60%<i></i></span></div>
+              <div class="prog"><div class="bar"><i style="width:70%"></i></div><b>70%</b></div></div><div class="art"><img src="../assets/ikon/palette.webp" alt=""></div></div>
+            <div class="card req"><div><div class="tag">▣ Feed</div><h4>Feed promo 001 Lemon</h4><span class="pill">Normal · 5 hari · revisi 1/2</span>
+              <div class="who"><img src="../assets/people/raihan.webp" alt="">Raihan <span class="loadc hi" style="--w:80%">beban 4/5 · 80%<i></i></span></div>
+              <div class="prog"><div class="bar"><i style="width:40%"></i></div><b>40%</b></div></div><div class="art"><img src="../assets/ikon/poster.webp" alt=""></div></div>
             <div class="card req"><div><div class="tag">▣ Cetak</div><h4>Poster dealer Bandung</h4><span class="pill">Normal · 6 hari</span>
-              <div class="who"><span class="pill urg" style="font-size:10.5px">Belum ada PIC</span> dari Sales</div></div><div class="art"><img src="../assets/ikon/folder.webp" alt=""></div></div>
+              <div class="who"><span class="pill urg" style="font-size:10.5px">Belum ada PIC</span> saran AI: Awan <span class="loadc md" style="--w:60%">60%<i></i></span></div>
+              <div class="prog"><div class="bar"><i style="width:0%"></i></div><b>0%</b></div></div><div class="art"><img src="../assets/ikon/folder.webp" alt=""></div></div>
             <div class="card req"><div><div class="tag">▣ Video</div><h4>Thumbnail Bokem Beraksi EP 3</h4><span class="pill ok">Normal · 4 hari</span>
-              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan · dari Konten</div></div><div class="art"><img src="../assets/ikon/clapper.webp" alt=""></div></div>
+              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan <span class="loadc md" style="--w:60%">beban 3/5 · 60%<i></i></span></div>
+              <div class="prog"><div class="bar"><i style="width:20%"></i></div><b>20%</b></div></div><div class="art"><img src="../assets/ikon/clapper.webp" alt=""></div></div>
           </div>
           <button class="seeall" data-go="request">Lihat semua request ↗</button>
         </div>
@@ -222,9 +237,9 @@
             <img src="../assets/ikon/robot.webp" alt="">
           </div>
           <div class="card load">
-            <div class="between"><h2 style="margin:0">Beban kerja tim</h2><span class="pill ok">Seimbang</span></div>
-            <div class="person"><img src="../assets/people/raihan.webp" alt="">Raihan<div class="bar"><i style="width:57%"></i></div></div>
-            <div class="person"><img src="../assets/people/awan.webp" alt="">Awan<div class="bar"><i style="width:43%"></i></div></div>
+            <div class="between"><h2 style="margin:0">Beban kerja tim</h2><span class="pill urg">Raihan hampir penuh</span></div>
+            <div class="person"><img src="../assets/people/raihan.webp" alt="">Raihan · 4/5<div class="bar"><i style="width:80%;background:#FF9B73"></i></div></div>
+            <div class="person"><img src="../assets/people/awan.webp" alt="">Awan · 3/5<div class="bar"><i style="width:60%"></i></div></div>
             <small style="color:var(--muted);font-size:11.5px">AI menyarankan "Poster dealer Bandung" → Awan (antrean lebih ringan)</small>
           </div>
         </div>
@@ -247,6 +262,11 @@
           <textarea id="f-cerita">Mau poster buat dealer Bandung, buat pameran akhir tahun, ada promo cicilan 0% unit GD 003, ukurannya A3 sama versi IG juga ya</textarea>
           <label>Pesan utama (1 kalimat)</label>
           <input id="f-pesan" placeholder="contoh: Cicilan 0% GD 003, cuma bulan ini">
+          <label>PIC desainer · beban saat ini</label>
+          <div class="picks" id="picks">
+            <button class="pick hi" data-pic="Raihan"><img src="../assets/people/raihan.webp" alt=""><div><b>Raihan <span>80%</span></b><div class="bar"><i style="width:80%"></i></div><small>4 dari 5 request · KV Ramadan, Feed 001 Lemon, +2</small></div></button>
+            <button class="pick on" data-pic="Awan"><img src="../assets/people/awan.webp" alt=""><div><b>Awan <span>60%</span></b><div class="bar"><i style="width:60%"></i></div><small>3 dari 5 request · Banner 12.12, Thumbnail Bokem, +1</small></div></button>
+          </div>
           <div class="row" style="margin-top:16px"><button class="btn" id="kirim">Kirim request</button><button class="btn ghost" data-toast="Aset terlampir (contoh)">＋ Lampirkan aset</button></div>
         </div>
         <div class="card brief">
@@ -257,10 +277,10 @@
       </div>
       <h2 style="margin-top:28px">Antrean</h2>
       <div class="kanban">
-        <div class="col"><h4>Masuk <span>2</span></h4><div class="kc">Poster dealer Bandung<small><span>Sales</span><span>6 hari</span></small></div><div class="kc">Story promo Natal<small><span>Marketing</span><span>8 hari</span></small></div></div>
-        <div class="col"><h4>Dikerjakan <span>3</span></h4><div class="kc">KV Ramadan & Lebaran 2027<small><span>Raihan</span><span>15 Jan</span></small></div><div class="kc">Banner 12.12 · GD 003 Hijau<small><span>Awan</span><span style="color:#B5401A">3 hari</span></small></div><div class="kc">Thumbnail Bokem EP 3<small><span>Awan</span><span>4 hari</span></small></div></div>
-        <div class="col"><h4>Revisi <span>1</span></h4><div class="kc">Feed promo 001 Lemon<small><span>Revisi 1/2</span><span>5 hari</span></small></div></div>
-        <div class="col"><h4>Selesai <span>14</span></h4><div class="kc">Banner 11.11 Shopee<small><span>2,1 hari</span><span>✓ tepat SLA</span></small></div><div class="kc">Infografis spek 007 Sky<small><span>1,5 hari</span><span>✓ tepat SLA</span></small></div></div>
+        <div class="col"><h4>Masuk <span>2</span></h4><div class="kc">Poster dealer Bandung<small><span style="color:#B5401A">Belum ada PIC</span><span>6 hari</span></small><div class="prog"><div class="bar"><i style="width:0%"></i></div><b>0%</b></div></div><div class="kc">Story promo Natal<small><span style="color:#B5401A">Belum ada PIC</span><span>8 hari</span></small><div class="prog"><div class="bar"><i style="width:0%"></i></div><b>0%</b></div></div></div>
+        <div class="col"><h4>Dikerjakan <span>3</span></h4><div class="kc">KV Ramadan & Lebaran 2027<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>15 Jan</span></small><div class="prog"><div class="bar"><i style="width:46%"></i></div><b>46%</b></div></div><div class="kc">Banner 12.12 · GD 003 Hijau<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span><span style="color:#B5401A">3 hari</span></span></small><div class="prog"><div class="bar"><i style="width:70%"></i></div><b>70%</b></div></div><div class="kc">Thumbnail Bokem EP 3<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>4 hari</span></small><div class="prog"><div class="bar"><i style="width:20%"></i></div><b>20%</b></div></div></div>
+        <div class="col"><h4>Revisi <span>1</span></h4><div class="kc">Feed promo 001 Lemon · revisi 1/2<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>5 hari</span></small><div class="prog"><div class="bar"><i style="width:40%"></i></div><b>40%</b></div></div></div>
+        <div class="col"><h4>Selesai <span>14</span></h4><div class="kc">Banner 11.11 Shopee<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>✓ 2,1 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div><div class="kc">Infografis spek 007 Sky<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>✓ 1,5 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div></div>
       </div>
     </section>
 
@@ -368,10 +388,11 @@ function brief() {
   $('#brief').innerHTML = items.map(([k, v]) => `<li><div><b>${k}</b>${v}</div></li>`).join('');
   const w = $('#warn');
   if (!pesan) { w.className = 'warn'; w.innerHTML = '⚠ <b>Pesan utama belum jelas.</b> Saran AI: "Cicilan 0% GD 003, cuma di pameran ini". Request ditahan sampai pesan utama diisi.'; }
-  else { w.className = 'warn okk'; w.innerHTML = '✓ Brief lengkap dan siap masuk antrean. Saran PIC: <b>Awan</b> (antrean lebih ringan).'; }
+  else { const pic = ($('#picks .on') || {}).dataset?.pic || 'Awan'; w.className = 'warn okk'; w.innerHTML = `✓ Brief lengkap dan siap masuk antrean. PIC: <b>${pic}</b> ${pic === 'Raihan' ? '(beban 80%, deadline bisa mundur)' : '(beban 60%, paling longgar)'}.`; }
 }
 ['#f-nama', '#f-div', '#f-jenis', '#f-cerita', '#f-pesan'].forEach((s) => $(s).addEventListener('input', brief));
-$('#kirim').addEventListener('click', () => { if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: Awan'); });
+$('#kirim').addEventListener('click', () => { if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: ' + (($('#picks .on') || {}).dataset?.pic || 'Awan')); });
+$('#picks').addEventListener('click', (e) => { const b = e.target.closest('.pick'); if (!b) return; $$('#picks .pick').forEach((x) => x.classList.toggle('on', x === b)); brief(); });
 brief();
 
 /* ---- bank aset (simulasi) ---- */
