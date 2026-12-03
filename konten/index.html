@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kokpit Konten · GOKS Workdesk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #121212; --sky: #BFD9F2; --sky2: #DCEBFA; --lime: #DFF5B8; --lime2: #C9EE86; --orange: #FF8A1F; --muted: #6B6B6B; --line: 1.3px solid #121212; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #E9E9E9; font-family: 'Inter Tight', system-ui, sans-serif; color: var(--ink); }
+  button { font: inherit; cursor: pointer; color: inherit; }
+  .page { max-width: 1380px; margin: 22px auto; background: #fff; border-radius: 34px; padding: 16px; box-shadow: 0 30px 60px rgba(0,0,0,.08); }
+  /* top */
+  .top { display: flex; align-items: center; gap: 14px; padding: 6px 8px 16px; }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 17px; letter-spacing: .02em; }
+  .brand i { font-style: normal; font-size: 20px; letter-spacing: -4px; }
+  .tabs { display: flex; gap: 4px; margin-left: auto; border: var(--line); border-radius: 99px; padding: 4px; }
+  .tabs button { background: none; border: none; border-radius: 99px; padding: 7px 15px; font-size: 13.5px; font-weight: 500; }
+  .tabs button.on { background: var(--ink); color: #fff; }
+  .me { display: flex; align-items: center; gap: 8px; margin-left: 10px; border: var(--line); border-radius: 99px; padding: 3px 12px 3px 3px; font-size: 13px; font-weight: 600; }
+  .me img { width: 30px; height: 30px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--sky); }
+  .sim { font-size: 11px; font-weight: 600; background: var(--lime); border-radius: 99px; padding: 3px 10px; }
+  .view { display: none; } .view.on { display: block; animation: fade .35s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
+  .muted { color: var(--muted); }
+  /* pill headline */
+  .ph { font-size: 50px; line-height: 1.22; font-weight: 500; letter-spacing: -.035em; margin: 0; }
+  .ph span { display: inline-block; border: 1.6px solid var(--ink); border-radius: 99px; padding: 0 18px 4px; margin: 3px 2px; }
+  .ph span.f { background: var(--sky2); border-color: #8FB8E2; color: #2F5F93; }
+  .h2 { font-size: 34px; font-weight: 500; letter-spacing: -.03em; line-height: 1.25; margin: 0; }
+  .h2 span { display: inline-block; border: 1.4px solid #8FB8E2; border-radius: 99px; padding: 0 12px 2px; }
+  .h2 span.f { background: var(--sky2); color: #2F5F93; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border: var(--line); background: #fff; border-radius: 99px; padding: 9px 18px; font-size: 13.5px; font-weight: 600; }
+  .btn.dark { background: var(--ink); color: #fff; } .btn .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--sky); }
+  .arrow { width: 38px; height: 38px; border-radius: 50%; border: var(--line); background: #fff; display: inline-grid; place-items: center; font-size: 16px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; border: 1.1px solid #cfcfcf; background: #fff; border-radius: 99px; padding: 3px 11px; font-size: 12px; font-weight: 500; }
+  .chip.b { background: var(--sky2); border-color: #9fc3ea; } .chip.l { background: var(--lime); border-color: var(--lime2); } .chip.o { background: #FFE6D2; border-color: #FFC49A; } .chip.p { background: #FBE0EC; border-color: #F2B3CE; }
+  .card { border: 1px solid #e6e6e6; border-radius: 26px; padding: 20px; background: #fff; }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 16px; background: linear-gradient(135deg, var(--sky) 0%, #D7E8F7 45%, var(--lime) 100%); border-radius: 30px; padding: 16px; min-height: 420px; }
+  .hero-l { position: relative; border-radius: 24px; overflow: hidden; background: url(../assets/art/s12.webp) center 30%/cover; min-height: 390px; }
+  .hero-l::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(191,217,242,.15), rgba(191,217,242,0) 50%, rgba(0,0,0,.15)); }
+  .bub { position: absolute; z-index: 2; background: #fff; border-radius: 18px; padding: 10px 14px; font-size: 13.5px; line-height: 1.4; max-width: 300px; box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+  .bub small { display: block; text-align: right; font-size: 10.5px; color: var(--muted); margin-top: 2px; }
+  .bub.b1 { left: 18px; top: 18px; } .bub.b3 { left: 18px; bottom: 18px; max-width: 250px; }
+  .wave { position: absolute; z-index: 2; left: 18px; top: 112px; background: #fff; border-radius: 99px; padding: 6px 14px 6px 6px; display: flex; align-items: center; gap: 10px; box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+  .wave b { width: 30px; height: 30px; border-radius: 50%; background: var(--sky); display: grid; place-items: center; font-size: 12px; }
+  .wave i { display: flex; gap: 2px; align-items: center; } .wave i s { width: 3px; background: #8FB8E2; border-radius: 3px; text-decoration: none; }
+  .wave img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; object-position: top; }
+  .hero-r { background: #fff; border-radius: 24px; padding: 26px 28px; display: flex; flex-direction: column; }
+  .hero-r .hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
+  .hero-r ul { list-style: none; padding: 0; margin: 20px 0; font-size: 14.5px; line-height: 2; }
+  .hero-r li::before { content: '→ '; }
+  .team { display: flex; align-items: center; gap: 10px; margin-top: auto; font-size: 13px; }
+  .team .av { display: flex; } .team .av img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: top; border: 2px solid #fff; margin-left: -8px; background: var(--sky2); } .team .av img:first-child { margin-left: 0; }
+
+  /* numbered cards */
+  .sec { display: flex; justify-content: space-between; align-items: flex-end; margin: 42px 8px 20px; gap: 20px; }
+  .nums { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .num { position: relative; border-radius: 28px; overflow: hidden; min-height: 330px; padding: 18px; display: flex; flex-direction: column; justify-content: space-between; color: #fff; }
+  .num .bg { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .num .blob { position: absolute; inset: 0; }
+  .num > *:not(.bg):not(.blob) { position: relative; z-index: 2; }
+  .num .tl { display: flex; justify-content: space-between; align-items: flex-start; }
+  .num h3 { font-size: 28px; font-weight: 600; letter-spacing: -.02em; line-height: 1.1; margin: 0; text-shadow: 0 2px 10px rgba(0,0,0,.25); }
+  .num p { margin: 6px 0 12px; font-size: 14px; max-width: 85%; text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+  .n1 { background: #D7E8F7; } .n2 { background: var(--lime); } .n3 { background: #DCEBFA; }
+  /* stepper */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 16px; }
+  .step { border: 1px solid #e3e3e3; border-radius: 22px; padding: 16px; position: relative; }
+  .step b { font-size: 12px; color: var(--muted); font-weight: 600; } .step h4 { margin: 6px 0 4px; font-size: 17px; font-weight: 600; } .step p { margin: 0; font-size: 13px; color: var(--muted); }
+  .step.done { background: var(--lime); border-color: var(--lime2); } .step.now { background: var(--sky2); border-color: #9fc3ea; }
+  .step.now::after { content: 'sedang berjalan'; position: absolute; right: 12px; top: 12px; font-size: 10.5px; background: #fff; border-radius: 99px; padding: 2px 8px; border: 1px solid #9fc3ea; }
+
+  /* radar */
+  .tr { display: grid; grid-template-columns: 1fr 380px; gap: 18px; margin-top: 20px; }
+  .trend { display: grid; grid-template-columns: 84px 1fr auto; gap: 16px; align-items: center; padding: 14px 16px; border: 1px solid #e6e6e6; border-radius: 22px; margin-bottom: 12px; }
+  .trend .score { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font-size: 26px; font-weight: 600; border: 1.4px solid var(--ink); }
+  .trend h4 { margin: 0 0 4px; font-size: 17px; font-weight: 600; } .trend .angle { font-size: 13.5px; margin-top: 8px; padding: 8px 12px; border-radius: 14px; background: #F4F8FC; }
+  .hook { background: var(--ink); color: #fff; border-radius: 26px; padding: 20px; }
+  .hook input { width: 100%; font: inherit; border: none; border-radius: 99px; padding: 10px 16px; margin: 12px 0; font-size: 14px; }
+  .hooks { display: flex; flex-direction: column; gap: 7px; max-height: 470px; overflow-y: auto; }
+  .hk { background: #1f1f1f; border: 1px solid #333; border-radius: 16px; padding: 9px 12px; font-size: 13.5px; display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+  .hk button { background: var(--lime); color: var(--ink); border: none; border-radius: 99px; font-size: 11.5px; font-weight: 600; padding: 3px 10px; white-space: nowrap; }
+
+  /* kalender */
+  .cal { display: grid; grid-template-columns: 1fr 320px; gap: 18px; margin-top: 20px; }
+  .month { display: grid; grid-template-columns: repeat(7, 1fr); border: 1px solid #e3e3e3; border-radius: 22px; overflow: hidden; }
+  .month .dh { padding: 8px 10px; font-size: 12px; font-weight: 600; background: #F6F6F6; border-bottom: 1px solid #e3e3e3; }
+  .month .d { min-height: 92px; border-right: 1px solid #eee; border-bottom: 1px solid #eee; padding: 6px 7px; font-size: 12px; }
+  .month .d:nth-child(7n) { border-right: none; } .month .d.x { background: #fafafa; color: #bbb; } .month .d.today { background: #F4F8FC; }
+  .ev { display: flex; align-items: center; gap: 4px; margin-top: 4px; border-radius: 99px; padding: 2px 7px; font-size: 10.5px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; cursor: grab; }
+  .ev img { width: 14px; height: 14px; border-radius: 50%; object-fit: cover; object-position: top; flex: none; }
+  .e1 { background: #DCEBFA; } .e2 { background: #FBE0EC; } .e3 { background: #FFE6D2; } .e4 { background: var(--lime); }
+  .donut { width: 170px; height: 170px; border-radius: 50%; margin: 10px auto; background: conic-gradient(#9fc3ea 0 22%, #F2B3CE 22% 52%, #FFC49A 52% 70%, var(--lime2) 70% 100%); display: grid; place-items: center; }
+  .donut div { width: 104px; height: 104px; border-radius: 50%; background: #fff; display: grid; place-items: center; text-align: center; font-size: 12px; } .donut b { font-size: 24px; display: block; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; font-size: 12.5px; margin: 10px 0; }
+
+  /* performa */
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px 10px; border-bottom: 1px solid #e3e3e3; }
+  td { padding: 10px; border-bottom: 1px solid #f0f0f0; vertical-align: middle; }
+  td .th { width: 46px; height: 62px; border-radius: 12px; background: center/cover; display: inline-block; vertical-align: middle; margin-right: 10px; }
+  .lib { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+  .lib .card { background: #F4F8FC; border-color: #dbe8f5; }
+
+  /* bokem */
+  .bk { display: grid; grid-template-columns: 1fr 1.2fr; gap: 18px; margin-top: 20px; }
+  .bk .cover { width: 100%; border-radius: 22px; display: block; }
+  .chars { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+  .board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .bcol { background: #F6F6F6; border-radius: 20px; padding: 10px; min-height: 230px; } .bcol h5 { margin: 2px 4px 10px; font-size: 13px; font-weight: 600; }
+  .ep { background: #fff; border: 1px solid #e3e3e3; border-radius: 16px; padding: 10px; font-size: 12.5px; margin-bottom: 8px; cursor: pointer; } .ep b { display: block; font-size: 11px; color: var(--muted); font-weight: 600; }
+  .ep.sel { border-color: var(--ink); box-shadow: 0 4px 0 var(--ink); }
+  .beats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+  .beat { border-radius: 18px; padding: 12px; font-size: 13px; } .beat b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+
+  /* kol */
+  .rule { display: flex; align-items: center; gap: 14px; background: linear-gradient(90deg, var(--sky2), var(--lime)); border-radius: 24px; padding: 18px 22px; margin-top: 20px; font-size: 15px; }
+  .rule b { font-size: 22px; font-weight: 600; }
+  .kol { display: grid; grid-template-columns: 54px 1.4fr 1fr 1fr 1fr auto; gap: 14px; align-items: center; padding: 12px 16px; border: 1px solid #e6e6e6; border-radius: 22px; margin-top: 10px; font-size: 13.5px; }
+  .kol .av { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 18px; }
+  .kol.best { border: var(--line); background: #FBFDF6; }
+
+  .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(30px); background: var(--ink); color: #fff; padding: 11px 20px; border-radius: 99px; font-weight: 600; font-size: 13.5px; opacity: 0; transition: all .3s; z-index: 60; }
+  .toast.on { opacity: 1; transform: translateX(-50%); }
+  .foot { text-align: center; font-size: 12px; color: #8a8a8a; margin: 4px 0 22px; } .foot a { color: #555; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top">
+    <div class="brand"><i>✕✕</i> GOKS KONTEN</div>
+    <span class="sim">Simulasi · data contoh</span>
+    <div class="tabs" id="tabs">
+      <button class="on" data-v="beranda">Beranda</button><button data-v="radar">Radar Tren</button><button data-v="kalender">Kalender</button>
+      <button data-v="performa">Performa</button><button data-v="bokem">Bokem Beraksi</button><button data-v="kol">KOL</button>
+    </div>
+    <div class="me"><img src="../assets/people/felin.webp" alt="">Felin</div>
+  </div>
+
+  <!-- ===== BERANDA ===== -->
+  <section class="view on" id="v-beranda">
+    <div class="hero">
+      <div class="hero-l">
+        <div class="bub b1">Pagi! Ada 3 tren yang naik semalam, 1 cocok banget buat GODA 🔥<small>06.02 · Asisten AI</small></div>
+        <div class="wave"><b>▶</b><i></i><img src="../assets/people/felin.webp" alt=""></div>
+        <div class="bub b3">Hook terbaik minggu lalu: <b>"POV: pertama kali ngecas motor di kantor"</b>, retensi 3 detik 71% 📈<small>Rekap mingguan</small></div>
+      </div>
+      <div class="hero-r">
+        <div class="hd"><span class="chip">Kokpit Konten · GOKS Workdesk</span><span class="arrow">→</span></div>
+        <h1 class="ph"><span>Riset.</span> <span>Rekam.</span><br><span>Rilis.</span> <span class="f">Ulangi.</span></h1>
+        <ul><li>Tren umum jadi konten GODA dalam &lt; 24 jam</li><li>4 pilar konten tetap seimbang</li><li>AI bantu riset, tim yang berkarya</li></ul>
+        <div style="display:flex;gap:10px"><button class="btn" data-go="radar">Buka Radar Tren <span class="dot"></span></button><button class="btn dark" data-go="kalender">Lihat kalender →</button></div>
+        <div class="team"><div class="av"><img src="../assets/people/felin.webp" alt=""><img src="../assets/people/rizky.webp" alt=""><img src="../assets/people/chandra.webp" alt=""><img src="../assets/people/shafa.webp" alt=""></div><span>Felin, Rizky, Chandra, Shafa · <span class="muted">4 kreator aktif hari ini</span></span></div>
+      </div>
+    </div>
+
+    <div class="sec"><h2 class="h2">Kita bantu tim konten <span>GODA</span> jadi<br><span class="f">pionir tren</span> setiap minggu</h2><button class="btn">Pelajari alurnya <span class="dot"></span></button></div>
+    <div class="nums">
+      <div class="num n1"><div class="bg" style="background-image:url(../assets/art/s10.webp)"></div><div class="blob" style="background:radial-gradient(120% 70% at 0% 100%,rgba(0,0,0,.55),transparent 60%)"></div>
+        <div class="tl"><span class="chip b">tren hari ini</span><span class="arrow" data-go="radar">↗</span></div>
+        <div><h3>01/ Audio "kerja keras bagai kuda"</h3><p>Naik 320% di TikTok ID semalam. Skor cocok GODA: 92.</p><button class="btn" data-toast="Masuk kalender: besok 10.00 · Rizky">Jadikan konten <span class="dot"></span></button></div></div>
+      <div class="num n2"><div class="bg" style="background-image:url(../assets/art/s09.webp)"></div><div class="blob" style="background:radial-gradient(120% 70% at 0% 100%,rgba(0,0,0,.6),transparent 60%)"></div>
+        <div class="tl"><span class="chip l">jadwal minggu ini</span><span class="arrow" data-go="kalender">↗</span></div>
+        <div><h3>02/ 9 konten terjadwal</h3><p>2 belum ada talent · pilar Edukasi kurang 1.</p><button class="btn" data-go="kalender">Atur jadwal <span class="dot"></span></button></div></div>
+      <div class="num n3"><div class="bg" style="background-image:url(../assets/art/s03.webp)"></div><div class="blob" style="background:radial-gradient(120% 70% at 0% 100%,rgba(0,0,0,.6),transparent 60%)"></div>
+        <div class="tl"><span class="chip p">performa 7 hari</span><span class="arrow" data-go="performa">↗</span></div>
+        <div><h3>03/ 412 rb views</h3><p>Share rate 3,4% · 128 klik produk · 1 pola pemenang baru.</p><button class="btn" data-go="performa">Lihat rekap <span class="dot"></span></button></div></div>
+    </div>
+
+    <div class="sec" style="margin-top:36px"><h2 class="h2">Alur <span class="f">24 jam</span> hari ini</h2><span class="chip l">Target: 1 konten tren / minggu</span></div>
+    <div class="steps">
+      <div class="step done"><b>06.00 · otomatis</b><h4>Radar menangkap</h4><p>3 tren naik, 1 relevan</p></div>
+      <div class="step done"><b>09.00 · 15 menit</b><h4>Stand-up</h4><p>Pilih: audio "kerja keras"</p></div>
+      <div class="step now"><b>10.00 – 15.00</b><h4>Produksi cepat</h4><p>Template + talent Rizky</p></div>
+      <div class="step"><b>&lt; 06.00 besok</b><h4>Tayang</h4><p>Ukur & simpan pola</p></div>
+    </div>
+  </section>
+
+  <!-- ===== RADAR ===== -->
+  <section class="view" id="v-radar">
+    <div class="sec" style="margin-top:14px"><h2 class="h2">Radar <span class="f">tren</span> · Kamis, 3 Des 2026</h2><span class="chip">dirangkum AI pukul 06.00</span></div>
+    <div class="tr">
+      <div id="trends"></div>
+      <div class="hook">
+        <div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px;font-weight:600">✦ Generator hook</b><span class="chip l" style="color:var(--ink)">10 opsi</span></div>
+        <input id="topic" value="ngecas motor listrik di rumah">
+        <button class="btn" id="gen" style="width:100%;justify-content:center;margin-bottom:12px">Buat 10 hook</button>
+        <div class="hooks" id="hooks"></div>
+        <p style="font-size:12px;color:#aaa;margin:12px 4px 0">Hook final ditulis ulang tim dengan bahasa sendiri.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KALENDER ===== -->
+  <section class="view" id="v-kalender">
+    <div class="sec" style="margin-top:14px"><h2 class="h2">Kalender <span class="f">Desember 2026</span></h2>
+      <div style="display:flex;gap:6px"><span class="chip b">Edukasi</span><span class="chip p">Talent</span><span class="chip o">Event</span><span class="chip l">Series</span></div></div>
+    <div class="cal">
+      <div class="month" id="month"></div>
+      <div>
+        <div class="card"><b style="font-size:16px;font-weight:600">Keseimbangan pilar</b>
+          <div class="donut"><div><span><b>27</b>konten</span></div></div>
+          <div class="legend"><span>🟦 Edukasi 22%</span><span>🟥 Talent 30%</span><span>🟧 Event 18%</span><span>🟩 Series 30%</span></div></div>
+        <div class="card" style="margin-top:12px;background:#F4F8FC;border-color:#dbe8f5"><b style="font-weight:600">✦ Catatan AI</b><p style="font-size:13.5px;margin:6px 0 12px">Minggu depan kurang konten <b>Edukasi</b>. Saran: "Biaya ngecas sebulan vs bensin" (data dari tim e-com).</p>
+          <button class="btn dark" data-toast="Ditambahkan ke kalender · 10 Des · Chandra">Tambahkan ke 10 Des</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PERFORMA ===== -->
+  <section class="view" id="v-performa">
+    <div class="sec" style="margin-top:14px"><h2 class="h2">Performa <span class="f">7 hari</span> terakhir</h2><span class="chip">ditarik otomatis tiap pagi</span></div>
+    <div class="card" style="padding:8px 10px">
+      <table><thead><tr><th>Konten</th><th>Platform</th><th>Views</th><th>Retensi 3 dtk</th><th>Share</th><th>Klik produk</th><th></th></tr></thead><tbody id="perf"></tbody></table>
+    </div>
+    <div class="sec" style="margin-top:30px"><h2 class="h2">Pustaka <span class="f">yang berhasil</span></h2><span class="chip">pola dari 3 bulan terakhir</span></div>
+    <div class="lib">
+      <div class="card"><span class="chip b">Hook</span><h4 style="margin:10px 0 4px;font-size:17px;font-weight:600">POV + masalah harian</h4><p class="muted" style="margin:0;font-size:13.5px">"POV: ..." + situasi yang relate (antre bensin, kunci hilang). Retensi 3 detik rata-rata 64%.</p></div>
+      <div class="card"><span class="chip l">Durasi</span><h4 style="margin:10px 0 4px;font-size:17px;font-weight:600">21–28 detik</h4><p class="muted" style="margin:0;font-size:13.5px">Konten edukasi paling banyak ditonton sampai habis di rentang ini.</p></div>
+      <div class="card"><span class="chip p">Format</span><h4 style="margin:10px 0 4px;font-size:17px;font-weight:600">Karakter + roasting</h4><p class="muted" style="margin:0;font-size:13.5px">Format Bokem: share rate 2× rata-rata akun. Layak jadi seri rutin.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== BOKEM ===== -->
+  <section class="view" id="v-bokem">
+    <div class="sec" style="margin-top:14px"><h2 class="h2"><span>Bokem</span> <span class="f">Beraksi</span> · series tracker</h2><span class="chip o">Uji coba · 1–2 minggu sekali</span></div>
+    <div class="bk">
+      <div>
+        <img class="cover" src="../assets/art/bokem-cover.webp" alt="">
+        <div class="chars">
+          <div class="card"><b style="font-weight:600">Bokem</b><p class="muted" style="font-size:13px;margin:4px 0 0">Bocah kompleks. Polos, ceplas-ceplos, sok tahu, hobi roasting.</p><span class="chip" style="margin-top:8px">Talent: Rizki</span></div>
+          <div class="card"><b style="font-weight:600">Bokem 2</b><p class="muted" style="font-size:13px;margin:4px 0 0">Kameramen di luar frame. Cerewet, jadi kompor saat Bokem roasting.</p><span class="chip" style="margin-top:8px">Talent: Felin</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="board" id="board"></div>
+        <div class="card" style="margin-top:14px"><div style="display:flex;justify-content:space-between;align-items:center"><b id="ep-title" style="font-weight:600;font-size:16px"></b><span class="chip b">naskah 4 beat</span></div>
+          <div class="beats" id="beats"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KOL ===== -->
+  <section class="view" id="v-kol">
+    <div class="rule"><b>1 / minggu</b><span>Maksimal 1 konten KOL di-collab ke @godaindonesia. Sisanya tayang sebagai UGC di akun KOL + kode affiliate.</span></div>
+    <div class="sec" style="margin-top:28px"><h2 class="h2">Kandidat <span class="f">minggu ini</span></h2><span class="chip">nama akun = contoh</span></div>
+    <div id="kols"></div>
+  </section>
+</div>
+<p class="foot">Simulasi UI · data contoh · bagian dari GOKS Workdesk · <a href="../">kembali ke daftar kokpit</a></p>
+<div class="toast" id="toast"></div>
+
+<script>
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+function show(v) { $$('#tabs button').forEach((b) => b.classList.toggle('on', b.dataset.v === v)); $$('.view').forEach((s) => s.classList.toggle('on', s.id === 'v-' + v)); scrollTo({ top: 0, behavior: 'smooth' }); }
+let tt; function toast(m) { $('#toast').textContent = m; $('#toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('#toast').classList.remove('on'), 2200); }
+document.addEventListener('click', (e) => {
+  const n = e.target.closest('#tabs button'); if (n) return show(n.dataset.v);
+  const t = e.target.closest('[data-toast]'); if (t) return toast(t.dataset.toast);
+  const g = e.target.closest('[data-go]'); if (g) return show(g.dataset.go);
+  const ep = e.target.closest('.ep'); if (ep) return pickEp(+ep.dataset.i);
+  const p = e.target.closest('[data-pick]'); if (p) { $$('.kol').forEach((k) => k.classList.remove('best')); p.closest('.kol').classList.add('best'); toast('Dipilih untuk collab minggu ini'); }
+});
+// gelombang audio di hero
+document.querySelector('.wave i').innerHTML = Array.from({ length: 34 }, (_, i) => `<s style="height:${6 + Math.round(Math.abs(Math.sin(i * 1.7)) * 16)}px"></s>`).join('');
+
+/* ---- radar tren ---- */
+const TRENDS = [
+  { n: 'Audio "kerja keras bagai kuda"', src: 'TikTok Creative Center', g: '+320%', life: 'biasanya redup 5 hari', s: 92, a: 'POV antre bensin vs tinggal colok di rumah. Talent Rizky, 20 detik.' },
+  { n: '"Ternyata selama ini…" (format reveal)', src: 'TikTok Creative Center', g: '+140%', life: '±7 hari', s: 81, a: '"Ternyata selama ini aku buang Rp600 rb/bulan cuma buat bensin" → reveal GODA.' },
+  { n: 'Pencarian "motor listrik murah"', src: 'Google Trends', g: '+48%', life: 'naik sejak subsidi ramai dibahas', s: 77, a: 'Konten edukasi + SEO: "Sepeda listrik di bawah Rp10 jt, cocok buat siapa?"' },
+  { n: '#rekomendasikendaraan', src: 'Instagram hashtag', g: '+35%', life: '±10 hari', s: 64, a: 'Carousel 3 unit GODA per kebutuhan: kampus, kantor, antar anak.' },
+  { n: 'Vlog "day in my life" komuter', src: 'YouTube', g: '+22%', life: 'tren panjang', s: 58, a: 'Mini series komuter GODA bersama karyawan (EGC).' },
+];
+$('#trends').innerHTML = TRENDS.map((t, i) => `<div class="trend"><div class="score" style="background:${t.s >= 80 ? 'var(--lime)' : t.s >= 70 ? 'var(--sky2)' : '#fff'}">${t.s}</div>
+  <div><h4>${t.n}</h4><span class="chip">${t.src}</span> <span class="chip l">${t.g}</span> <span class="chip">${t.life}</span><div class="angle">✦ <b>Angle GODA:</b> ${t.a}</div></div>
+  <button class="btn ${i ? '' : 'dark'}" data-toast="Masuk kalender: ${t.n}">Jadikan konten</button></div>`).join('');
+const HOOKS = (x) => [`POV: pertama kali ${x}`, `Ternyata ${x} itu semudah ini`, `Jangan ${x} sebelum nonton ini`, `Hal yang nggak ada yang bilang soal ${x}`, `Aku coba ${x} selama 7 hari, hasilnya…`, `Tetangga kaget lihat aku ${x}`, `3 detik lagi kamu bakal pengen ${x}`, `Biaya ${x} sebulan? Siap-siap kaget`, `Emak: "kok nggak ke pom bensin?" Aku: ${x}`, `Kesalahan pemula soal ${x}`];
+function genHooks() { $('#hooks').innerHTML = HOOKS($('#topic').value.trim() || 'naik motor listrik').map((h) => `<div class="hk"><span>${h}</span><button data-toast="Hook disimpan ke draf naskah">Pakai</button></div>`).join(''); }
+$('#gen').addEventListener('click', () => { genHooks(); toast('10 hook dibuat · pilih & tulis ulang'); }); genHooks();
+
+/* ---- kalender ---- */
+const EV = { 2: [['e1', 'Biaya ngecas vs bensin', 'chandra']], 3: [['e4', 'Bokem EP 3 · syuting', 'rizky']], 4: [['e2', 'Day in my life komuter', 'felin']], 5: [['e3', 'Liputan dealer Bandung', 'shafa']],
+  8: [['e1', 'Cara rawat baterai', 'chandra']], 9: [['e2', 'Tren audio "kerja keras"', 'rizky']], 10: [['e1', '+ saran AI: edukasi', 'chandra']], 11: [['e4', 'Bokem EP 3 tayang', 'felin']],
+  12: [['e3', 'Kampanye 12.12', 'shafa'], ['e2', 'Live 12.12', 'felin']], 15: [['e1', 'Mitos vs fakta listrik', 'chandra']], 17: [['e2', 'Collab KOL minggu ini', 'chandra']], 19: [['e4', 'Bokem EP 4 · naskah', 'shafa']],
+  22: [['e3', 'Hari Ibu: antar anak', 'shafa']], 24: [['e2', 'Natal di jalan', 'felin']], 25: [['e4', 'Bokem EP 4 tayang', 'rizky']], 29: [['e1', 'Rekap 2026 GODA', 'chandra']], 31: [['e3', 'Countdown 2027', 'shafa']] };
+(function cal() {
+  let h = ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'].map((d) => `<div class="dh">${d}</div>`).join('');
+  for (let i = 0; i < 35; i++) {
+    // 1 Des 2026 jatuh hari Selasa, jadi kolom pertama = Senin 30 Nov
+    const n = i === 0 ? 30 : i <= 31 ? i : i - 31, other = i === 0 || i > 31;
+    h += `<div class="d ${other ? 'x' : ''} ${!other && n === 3 ? 'today' : ''}">${n}${other ? '' : (EV[n] || []).map(([c, t, p]) => `<div class="ev ${c}"><img src="../assets/people/${p}.webp" alt="">${t}</div>`).join('')}</div>`;
+  }
+  $('#month').innerHTML = h;
+})();
+
+/* ---- performa ---- */
+const PERF = [
+  ['POV: pertama kali ngecas motor di kantor', 'TikTok', '186 rb', '71%', '4,8%', '54', 's10', 1], ['Bokem EP 2: belanjaan nggak muat', 'TikTok', '94 rb', '66%', '6,1%', '31', 's11', 1],
+  ['3 alasan pilih sepeda listrik buat kampus', 'Instagram', '58 rb', '52%', '2,2%', '22', 's12', 0], ['Behind the scene foto produk 007 Sky', 'Instagram', '41 rb', '44%', '1,4%', '12', 's07', 0], ['Rekap 11.11 GODA', 'YouTube Shorts', '33 rb', '39%', '0,9%', '9', 's09', 0]];
+$('#perf').innerHTML = PERF.map(([t, p, v, r, s, k, img, w]) => `<tr><td><span class="th" style="background-image:url(../assets/art/${img}.webp)"></span>${t}</td><td>${p}</td><td><b>${v}</b></td><td>${r}</td><td>${s}</td><td>${k}</td><td>${w ? '<span class="chip l">✦ pola pemenang</span>' : ''}</td></tr>`).join('');
+
+/* ---- bokem ---- */
+const EPS = [
+  { c: 'Tayang', t: 'EP 1 · Kunci motor hilang', d: 'Emak ngomel kunci hilang → Bokem pamer fitur keyless', beats: ['"Mak, kuncinya dimakan tuyul ya?"', 'Emak panik, kunci motor bensin hilang lagi', 'Bokem: "GODA mah keyless, Mak. Tinggal tap."', 'Emak ngejar Bokem pakai sapu'] },
+  { c: 'Tayang', t: 'EP 2 · Belanjaan nggak muat', d: 'Bokem review keranjang & bagasi GODA', beats: ['"Mak, ini mau pindahan atau belanja?"', 'Belanjaan pasar menumpuk, motor penuh', 'Bagasi & keranjang GODA muat semua', '"Sisa tempat buat jajan Bokem!"'] },
+  { c: 'Editing', t: 'EP 3 · Bapak antre bensin', d: 'Bapak kesal antre bensin, Bokem tinggal colok di rumah', beats: ['"Pak, antre sembako ya?"', 'Antrean bensin mengular, Bapak telat kerja', 'Bokem: "Aku ngecas semalam, pagi tinggal gas."', 'Bokem lewat sambil dadah ke antrean'] },
+  { c: 'Naskah', t: 'EP 4 · Nggak perlu ganti oli', d: 'Motor listrik tanpa oli mesin', beats: ['"Bang, motornya haus oli terus ya?"', 'Biaya servis & ganti oli bulanan', 'GODA tanpa oli mesin, perawatan ringan', '"Uang olinya buat beli es krim aja"'] },
+  { c: 'Ide', t: 'EP 5 · Roasting knalpot brong', d: 'Motor modern, clean, tanpa suara knalpot', beats: ['"Bang, motornya lagi asma ya?"', 'Bising & bau asap tiap pagi', 'GODA senyap & clean', '"Dadah Bang, sisa uang jajanku banyak!"'] },
+];
+const COLS = ['Ide', 'Naskah', 'Editing', 'Tayang'];
+$('#board').innerHTML = COLS.map((c) => `<div class="bcol"><h5>${c}</h5>${EPS.map((e, i) => e.c === c ? `<div class="ep" data-i="${i}"><b>${e.t.split(' · ')[0]}</b>${e.t.split(' · ')[1]}</div>` : '').join('')}</div>`).join('');
+const BC = ['#DCEBFA', '#FBE0EC', 'var(--lime)', '#FFE6D2'];
+function pickEp(i) {
+  $$('.ep').forEach((e) => e.classList.toggle('sel', +e.dataset.i === i));
+  const e = EPS[i]; $('#ep-title').textContent = e.t + ' — ' + e.d;
+  $('#beats').innerHTML = ['Hook', 'Masalah', 'Solusi', 'Punchline'].map((b, j) => `<div class="beat" style="background:${BC[j]}"><b>${b}</b>${e.beats[j]}</div>`).join('');
+}
+pickEp(2);
+
+/* ---- kol ---- */
+const KOLS = [['@komuter.santai', 'Komuter Jakarta', '312 rb', '6,8%', 'Edukasi biaya harian', 1], ['@mamah.antarjemput', 'Ibu & keluarga', '128 rb', '5,1%', 'Antar anak sekolah', 0], ['@anak.kampus.irit', 'Mahasiswa', '205 rb', '4,2%', 'Kampus & hemat', 0], ['@ojol.cerita', 'Ojol', '96 rb', '3,9%', 'Driver hemat bensin', 0]];
+$('#kols').innerHTML = KOLS.map(([h, n, v, er, p, best], i) => `<div class="kol ${best ? 'best' : ''}"><div class="av" style="background:${['var(--lime)', '#FBE0EC', 'var(--sky2)', '#FFE6D2'][i]}">${h[1].toUpperCase()}</div>
+  <div><b style="font-weight:600">${h}</b><div class="muted" style="font-size:12.5px">${n}</div></div><div><span class="muted" style="font-size:12px">Views</span><br><b>${v}</b></div><div><span class="muted" style="font-size:12px">Engagement</span><br><b>${er}</b></div>
+  <div><span class="muted" style="font-size:12px">Cocok pilar</span><br>${p}</div><div>${best ? '<span class="chip l">✦ terbaik minggu ini</span> ' : ''}<button class="btn ${best ? 'dark' : ''}" data-pick>Pilih untuk collab</button></div></div>`).join('') +
+  '<p class="muted" style="font-size:12.5px;margin:12px 6px">Yang tidak dipilih tetap tayang sebagai UGC di akun KOL masing-masing + kode affiliate.</p>';
+</script>
+</body>
+</html>

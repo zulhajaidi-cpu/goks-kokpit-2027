@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kokpit AI · GOKS Workdesk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; min-height: 100vh; background: #111114; color: #fff; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; display: grid; place-items: center; }
+  main { max-width: 1120px; padding: 40px 24px; }
+  .eyebrow { display: inline-block; background: #D9F25B; color: #111; font-weight: 800; font-size: 12px; border-radius: 99px; padding: 4px 12px; }
+  h1 { font-size: 48px; letter-spacing: -.035em; margin: 14px 0 6px; line-height: 1.05; }
+  p.lead { color: #a9a9b4; font-size: 17px; margin: 0 0 34px; max-width: 640px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  a.k { display: flex; flex-direction: column; text-decoration: none; color: #111; background: #fff; border-radius: 26px; overflow: hidden; transition: transform .2s; }
+  a.k:hover { transform: translateY(-5px); }
+  .k .img { height: 210px; background: center/cover; position: relative; }
+  .k .img img { position: absolute; right: 14px; bottom: -26px; width: 96px; filter: drop-shadow(0 8px 10px rgba(0,0,0,.25)); }
+  .k .in { padding: 22px 22px 22px; flex: 1; display: flex; flex-direction: column; }
+  .k b { font-size: 22px; letter-spacing: -.02em; } .k span { color: #6e6e78; font-size: 14px; margin: 6px 0 16px; line-height: 1.5; flex: 1; }
+  .k i { font-style: normal; font-weight: 800; font-size: 13px; }
+  .live { color: #2f7d32; } .sim { color: #6C5CE7; }
+  .foot { margin-top: 30px; color: #77778a; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <span class="eyebrow">Plan 2027 · Creative OS</span>
+  <h1>Satu Workdesk,<br>tiga kokpit AI.</h1>
+  <p class="lead">Tiap tim punya asisten AI yang membaca data, merangkum, dan memberi saran. Tim yang memutuskan.</p>
+  <div class="grid">
+    <a class="k" href="desain/"><div class="img" style="background-image:url(assets/art/s07.webp)"><img src="assets/ikon/palette.webp" alt=""></div>
+      <div class="in"><b>Kokpit Desain</b><span>Form request + brief AI, antrean adil, radar tren visual, bank aset pintar, kalender KV.</span><i class="sim">● Simulasi UI →</i></div></a>
+    <a class="k" href="konten/"><div class="img" style="background-image:url(assets/art/s10.webp)"><img src="assets/ikon/clapper.webp" alt=""></div>
+      <div class="in"><b>Kokpit Konten</b><span>Radar tren viral, generator hook, kalender 4 pilar, performa, Bokem Beraksi, KOL.</span><i class="sim">● Simulasi UI →</i></div></a>
+    <a class="k" href="https://goda-ecommerce-dashboard.vercel.app" target="_blank" rel="noopener"><div class="img" style="background-image:url(assets/art/s04.webp)"><img src="assets/ikon/folder.webp" alt=""></div>
+      <div class="in"><b>Kokpit Commerce</b><span>Laba per order, funnel per platform, pantauan harga SRP, temuan otomatis, laporan tim.</span><i class="live">● Sudah live ↗</i></div></a>
+  </div>
+  <p class="foot">Kokpit Desain & Konten = simulasi tampilan dengan data contoh untuk presentasi Plan 2027.</p>
+</main>
+</body>
+</html>

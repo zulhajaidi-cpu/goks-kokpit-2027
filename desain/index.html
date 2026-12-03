@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kokpit Desain · GOKS Workdesk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #111114; --lime: #D9F25B; --lime2: #C6E33F; --violet: #7C6CF2; --violet2: #A99FF7; --orange: #FF8A1F; --paper: #F6F6F3; --muted: #6E6E78; --line: 1.5px solid #111114; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #E7E5F3; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: var(--ink); }
+  button { font: inherit; cursor: pointer; }
+  .frame { max-width: 1380px; margin: 22px auto; background: var(--ink); border-radius: 34px; padding: 12px 14px 16px; box-shadow: 0 30px 60px rgba(40,30,90,.18); }
+  /* top bar */
+  .top { display: flex; align-items: center; gap: 20px; padding: 6px 12px 14px; color: #fff; }
+  .logo { font-weight: 800; font-size: 21px; letter-spacing: -.02em; display: flex; align-items: center; gap: 8px; }
+  .logo i { width: 12px; height: 12px; border-radius: 50%; background: var(--lime); display: inline-block; }
+  .logo small { font-weight: 500; font-size: 12px; color: #9a9aa6; margin-left: 4px; }
+  nav { display: flex; gap: 4px; margin: 0 auto; }
+  nav button { background: none; border: none; color: #b9b9c4; padding: 8px 16px; border-radius: 99px; font-size: 13.5px; font-weight: 600; display: flex; gap: 7px; align-items: center; }
+  nav button.on { background: #2a2a31; color: #fff; }
+  nav button:hover { color: #fff; }
+  .me { display: flex; align-items: center; gap: 10px; }
+  .me img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: top; background: var(--lime); border: 2px solid var(--lime); }
+  .me b { font-size: 13.5px; display: block; } .me small { font-size: 11.5px; color: #9a9aa6; }
+  .sim { font-size: 11px; font-weight: 700; background: var(--lime); color: var(--ink); border-radius: 99px; padding: 3px 10px; }
+  .canvas { background: var(--paper); border-radius: 26px; padding: 30px 32px 34px; min-height: 760px; position: relative; overflow: hidden; }
+  .view { display: none; } .view.on { display: block; animation: fade .3s ease; }
+  @keyframes fade { from { opacity: 0; transform: translateY(6px); } }
+  h1 { font-size: 36px; margin: 0; letter-spacing: -.03em; font-weight: 800; }
+  h2 { font-size: 19px; margin: 0 0 12px; font-weight: 700; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 6px 0 0; font-size: 14px; }
+  .card { background: #fff; border: var(--line); border-radius: 22px; padding: 18px; }
+  .row { display: flex; gap: 18px; } .between { display: flex; justify-content: space-between; align-items: center; }
+  .pill { display: inline-flex; align-items: center; gap: 5px; border: 1.2px solid #c9c9d1; border-radius: 99px; padding: 2px 10px; font-size: 11.5px; font-weight: 600; color: #4a4a55; background: #fff; }
+  .pill.urg { background: #FFE1D6; border-color: #FFB89E; color: #B5401A; } .pill.ok { background: #EAF7C2; border-color: #C6E33F; color: #4D6110; } .pill.vi { background: #ECE9FF; border-color: #C9C2FB; color: #4A3DB5; }
+  .btn { background: var(--ink); color: #fff; border: none; border-radius: 99px; padding: 10px 18px; font-weight: 700; font-size: 13px; }
+  .btn.lime { background: var(--lime); color: var(--ink); border: var(--line); } .btn.ghost { background: #fff; color: var(--ink); border: var(--line); }
+  .bar { height: 7px; background: #E6E6EA; border-radius: 99px; overflow: hidden; } .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--violet), var(--violet2)); border-radius: 99px; }
+  .ico { width: 64px; height: 64px; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(0,0,0,.12)); }
+
+  /* ringkasan */
+  .hello { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; margin-bottom: 26px; }
+  .stats { display: flex; gap: 12px; }
+  .stat { border: var(--line); border-radius: 16px; padding: 10px 16px 10px 12px; display: flex; gap: 10px; align-items: center; min-width: 150px; }
+  .stat b { font-size: 22px; display: block; line-height: 1; } .stat small { font-size: 11.5px; color: #4a4a55; font-weight: 600; }
+  .stat .dot { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; font-size: 17px; background: rgba(255,255,255,.7); border: 1.2px solid rgba(0,0,0,.08); }
+  .s1 { background: #FFF3C4; } .s2 { background: #ECE9FF; } .s3 { background: #EAF7C2; } .s4 { background: #FFE4D6; }
+  .grid-main { display: grid; grid-template-columns: 1.7fr 1fr; gap: 22px; }
+  .hero { position: relative; display: grid; grid-template-columns: 150px 1fr auto; gap: 18px; align-items: center; padding: 20px 22px; overflow: hidden; }
+  .hero .blob { position: absolute; left: -40px; top: -40px; width: 230px; height: 230px; background: var(--lime); border-radius: 46% 54% 60% 40% / 50% 42% 58% 50%; z-index: 0; }
+  .hero > * { position: relative; }
+  .hero img { width: 130px; filter: drop-shadow(0 10px 12px rgba(0,0,0,.18)); }
+  .hero h3 { font-size: 26px; margin: 4px 0 10px; letter-spacing: -.02em; }
+  .hero .meta { font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+  .hero .bar { width: 260px; }
+  .roundbtns { display: flex; gap: 8px; position: absolute; top: -12px; right: 120px; }
+  .roundbtns span { width: 40px; height: 40px; border-radius: 50%; border: var(--line); background: var(--lime); display: grid; place-items: center; font-size: 16px; }
+  .roundbtns span + span { background: #fff; }
+  .reqs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 14px; }
+  .req { display: grid; grid-template-columns: 1fr 92px; gap: 6px; padding: 14px 14px 14px 16px; position: relative; overflow: hidden; min-height: 118px; transition: transform .2s, box-shadow .2s; }
+  .req:hover { transform: translateY(-3px); box-shadow: 0 8px 0 var(--ink); }
+  .req .tag { font-size: 11.5px; color: var(--violet); font-weight: 700; display: flex; gap: 5px; align-items: center; }
+  .req h4 { margin: 5px 0 8px; font-size: 15.5px; letter-spacing: -.01em; }
+  .req .who { font-size: 11.5px; color: var(--muted); display: flex; gap: 6px; align-items: center; margin-top: 6px; flex-wrap: wrap; }
+  .req .who img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: top; border: 1.5px solid #111; }
+  .req .art { position: relative; }
+  .req .art::before { content: ''; position: absolute; right: -30px; top: -30px; bottom: -30px; width: 120px; background: var(--lime); border-radius: 60% 0 0 60%; border-left: var(--line); }
+  .req .art img { position: relative; width: 86px; margin-top: 4px; filter: drop-shadow(0 8px 10px rgba(0,0,0,.15)); }
+  .seeall { margin-top: 14px; width: 100%; text-align: center; padding: 11px; font-weight: 700; font-size: 13.5px; border-radius: 16px; border: var(--line); background: #fff; }
+  .side { display: flex; flex-direction: column; gap: 18px; }
+  .streak { transform: rotate(4deg); box-shadow: -10px 14px 0 rgba(0,0,0,.08); margin-top: -8px; z-index: 2; padding: 20px 22px; }
+  .streak h3 { margin: 0; font-size: 22px; letter-spacing: -.02em; line-height: 1.15; }
+  .streak .n { font-size: 30px; font-weight: 800; display: flex; align-items: center; gap: 4px; }
+  .days { display: flex; gap: 6px; margin: 14px 0 16px; }
+  .days span { width: 34px; height: 34px; border-radius: 50%; border: var(--line); display: grid; place-items: center; font-size: 12px; font-weight: 700; }
+  .days span.on { background: var(--lime); }
+  .xp { display: grid; grid-template-columns: 130px 1fr auto; gap: 10px; align-items: center; font-size: 12.5px; font-weight: 600; margin-bottom: 9px; }
+  .xp .bar { height: 12px; border: 1.2px solid #111; background: #f0f0f2; } .xp .bar i { background: linear-gradient(90deg, #2EC4B6, #5FE0C9); }
+  .xp small { font-size: 11px; color: var(--muted); }
+  .ai { background: linear-gradient(135deg, #7C6CF2, #9D8FFB); color: #fff; border: var(--line); position: relative; overflow: hidden; }
+  .ai img { position: absolute; right: -6px; bottom: -8px; width: 96px; }
+  .ai p { margin: 6px 0 14px; font-size: 13.5px; line-height: 1.5; max-width: 78%; }
+  .ai h2 { color: #fff; display: flex; gap: 8px; align-items: center; } .ai .btn { background: #fff; color: var(--ink); } .ai .btn.ghost { background: transparent; color: #fff; border-color: #fff; }
+  .load .person { display: grid; grid-template-columns: 34px 1fr 50px; gap: 10px; align-items: center; margin: 10px 0; font-size: 13px; font-weight: 600; }
+  .load img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: top; border: 1.5px solid #111; }
+  .load .bar { height: 10px; } .load .bar i { background: var(--lime2); }
+
+  /* request */
+  .req2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+  label { display: block; font-size: 12px; font-weight: 700; margin: 10px 0 5px; }
+  input, select, textarea { width: 100%; font: inherit; font-size: 13.5px; border: var(--line); border-radius: 12px; padding: 9px 12px; background: #fff; }
+  textarea { min-height: 96px; resize: vertical; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .brief { background: #FFFDF3; position: relative; }
+  .brief ol { padding-left: 0; list-style: none; margin: 8px 0 0; counter-reset: b; }
+  .brief li { counter-increment: b; display: grid; grid-template-columns: 30px 1fr; gap: 10px; padding: 10px 0; border-bottom: 1px dashed #d6d1b8; font-size: 13.5px; }
+  .brief li::before { content: counter(b); width: 26px; height: 26px; border-radius: 8px; background: var(--lime); border: 1.2px solid #111; display: grid; place-items: center; font-weight: 800; font-size: 12px; }
+  .brief li b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .brief .empty { color: #b0aa92; font-style: italic; }
+  .warn { margin-top: 12px; background: #FFE1D6; border: 1.2px solid #FFB89E; color: #8a2f10; border-radius: 12px; padding: 9px 12px; font-size: 12.5px; font-weight: 600; }
+  .warn.okk { background: #EAF7C2; border-color: #C6E33F; color: #3f500c; }
+  .kanban { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+  .col { background: #EEEEF0; border-radius: 18px; padding: 12px; min-height: 160px; }
+  .col h4 { margin: 0 0 10px; font-size: 13px; display: flex; justify-content: space-between; }
+  .kc { background: #fff; border: var(--line); border-radius: 14px; padding: 10px 12px; margin-bottom: 9px; font-size: 13px; font-weight: 600; }
+  .kc small { display: flex; justify-content: space-between; margin-top: 6px; font-weight: 500; color: var(--muted); font-size: 11.5px; }
+
+  /* radar */
+  .trends { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 18px; }
+  .mood { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 70px; gap: 6px; margin: 12px 0; }
+  .mood div { border-radius: 10px; border: 1.2px solid #111; overflow: hidden; display: grid; place-items: center; font-weight: 800; }
+  .src { display: flex; gap: 5px; flex-wrap: wrap; margin: 8px 0 12px; }
+  .fit { background: #111; color: #fff; border-radius: 22px; padding: 18px 22px; margin-top: 18px; display: flex; gap: 18px; align-items: center; }
+  .fit img { width: 70px; } .fit b { color: var(--lime); }
+
+  /* bank aset */
+  .search { display: flex; gap: 10px; align-items: center; background: #fff; border: var(--line); border-radius: 99px; padding: 6px 6px 6px 18px; font-size: 15px; }
+  .search input { border: none; padding: 8px 0; font-size: 15px; } .search input:focus { outline: none; }
+  .chips { display: flex; gap: 8px; margin: 14px 0 18px; flex-wrap: wrap; }
+  .chips button { border: var(--line); background: #fff; border-radius: 99px; padding: 6px 14px; font-size: 12.5px; font-weight: 700; }
+  .chips button.on { background: var(--ink); color: #fff; }
+  .bank { display: grid; grid-template-columns: 220px 1fr; gap: 22px; }
+  .tree { font-size: 13px; line-height: 2; } .tree b { display: block; } .tree span { display: block; padding-left: 16px; color: var(--muted); }
+  .assets { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .asset { border: var(--line); border-radius: 16px; background: #fff; overflow: hidden; cursor: pointer; transition: transform .2s; }
+  .asset:hover { transform: translateY(-3px); }
+  .asset .th { height: 130px; background: #eee center/cover; border-bottom: var(--line); }
+  .asset .in { padding: 9px 11px; } .asset .fn { font-size: 11px; font-family: ui-monospace, Consolas, monospace; color: #333; word-break: break-all; }
+  .asset .tg { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 6px; } .asset .tg span { font-size: 10.5px; background: #ECE9FF; color: #4A3DB5; border-radius: 99px; padding: 1px 7px; font-weight: 600; }
+  .noresult { grid-column: 1 / -1; text-align: center; padding: 30px; color: var(--muted); }
+  .drawer { position: fixed; right: 0; top: 0; bottom: 0; width: 360px; background: #fff; border-left: var(--line); padding: 22px; transform: translateX(105%); transition: transform .3s; z-index: 40; overflow-y: auto; }
+  .drawer.on { transform: none; } .drawer img { width: 100%; border-radius: 14px; border: var(--line); }
+  .fmts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+
+  /* kalender */
+  .tl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 18px; }
+  .season { padding: 0; overflow: hidden; } .season .hd { padding: 16px 18px; border-bottom: var(--line); } .season .bd { padding: 14px 18px 18px; font-size: 13px; }
+  .season .hd b { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; } .season .hd h3 { margin: 4px 0 0; font-size: 19px; }
+  .months { display: grid; grid-template-columns: repeat(12, 1fr); gap: 4px; margin-top: 18px; font-size: 11px; font-weight: 700; text-align: center; color: var(--muted); }
+  .months div { padding: 6px 0; border-radius: 8px; background: #EEEEF0; } .months div.hot { background: var(--lime); color: var(--ink); border: 1.2px solid #111; }
+
+  .toast { position: fixed; left: 50%; bottom: 28px; transform: translateX(-50%) translateY(30px); background: var(--ink); color: #fff; padding: 11px 20px; border-radius: 99px; font-weight: 700; font-size: 13.5px; opacity: 0; transition: all .3s; z-index: 60; display: flex; gap: 8px; align-items: center; }
+  .toast.on { opacity: 1; transform: translateX(-50%); } .toast i { width: 9px; height: 9px; border-radius: 50%; background: var(--lime); }
+  .foot { text-align: center; font-size: 12px; color: #8a879e; margin: 4px 0 22px; }
+  .foot a { color: #5a5480; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="top">
+    <div class="logo"><i></i>goks<small>Kokpit Desain</small></div>
+    <nav id="nav">
+      <button class="on" data-v="ringkasan">◫ Ringkasan</button>
+      <button data-v="request">✎ Request</button>
+      <button data-v="radar">◎ Radar Tren</button>
+      <button data-v="aset">▣ Bank Aset</button>
+      <button data-v="kalender">◷ Kalender KV</button>
+    </nav>
+    <span class="sim">Simulasi · data contoh</span>
+    <div class="me"><img src="../assets/people/raihan.webp" alt=""><div><b>Hai, Raihan!</b><small>Desain · GODA</small></div></div>
+  </div>
+
+  <div class="canvas">
+    <!-- ===== RINGKASAN ===== -->
+    <section class="view on" id="v-ringkasan">
+      <div class="hello">
+        <div><h1>Selamat pagi, Raihan!</h1><p class="sub">Antrean minggu ini 62% selesai, 2 request mendekati deadline ⚡</p></div>
+        <div class="stats">
+          <div class="stat s1"><span class="dot">📥</span><div><b>7</b><small>Request aktif</small></div></div>
+          <div class="stat s2"><span class="dot">⏱</span><div><b>2,4</b><small>Hari rata-rata selesai</small></div></div>
+          <div class="stat s3"><span class="dot">✓</span><div><b>96%</b><small>Tepat SLA</small></div></div>
+          <div class="stat s4"><span class="dot">🗂</span><div><b>1.248</b><small>Aset di bank</small></div></div>
+        </div>
+      </div>
+      <div class="grid-main">
+        <div>
+          <h2>Sedang dikerjakan</h2>
+          <div class="card hero">
+            <div class="blob"></div>
+            <img src="../assets/ikon/poster.webp" alt="">
+            <div>
+              <span class="pill vi">◆ Key Visual · Marketing</span>
+              <h3>KV Ramadan & Lebaran 2027</h3>
+              <div class="meta"><b>46%</b> dari 100% · deadline 15 Jan 2027</div>
+              <div class="bar"><i style="width:46%"></i></div>
+            </div>
+            <button class="btn" data-toast="Membuka file KV Ramadan…">Lanjutkan</button>
+            <div class="roundbtns"><span>🔔</span><span>⋯</span></div>
+          </div>
+
+          <div class="between" style="margin-top:26px"><h2 style="margin:0">Request masuk</h2>
+            <div class="chips" style="margin:0"><button class="on">Semua</button><button>Mendesak</button><button>Belum ada PIC</button></div></div>
+          <div class="reqs">
+            <div class="card req"><div><div class="tag">▣ Banner e-com</div><h4>Banner 12.12 Shopee · GD 003 Hijau</h4><span class="pill urg">Mendesak · 3 hari</span>
+              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan · dari E-commerce</div></div><div class="art"><img src="../assets/ikon/palette.webp" alt=""></div></div>
+            <div class="card req"><div><div class="tag">▣ Feed</div><h4>Feed promo 001 Lemon</h4><span class="pill">Normal · 5 hari</span>
+              <div class="who"><img src="../assets/people/raihan.webp" alt="">Raihan · dari Marketing</div></div><div class="art"><img src="../assets/ikon/poster.webp" alt=""></div></div>
+            <div class="card req"><div><div class="tag">▣ Cetak</div><h4>Poster dealer Bandung</h4><span class="pill">Normal · 6 hari</span>
+              <div class="who"><span class="pill urg" style="font-size:10.5px">Belum ada PIC</span> dari Sales</div></div><div class="art"><img src="../assets/ikon/folder.webp" alt=""></div></div>
+            <div class="card req"><div><div class="tag">▣ Video</div><h4>Thumbnail Bokem Beraksi EP 3</h4><span class="pill ok">Normal · 4 hari</span>
+              <div class="who"><img src="../assets/people/awan.webp" alt="">Awan · dari Konten</div></div><div class="art"><img src="../assets/ikon/clapper.webp" alt=""></div></div>
+          </div>
+          <button class="seeall" data-go="request">Lihat semua request ↗</button>
+        </div>
+
+        <div class="side">
+          <div class="card streak">
+            <div class="between"><h3>Streak tepat<br>waktu 5 hari</h3><span class="n">⚡ 31</span></div>
+            <div class="days"><span class="on">S</span><span class="on">S</span><span class="on">R</span><span class="on">K</span><span class="on">J</span><span>S</span><span>M</span></div>
+            <div class="xp">Key Visual<div class="bar"><i style="width:88%"></i></div><small>4.712 XP</small></div>
+            <div class="xp">Banner Marketplace<div class="bar"><i style="width:80%"></i></div><small>4.328 XP</small></div>
+            <div class="xp">Motion<div class="bar"><i style="width:52%"></i></div><small>2.810 XP</small></div>
+            <div class="xp">Foto Produk<div class="bar"><i style="width:30%"></i></div><small>1.561 XP</small></div>
+            <small style="color:var(--muted);font-size:11px">EXP tersambung ke GODA Arena di GOKS Workdesk</small>
+          </div>
+          <div class="card ai">
+            <h2>✦ Asisten AI</h2>
+            <p>Brief "Poster dealer Bandung" dari Sales belum punya <b>pesan utama</b>. Draf brief 1 halaman sudah aku siapkan dari chat mereka.</p>
+            <div class="row" style="gap:8px"><button class="btn" data-go="request">Lihat draf</button><button class="btn ghost" data-toast="Dikembalikan ke peminta dengan catatan">Kembalikan</button></div>
+            <img src="../assets/ikon/robot.webp" alt="">
+          </div>
+          <div class="card load">
+            <div class="between"><h2 style="margin:0">Beban kerja tim</h2><span class="pill ok">Seimbang</span></div>
+            <div class="person"><img src="../assets/people/raihan.webp" alt="">Raihan<div class="bar"><i style="width:57%"></i></div></div>
+            <div class="person"><img src="../assets/people/awan.webp" alt="">Awan<div class="bar"><i style="width:43%"></i></div></div>
+            <small style="color:var(--muted);font-size:11.5px">AI menyarankan "Poster dealer Bandung" → Awan (antrean lebih ringan)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REQUEST ===== -->
+    <section class="view" id="v-request">
+      <h1>Request desain</h1><p class="sub">Satu pintu untuk semua permintaan. AI merapikan jadi brief 1 halaman, tim yang memutuskan.</p>
+      <div class="req2" style="margin-top:22px">
+        <div class="card">
+          <h2>Form request</h2>
+          <div class="two"><div><label>Nama peminta</label><input id="f-nama" value="Dimas"></div>
+            <div><label>Divisi</label><select id="f-div"><option>Sales</option><option>Marketing</option><option>Dealer</option><option>E-com</option><option>Lainnya</option></select></div></div>
+          <div class="two"><div><label>Jenis</label><select id="f-jenis"><option>Poster</option><option>Feed</option><option>Story</option><option>Banner e-com</option><option>Video</option><option>Cetak</option></select></div>
+            <div><label>Deadline</label><input id="f-dl" type="date" value="2026-12-12"></div></div>
+          <label>Urgensi</label>
+          <div class="chips" style="margin:0" id="f-urg"><button class="on">Normal (min. 5 hari kerja)</button><button>Mendesak (2–4 hari)</button></div>
+          <label>Ceritakan kebutuhanmu</label>
+          <textarea id="f-cerita">Mau poster buat dealer Bandung, buat pameran akhir tahun, ada promo cicilan 0% unit GD 003, ukurannya A3 sama versi IG juga ya</textarea>
+          <label>Pesan utama (1 kalimat)</label>
+          <input id="f-pesan" placeholder="contoh: Cicilan 0% GD 003, cuma bulan ini">
+          <div class="row" style="margin-top:16px"><button class="btn" id="kirim">Kirim request</button><button class="btn ghost" data-toast="Aset terlampir (contoh)">＋ Lampirkan aset</button></div>
+        </div>
+        <div class="card brief">
+          <div class="between"><h2 style="margin:0">✦ Brief AI · 1 halaman</h2><span class="pill vi">diperbarui otomatis</span></div>
+          <ol id="brief"></ol>
+          <div class="warn" id="warn"></div>
+        </div>
+      </div>
+      <h2 style="margin-top:28px">Antrean</h2>
+      <div class="kanban">
+        <div class="col"><h4>Masuk <span>2</span></h4><div class="kc">Poster dealer Bandung<small><span>Sales</span><span>6 hari</span></small></div><div class="kc">Story promo Natal<small><span>Marketing</span><span>8 hari</span></small></div></div>
+        <div class="col"><h4>Dikerjakan <span>3</span></h4><div class="kc">KV Ramadan & Lebaran 2027<small><span>Raihan</span><span>15 Jan</span></small></div><div class="kc">Banner 12.12 · GD 003 Hijau<small><span>Awan</span><span style="color:#B5401A">3 hari</span></small></div><div class="kc">Thumbnail Bokem EP 3<small><span>Awan</span><span>4 hari</span></small></div></div>
+        <div class="col"><h4>Revisi <span>1</span></h4><div class="kc">Feed promo 001 Lemon<small><span>Revisi 1/2</span><span>5 hari</span></small></div></div>
+        <div class="col"><h4>Selesai <span>14</span></h4><div class="kc">Banner 11.11 Shopee<small><span>2,1 hari</span><span>✓ tepat SLA</span></small></div><div class="kc">Infografis spek 007 Sky<small><span>1,5 hari</span><span>✓ tepat SLA</span></small></div></div>
+      </div>
+    </section>
+
+    <!-- ===== RADAR TREN ===== -->
+    <section class="view" id="v-radar">
+      <div class="between"><div><h1>Radar tren visual</h1><p class="sub">Dirangkum AI tiap Senin dari Pinterest Trends, Behance, dan laporan tren Adobe & Canva.</p></div><span class="pill vi">Minggu 49 · 2026</span></div>
+      <div class="trends">
+        <div class="card"><span class="pill ok">▲ naik</span><h2 style="margin-top:8px">Local Flavor</h2><p class="sub" style="margin:0">Rasa Indonesia yang membumi: motif, warna pasar, tipografi tangan.</p>
+          <div class="mood">
+            <div style="background:repeating-linear-gradient(45deg,#B5401A 0 6px,#F2C14E 6px 12px)"></div>
+            <div style="background:#2F6B45;color:#F2C14E;font-size:22px">Aa</div>
+            <div style="background:radial-gradient(circle,#F2C14E 30%,#B5401A 31%) 0 0/18px 18px"></div>
+            <div style="background:#F6E7C8;color:#B5401A;font-size:13px">pasar<br>pagi</div>
+            <div style="background:url(../assets/art/s08.webp) center/cover" data-img></div>
+            <div style="background:linear-gradient(#D96C3B,#F2C14E)"></div>
+          </div>
+          <div class="src"><span class="pill">Adobe Trends 2026</span><span class="pill">Behance</span></div>
+          <button class="btn lime" data-toast="Moodboard 'Local Flavor' dibuat">Jadikan moodboard</button></div>
+        <div class="card"><span class="pill ok">▲ naik</span><h2 style="margin-top:8px">Imperfect by Design</h2><p class="sub" style="margin:0">Kolase, tekstur kertas, potongan miring, terasa dibuat tangan.</p>
+          <div class="mood">
+            <div style="background:#EDE6D6;transform:rotate(-3deg)"><span style="background:#111;color:#fff;padding:2px 6px;font-size:11px">CUT</span></div>
+            <div style="background:url(../assets/art/s07.webp) center/cover;transform:rotate(2deg)"></div>
+            <div style="background:repeating-linear-gradient(0deg,#fff 0 3px,#e8e3d6 3px 4px)"></div>
+            <div style="background:#D9F25B;font-size:20px;transform:rotate(-4deg)">!!</div>
+            <div style="background:#ECE9FF;border-style:dashed"></div>
+            <div style="background:#111;color:#D9F25B;font-size:12px;transform:rotate(3deg)">zine</div>
+          </div>
+          <div class="src"><span class="pill">Canva Design Trends</span><span class="pill">Pinterest</span></div>
+          <button class="btn lime" data-toast="Moodboard 'Imperfect by Design' dibuat">Jadikan moodboard</button></div>
+        <div class="card"><span class="pill">● stabil</span><h2 style="margin-top:8px">Tipografi Besar</h2><p class="sub" style="margin:0">Huruf besar, tebal, kadang terdistorsi. Pesan terbaca dari jauh.</p>
+          <div class="mood">
+            <div style="background:#111;color:#fff;font-size:30px;letter-spacing:-2px">GO</div>
+            <div style="background:#FF8A1F;color:#111;font-size:30px">DA</div>
+            <div style="background:#fff;font-size:11px;text-align:center">RAPI<br>DULU</div>
+            <div style="background:#7C6CF2;color:#fff;font-size:26px;font-style:italic">12</div>
+            <div style="background:#D9F25B;font-size:26px">.12</div>
+            <div style="background:#fff;color:#111;font-size:9px;line-height:1">BARU<br>NGEBUT<br>!!!</div>
+          </div>
+          <div class="src"><span class="pill">Adobe Express 2026</span><span class="pill">Pinterest</span></div>
+          <button class="btn lime" data-toast="Moodboard 'Tipografi Besar' dibuat">Jadikan moodboard</button></div>
+      </div>
+      <div class="fit"><img src="../assets/ikon/robot.webp" alt=""><div><b>Cocok untuk GODA minggu ini:</b> kolase + tipografi besar untuk KV 12.12. Pinterest Predicts 2027 rilis 10 Desember, aku rangkum begitu keluar.</div><button class="btn lime" style="margin-left:auto" data-toast="Saran dikirim ke brief KV 12.12">Pakai di KV 12.12</button></div>
+    </section>
+
+    <!-- ===== BANK ASET ===== -->
+    <section class="view" id="v-aset">
+      <h1>Bank aset</h1><p class="sub">Semua foto, 3D, KV, dan template diberi tag otomatis oleh AI. Cari pakai kalimat biasa.</p>
+      <div class="search" style="margin-top:20px">🔍<input id="q" placeholder="Cari: GD 003 hijau lifestyle outdoor"><button class="btn" id="qbtn">Cari</button></div>
+      <div class="chips" id="kat"><button class="on" data-k="">Semua</button><button data-k="produk">Produk</button><button data-k="kv">KV</button><button data-k="video">Video</button><button data-k="template">Template</button><button data-k="karakter">Karakter</button></div>
+      <div class="bank">
+        <div class="card tree"><b>📁 GODA_ASSET</b><span>01_PRODUK</span><span>02_KV / 2027_Ramadan</span><span>03_VIDEO / BROLL</span><span>04_TEMPLATE</span><span>05_LOGO_BRAND</span><span>ARSIP</span>
+          <div style="margin-top:12px;font-size:11.5px;line-height:1.5;color:var(--muted)">Penamaan: [TANGGAL]_[PRODUK]_[JENIS]_[VERSI]</div></div>
+        <div class="assets" id="assets"></div>
+      </div>
+    </section>
+
+    <!-- ===== KALENDER KV ===== -->
+    <section class="view" id="v-kalender">
+      <h1>Kalender Key Visual 2027</h1><p class="sub">Satu wajah di semua kanal. KV siap jauh sebelum musimnya mulai.</p>
+      <div class="months"><div class="hot">Jan</div><div class="hot">Feb</div><div class="hot">Mar</div><div>Apr</div><div class="hot">Mei</div><div class="hot">Jun</div><div class="hot">Jul</div><div class="hot">Agu</div><div class="hot">Sep</div><div class="hot">Okt</div><div class="hot">Nov</div><div class="hot">Des</div></div>
+      <div class="tl">
+        <div class="card season"><div class="hd" style="background:#FFF3C4"><b>Jan – Mar</b><h3>Imlek + Ramadan + Lebaran</h3></div><div class="bd">Imlek 6 Feb · 1 Ramadan 8 Feb · Lebaran ±9–10 Mar<br><br><b>KV siap pertengahan Januari</b><div class="bar" style="margin:10px 0 6px"><i style="width:46%"></i></div><span class="pill vi">Dikerjakan · 46%</span></div></div>
+        <div class="card season"><div class="hd" style="background:#EAF7C2"><b>Jun – Jul</b><h3>Mid-year</h3></div><div class="bd">Liburan sekolah, tahun ajaran baru, 7.7<br><br><b>KV siap akhir Mei</b><div class="bar" style="margin:10px 0 6px"><i style="width:0"></i></div><span class="pill">Belum mulai</span></div></div>
+        <div class="card season"><div class="hd" style="background:#FFE1D6"><b>Agustus</b><h3>Kemerdekaan</h3></div><div class="bd">17 Agustus, kampanye merah-putih<br><br><b>KV siap akhir Juli</b><div class="bar" style="margin:10px 0 6px"><i style="width:0"></i></div><span class="pill">Belum mulai</span></div></div>
+        <div class="card season"><div class="hd" style="background:#ECE9FF"><b>Sep – Des</b><h3>Akhir tahun</h3></div><div class="bd">9.9 · 10.10 · 11.11 · 12.12 · Natal<br><br><b>KV siap akhir Agustus</b><div class="bar" style="margin:10px 0 6px"><i style="width:0"></i></div><span class="pill">Belum mulai</span></div></div>
+      </div>
+    </section>
+  </div>
+</div>
+<p class="foot">Simulasi UI · data contoh · bagian dari GOKS Workdesk · <a href="../">kembali ke daftar kokpit</a></p>
+
+<div class="drawer" id="drawer"></div>
+<div class="toast" id="toast"><i></i><span></span></div>
+
+<script>
+const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+function show(v) { $$('#nav button').forEach((b) => b.classList.toggle('on', b.dataset.v === v)); $$('.view').forEach((s) => s.classList.toggle('on', s.id === 'v-' + v)); scrollTo({ top: 0, behavior: 'smooth' }); }
+let tt; function toast(m) { $('#toast span').textContent = m; $('#toast').classList.add('on'); clearTimeout(tt); tt = setTimeout(() => $('#toast').classList.remove('on'), 2200); }
+document.addEventListener('click', (e) => {
+  const n = e.target.closest('#nav button'); if (n) return show(n.dataset.v);
+  const g = e.target.closest('[data-go]'); if (g) return show(g.dataset.go);
+  const t = e.target.closest('[data-toast]'); if (t) return toast(t.dataset.toast);
+  const ch = e.target.closest('.chips button'); if (ch) { ch.parentNode.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b === ch)); if (ch.parentNode.id === 'f-urg') brief(); if (ch.dataset.k !== undefined) renderAssets(); }
+  const a = e.target.closest('.asset'); if (a) openAsset(+a.dataset.i);
+  if (e.target.closest('[data-close]') || (!e.target.closest('#drawer') && !a && $('#drawer').classList.contains('on'))) $('#drawer').classList.remove('on');
+});
+
+/* ---- brief AI (simulasi): merapikan isian form jadi 6 poin ---- */
+function brief() {
+  const nama = $('#f-nama').value.trim() || '—', div = $('#f-div').value, jenis = $('#f-jenis').value, cerita = $('#f-cerita').value.trim(), pesan = $('#f-pesan').value.trim();
+  const urg = $('#f-urg .on').textContent.startsWith('Mendesak') ? 'Mendesak' : 'Normal';
+  const c = cerita.toLowerCase();
+  const untuk = /dealer|pameran/.test(c) ? 'Pengunjung pameran & calon pembeli di dealer' : /ig|instagram|feed/.test(c) ? 'Follower Instagram GODA' : 'Calon pembeli GODA';
+  const produk = (cerita.match(/(GD ?\d{3}|00\d ?\w+|\d{3} ?Sky|Lemon)/i) || [])[0];
+  const promo = /cicilan|0%|diskon|promo/.test(c) ? (cerita.match(/(cicilan[^,.]*|diskon[^,.]*|promo[^,.]*)/i) || [''])[0] : '';
+  const fmt = [/a3/.test(c) && 'A3 cetak', /a4/.test(c) && 'A4 cetak', /ig|instagram/.test(c) && '1080×1350 IG', /story/.test(c) && '1080×1920 story'].filter(Boolean).join(' + ') || 'sesuai jenis ' + jenis;
+  const items = [
+    ['Buat apa?', `${jenis} untuk ${/pameran/.test(c) ? 'pameran akhir tahun' : 'kebutuhan ' + div} (${urg})`],
+    ['Untuk siapa?', untuk],
+    ['Pesan utama', pesan || '<span class="empty">belum diisi peminta</span>'],
+    ['Wajib ada', ['Produk: ' + (produk || '—'), promo && 'Promo: ' + promo, 'Logo GODA + kontak dealer'].filter(Boolean).join(' · ')],
+    ['Format & ukuran', fmt],
+    ['Referensi', '<span class="empty">opsional, maks. 3</span>'],
+  ];
+  $('#brief').innerHTML = items.map(([k, v]) => `<li><div><b>${k}</b>${v}</div></li>`).join('');
+  const w = $('#warn');
+  if (!pesan) { w.className = 'warn'; w.innerHTML = '⚠ <b>Pesan utama belum jelas.</b> Saran AI: "Cicilan 0% GD 003, cuma di pameran ini". Request ditahan sampai pesan utama diisi.'; }
+  else { w.className = 'warn okk'; w.innerHTML = '✓ Brief lengkap dan siap masuk antrean. Saran PIC: <b>Awan</b> (antrean lebih ringan).'; }
+}
+['#f-nama', '#f-div', '#f-jenis', '#f-cerita', '#f-pesan'].forEach((s) => $(s).addEventListener('input', brief));
+$('#kirim').addEventListener('click', () => { if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: Awan'); });
+brief();
+
+/* ---- bank aset (simulasi) ---- */
+const ASSETS = [
+  { img: '../assets/art/keyart.webp', fn: '20261201_OYEN27_KEYART_V1.png', k: 'kv', tags: ['oyen', 'key visual', 'gerbang', 'jingga', 'plan 2027'] },
+  { img: '../assets/art/bokem-cover.webp', fn: '20261120_BOKEM_COVER_V2.png', k: 'karakter', tags: ['bokem', 'series', 'skuter', 'putih', 'cover'] },
+  { img: '../assets/art/s10.webp', fn: '20261202_TREND_ILUSTRASI_V1.webp', k: 'template', tags: ['tren', 'ombak', 'motor', 'teal', 'ilustrasi'] },
+  { img: '../assets/art/s12.webp', fn: '20261202_KOMUNITAS_ILUSTRASI_V1.webp', k: 'template', tags: ['komunitas', 'ugc', 'ojol', 'lifestyle', 'outdoor'] },
+  { img: '../assets/art/oyen27_idle.webp', fn: '20261202_OYEN27_IDLE_V1.png', k: 'karakter', tags: ['oyen', 'maskot', 'karakter', 'hijau'] },
+  { img: '../assets/art/s04.webp', fn: '20261202_CREATIVE-OS_V1.webp', k: 'kv', tags: ['workdesk', 'ai', 'hijau', 'teknologi'] },
+  { img: '../assets/art/s09.webp', fn: '20261202_KONTEN-ROOM_V1.webp', k: 'video', tags: ['konten', 'radar', 'video', 'studio'] },
+  { img: '../assets/art/s07.webp', fn: '20261202_DESK-DESAIN_V1.webp', k: 'template', tags: ['desain', 'brief', 'meja', 'kerja'] },
+  { img: '../assets/art/s03.webp', fn: '20261202_VISI-AI_V1.webp', k: 'kv', tags: ['visi', 'ai', 'asisten', 'magenta'] },
+  { img: '../assets/art/s11.webp', fn: '20261202_BOKEM-SET_V1.webp', k: 'video', tags: ['bokem', 'set', 'panggung', 'video'] },
+  { img: '../assets/ikon/palette.webp', fn: '20261203_IKON-PALET_3D_V1.png', k: 'template', tags: ['ikon', '3d', 'palet', 'pastel'] },
+  { img: '../assets/ikon/clapper.webp', fn: '20261203_IKON-CLAPPER_3D_V1.png', k: 'template', tags: ['ikon', '3d', 'video', 'lime'] },
+];
+function renderAssets() {
+  const k = ($('#kat .on') || {}).dataset?.k || '', words = $('#q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const list = ASSETS.map((a, i) => ({ ...a, i })).filter((a) => (!k || a.k === k) && words.every((w) => (a.fn + ' ' + a.tags.join(' ')).toLowerCase().includes(w) || a.tags.some((t) => t.includes(w))));
+  $('#assets').innerHTML = list.length ? list.map((a) => `<div class="asset" data-i="${a.i}"><div class="th" style="background-image:url('${a.img}');${a.img.includes('ikon') ? 'background-size:contain;background-repeat:no-repeat;background-color:#F4F1FF' : ''}"></div><div class="in"><div class="fn">${a.fn}</div><div class="tg">${a.tags.map((t) => `<span>${t}</span>`).join('')}</div></div></div>`).join('')
+    : `<div class="noresult">Tidak ada aset yang cocok. Coba "oyen", "bokem", atau "komunitas".<br><small>(Di versi nyata, pencarian membaca seluruh bank aset lewat tag AI.)</small></div>`;
+}
+$('#q').addEventListener('input', renderAssets); $('#qbtn').addEventListener('click', () => { renderAssets(); toast(`${$$('.asset').length} aset ditemukan`); });
+function openAsset(i) {
+  const a = ASSETS[i];
+  $('#drawer').innerHTML = `<div class="between"><b>Detail aset</b><button class="btn ghost" data-close style="padding:5px 12px">✕</button></div><br><img src="${a.img}" alt=""><p class="fn" style="font-family:ui-monospace,Consolas,monospace;font-size:12px;margin:12px 0 6px">${a.fn}</p>
+    <div class="tg" style="display:flex;gap:5px;flex-wrap:wrap">${a.tags.map((t) => `<span class="pill vi">${t}</span>`).join('')}</div>
+    <h2 style="margin-top:20px">✦ Auto-format</h2><p class="sub" style="margin:0 0 4px">1 master → semua kanal. Hasil tetap dicek desainer.</p>
+    <div class="fmts">${['Feed 1080×1350', 'Story 1080×1920', 'Banner Shopee', 'Cetak A4'].map((f) => `<button class="btn ghost" data-toast="Versi ${f} dibuat (simulasi)">${f}</button>`).join('')}</div>`;
+  $('#drawer').classList.add('on');
+}
+renderAssets();
+addEventListener('keydown', (e) => { if (e.key === 'Escape') $('#drawer').classList.remove('on'); });
+</script>
+</body>
+</html>
