@@ -112,6 +112,7 @@
   .lvid::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(0,0,0,.7)); }
   .lvid span { position: absolute; left: 7px; right: 7px; bottom: 7px; z-index: 2; color: #fff; font-size: 11px; line-height: 1.3; }
   .lvid b { position: absolute; left: 7px; top: 7px; z-index: 2; background: rgba(255,255,255,.92); border-radius: 99px; font-size: 10.5px; padding: 1px 7px; }
+  .chip.gr { background: #F1F1F1; color: #888; }
   .lempty { font-size: 13.5px; line-height: 1.6; } .lempty code { background: #fff; border: 1px solid #e3e3e3; border-radius: 6px; padding: 0 5px; font-size: 12.5px; }
 
   /* konten plan */
@@ -405,6 +406,12 @@ $('#gen').addEventListener('click', () => { genHooks(); toast('10 hook dibuat ·
 /* ---------- radar live: data/radar.json dari Apify (GitHub Actions tiap 06.00 WIB) ---------- */
 const fmtN = (n) => n == null ? '—' : n >= 1e9 ? (n / 1e9).toFixed(1).replace('.', ',') + ' M' : n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' jt' : n >= 1e3 ? Math.round(n / 1e3) + ' rb' : String(n);
 let LIVE = null, liveTab = 'hashtags', audio = null;
+const TREND_ID = { rising: ['naik', 'l'], peaking: ['puncak', 'o'], steady: ['stabil', ''], declining: ['turun', 'gr'] };
+function trendChip(h) {
+  const [label, cls] = TREND_ID[h.trend] || [h.trend || '', ''];
+  const m = h.momentum != null ? ` ${h.momentum > 0 ? '+' : ''}${Math.round(h.momentum)}%` : '';
+  return label || m ? `<span class="chip ${cls}">${esc(label)}${m}</span>` : '<span></span>';
+}
 function renderLive() {
   const el = $('#live');
   if (!LIVE) { el.innerHTML = `<div class="lh"><b>Live dari TikTok Indonesia</b><span class="chip">belum ada data</span></div>
@@ -414,11 +421,11 @@ function renderLive() {
   const tabs = [['hashtags', `Hashtag (${LIVE.hashtags.length})`], ['sounds', `Suara (${LIVE.sounds.length})`], ['videos', `Video (${LIVE.videos.length})`]];
   let body = '';
   if (liveTab === 'hashtags') body = `<div class="lrows">${LIVE.hashtags.map((h) => `<div class="lrow"><span class="rk">${h.rank ?? ''}</span><a href="${esc(h.url || 'https://www.tiktok.com/tag/' + h.name)}" target="_blank" rel="noopener">#${esc(h.name)}</a>
-      <span class="muted" style="font-size:12px">${fmtN(h.views)} views</span>${h.trend || h.momentum != null ? `<span class="chip l">${esc(h.trend || '')}${h.momentum != null ? ' ' + (h.momentum > 0 ? '+' : '') + Math.round(h.momentum) + '%' : ''}</span>` : '<span></span>'}</div>`).join('')}</div>`;
+      <span class="muted" style="font-size:12px">${fmtN(h.views)} views</span>${trendChip(h)}</div>`).join('')}</div>`;
   if (liveTab === 'sounds') body = `<div class="lrows">${LIVE.sounds.map((x, i) => `<div class="lrow"><span class="rk">${x.rank ?? i + 1}</span><div style="display:flex;gap:9px;align-items:center;min-width:0"><img src="${esc(x.cover)}" alt="" onerror="this.style.visibility='hidden'"><div style="min-width:0"><b style="font-weight:600;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(x.name)}</b><span class="muted" style="font-size:12px">${esc(x.author)}</span></div></div>
       ${x.commercial ? '<span class="chip">komersial</span>' : '<span class="chip o">non-komersial</span>'}${x.play ? `<button class="play" data-audio="${esc(x.play)}">▶</button>` : '<span></span>'}</div>`).join('')}</div>
       <p class="muted" style="font-size:12px;margin:10px 4px 0">Untuk akun bisnis, pilih suara berlabel komersial supaya aman hak cipta.</p>`;
-  if (liveTab === 'videos') body = LIVE.videos.length ? `<div class="lvids">${LIVE.videos.slice(0, 16).map((v) => `<div class="lvid" data-play="${esc(v.url)}"><img src="${esc(v.cover)}" alt="" onerror="this.remove()"><b>${fmtN(v.views)}</b><span>${esc(v.title || '@' + v.author)}</span></div>`).join('')}</div>` : '<p class="muted">Belum ada video. Video diambil tiap Senin & Kamis.</p>';
+  if (liveTab === 'videos') body = LIVE.videos.length ? `<div class="lvids">${LIVE.videos.slice(0, 16).map((v) => `<div class="lvid" data-play="${esc(v.url)}"><img src="${esc(v.cover)}" alt="" onerror="this.remove()"><b>${fmtN(v.views)}</b><span>${esc(v.title || '@' + String(v.author || '').replace(/^@/, ''))}</span></div>`).join('')}</div>` : '<p class="muted">Belum ada video. Video diambil tiap Senin & Kamis.</p>';
   el.innerHTML = `<div class="lh"><div><b><span class="dotlive"></span>Live dari TikTok Indonesia</b> <span class="muted" style="font-size:12.5px">· diperbarui ${when} · 7 hari terakhir</span></div>
     <div class="seg" id="liveSeg">${tabs.map(([k, n]) => `<button data-lt="${k}" class="${k === liveTab ? 'on' : ''}">${n}</button>`).join('')}</div></div>${body}`;
 }
