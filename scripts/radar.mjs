@@ -1,11 +1,11 @@
 // Radar Tren GODA v3: apa yang lagi BANYAK DIBUAT orang di TikTok Indonesia minggu ini, dikelompokkan per format.
 //  1. Per format (joget, horor, POV, drama, template CapCut, transisi): cari video 7 hari terakhir
-//     → actor clockworks/tiktok-scraper (±$0,005/video, 6×12 video ≈ $0,37)
+//     → actor clockworks/tiktok-scraper (±$0,005/video, 6×20 video ≈ $0,60)
 //     Dari tiap kelompok: hashtag & suara yang dipakai ≥2 kreator berbeda = nama tren yang sedang ditiru.
 //  2. Hashtag naik TikTok Creative Center (ID, 7 hari) → actor automation-lab/tiktok-trends-scraper (±$0,06)
 //  3. (opsional) Gemini merangkum tiap format: tren apa, orang ngapain, cocok GODA 0–100, angle, aman/tidak.
-// Jalan tiap Senin (±$1,8/bulan dari kredit gratis Apify $5). Butuh APIFY_TOKEN; GEMINI_API_KEY opsional.
-// Ganti/ tambah kata kunci di FORMATS kalau mau memantau format lain (tiap format ±$0,06 per tarikan).
+// Jalan tiap Senin (±$2,7/bulan dari kredit gratis Apify $5). Butuh APIFY_TOKEN; GEMINI_API_KEY opsional.
+// Ganti/ tambah kata kunci di FORMATS kalau mau memantau format lain (tiap format ±$0,10 per tarikan).
 import { writeFile, mkdir } from 'node:fs/promises';
 
 const APIFY = process.env.APIFY_TOKEN, GEMINI = process.env.GEMINI_API_KEY, MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
@@ -19,7 +19,7 @@ const FORMATS = [
   { id: 'capcut', label: 'Template CapCut', q: 'template capcut' },
   { id: 'transisi', label: 'Transisi', q: 'tren transisi' },
 ];
-const PER = 12;
+const PER = 20;
 
 async function actor(id, input) {
   const res = await fetch(`https://api.apify.com/v2/acts/${id}/run-sync-get-dataset-items?timeout=290&clean=true`, {
@@ -33,7 +33,7 @@ const safe = async (label, fn, fallback) => { try { return await fn(); } catch (
 
 // video luar negeri ikut terbawa (Vietnam, Korea, Thailand…): buang berdasarkan bahasa & huruf
 const FOREIGN = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ฀-๿가-힯぀-ヿ一-鿿؀-ۿ]/i;
-const isLocal = (v) => !['vi', 'th', 'ko', 'ja', 'zh', 'ar', 'tl', 'pt', 'es'].includes(v.textLanguage) && !FOREIGN.test(v.text || '');
+const isLocal = (v) => ['id', 'ms', 'jv', 'su'].includes(v.textLanguage) && !FOREIGN.test(v.text || '');   // ponytail: caption cuma hashtag (bahasa 'un') ikut terbuang
 // hashtag umum yang tidak menjelaskan tren apa pun
 const GENERIC = /^(fy|for(you|u)|4u|viral|trend|tren|beranda|masuk|xyz|capcut$|tiktok|dance$|joget$|horor$|drama$|pov$|transisi$|template|pioneer|capcutpioneer|creatorsearch|ramein|jj$|video|fypage|explore|kontenkreator|bismillah)/i;
 
@@ -54,7 +54,7 @@ const formats = FORMATS.map((f) => {
     tags: rank(tagMap).slice(0, 6).map(([name, s]) => ({ name, creators: s.size })),
     sounds: rank(sndMap).slice(0, 3).map(([id, s]) => ({ id, name: sndMap[id].name, author: sndMap[id].author, play: sndMap[id].play, creators: s.size, url: `https://www.tiktok.com/music/x-${id}` })),
     videos: vids.sort((a, b) => (b.playCount || 0) - (a.playCount || 0)).slice(0, 6).map((v) => ({ url: str(v.webVideoUrl), cover: str(v.videoMeta?.coverUrl), views: num(v.playCount),
-      text: str(v.text).replace(/\s+/g, ' ').slice(0, 160), author: str(v.authorMeta?.name), created: str(v.createTimeISO) })),
+      text: str(v.text).replace(/\\u[0-9a-f]{4}/gi, '').replace(/\s+/g, ' ').slice(0, 160), author: str(v.authorMeta?.name), created: str(v.createTimeISO) })),
   };
 }).filter((f) => f.count);
 
