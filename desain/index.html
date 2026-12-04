@@ -104,9 +104,24 @@
   input, select, textarea { width: 100%; font: inherit; font-size: 13.5px; border: var(--line); border-radius: 12px; padding: 9px 12px; background: #fff; }
   textarea { min-height: 96px; resize: vertical; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  .jn { display: flex; flex-wrap: wrap; gap: 6px; }
-  .jn button, .uk button { border: 1.3px solid #c9c9d1; background: #fff; border-radius: 99px; padding: 5px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
-  .jn button.on { background: var(--ink); color: #fff; border-color: var(--ink); } .jn button.on::before { content: '✓ '; }
+  .jn { display: grid; grid-template-columns: repeat(auto-fill, minmax(86px, 1fr)); gap: 7px; }
+  .jn button { display: flex; flex-direction: column; align-items: center; gap: 3px; border: 1.3px solid #d4d4db; background: #fff; border-radius: 14px; padding: 6px 4px 7px; font-size: 11.5px; font-weight: 700; line-height: 1.2; cursor: pointer; text-align: center; }
+  .jn button svg { width: 58px; height: 44px; } .jn button:hover { border-color: var(--ink); }
+  .jn button.on { background: var(--lime); border-color: var(--ink); box-shadow: 0 3px 0 var(--ink); } .jn button.on span::before { content: '✓ '; }
+  .jn button.add { border-style: dashed; color: var(--muted); }
+  .uk button { border: 1.3px solid #c9c9d1; background: #fff; border-radius: 99px; padding: 5px 12px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+  .uk .cx { width: 150px; } .uk .rm { border: 0; background: none; font-size: 14px; cursor: pointer; padding: 2px 4px; } .uk label.ck { display: inline-flex; gap: 5px; align-items: center; margin: 0; font-size: 12px; font-weight: 600; color: var(--ink); text-transform: none; letter-spacing: 0; }
+  .uk label.ck input { width: auto; }
+  .tl { margin-top: 10px; border: var(--line); border-radius: 14px; padding: 12px 14px; background: #FBFBF8; }
+  .tl .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; position: relative; }
+  .tl .steps::before { content: ''; position: absolute; left: 12%; right: 12%; top: 11px; border-top: 2px dashed #c9c9d1; }
+  .tl .st { position: relative; text-align: center; font-size: 11px; color: var(--muted); line-height: 1.35; } .tl .st b { display: block; color: var(--ink); font-size: 12px; }
+  .tl .st i { display: block; width: 22px; height: 22px; margin: 0 auto 4px; border-radius: 50%; border: 1.5px solid #111; background: #fff; font-style: normal; font-size: 11px; line-height: 19px; }
+  .tl .st.fin i { background: var(--lime); } .tl .st.use i { background: var(--violet); color: #fff; } .tl .st.bad i { background: #FF9B73; }
+  .tl .vd { margin-top: 10px; font-size: 12.5px; font-weight: 600; }
+  .kc.q label { margin: 8px 0 3px; font-size: 10.5px; } .kc.q input { padding: 5px 9px; font-size: 12px; border-radius: 9px; }
+  .kc .qd { display: grid; gap: 2px; margin-top: 6px; font-size: 11.5px; font-weight: 500; color: var(--muted); } .kc .qd b { color: var(--ink); }
+  .kc .pill { margin-top: 7px; white-space: normal; line-height: 1.3; }
   .uk { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 8px; align-items: start; padding: 9px 0; border-bottom: 1px dashed #d8d8de; }
   .uk > b { font-size: 12.5px; padding-top: 5px; } .uk > div { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
   .uk button { padding: 4px 10px; font-size: 12px; } .uk button.on { background: var(--lime); border-color: var(--ink); }
@@ -229,7 +244,7 @@
           <div class="between" style="margin-top:26px"><h2 style="margin:0">Request masuk</h2>
             <div class="chips" style="margin:0"><button class="on">Semua</button><button>Mendesak</button><button>Belum ada PIC</button></div></div>
           <div class="reqs">
-            <div class="card req"><div><div class="tag">▣ Banner e-com</div><h4>Banner 12.12 Shopee · GD 003 Hijau</h4><span class="pill urg">Mendesak · 3 hari</span>
+            <div class="card req"><div><div class="tag">▣ Feed + Story</div><h4>Promo 12.12 · GD 003 Hijau</h4><span class="pill urg">Mendesak · 3 hari</span>
               <div class="who"><img src="../assets/people/awan.webp" alt="">Awan <span class="loadc md" style="--w:60%">beban 3/5 · 60%<i></i></span></div>
               <div class="prog"><div class="bar"><i style="width:70%"></i></div><b>70%</b></div></div><div class="art"><img src="../assets/ikon/palette.webp" alt=""></div></div>
             <div class="card req"><div><div class="tag">▣ Feed</div><h4>Feed promo 001 Lemon</h4><span class="pill">Normal · 5 hari · revisi 1/2</span>
@@ -250,7 +265,7 @@
             <div class="between"><h3>Streak tepat<br>waktu 5 hari</h3><span class="n">⚡ 31</span></div>
             <div class="days"><span class="on">S</span><span class="on">S</span><span class="on">R</span><span class="on">K</span><span class="on">J</span><span>S</span><span>M</span></div>
             <div class="xp">Key Visual<div class="bar"><i style="width:88%"></i></div><small>4.712 XP</small></div>
-            <div class="xp">Banner Marketplace<div class="bar"><i style="width:80%"></i></div><small>4.328 XP</small></div>
+            <div class="xp">Feed & Story<div class="bar"><i style="width:80%"></i></div><small>4.328 XP</small></div>
             <div class="xp">Motion<div class="bar"><i style="width:52%"></i></div><small>2.810 XP</small></div>
             <div class="xp">Foto Produk<div class="bar"><i style="width:30%"></i></div><small>1.561 XP</small></div>
             <small style="color:var(--muted);font-size:11px">EXP tersambung ke GODA Arena di GOKS Workdesk</small>
@@ -282,8 +297,10 @@
           <label>Jenis output <span class="muted" style="font-weight:600">· bisa pilih lebih dari satu</span></label>
           <div class="jn" id="f-jenis"></div>
           <div id="f-ukuran"></div>
-          <div class="two"><div><label>Deadline</label><input id="f-dl" type="date" value="2026-12-12"></div>
-            <div><label>Urgensi</label><div class="chips" style="margin:0" id="f-urg"><button class="on">Normal (min. 5 hari kerja)</button><button>Mendesak (2–4 hari)</button></div></div></div>
+          <div class="two"><div><label>Tanggal dipakai</label><input id="f-dl" type="date"></div>
+            <div><label>Dipakai untuk</label><input id="f-acara" value="Pameran akhir tahun dealer Bandung"></div></div>
+          <small class="muted" style="font-size:11.5px">Isi kapan desainnya <b>mulai dipakai</b> (tayang, dibagikan, dipasang), bukan kapan harus jadi. Batas desain final dihitung mundur otomatis: waktu cetak + 1 hari kerja untuk cek & ACC.</small>
+          <div class="tl" id="f-tl"></div>
           <label>Ceritakan kebutuhanmu</label>
           <textarea id="f-cerita">Mau poster buat dealer Bandung, buat pameran akhir tahun, ada promo cicilan 0% unit GD 003, ukurannya A3 sama versi IG juga ya</textarea>
           <label>Pesan utama (1 kalimat)</label>
@@ -295,7 +312,7 @@
           <label>PIC desainer · beban saat ini</label>
           <div class="picks" id="picks">
             <button class="pick hi" data-pic="Raihan"><img src="../assets/people/raihan.webp" alt=""><div><b>Raihan <span>80%</span></b><div class="bar"><i style="width:80%"></i></div><small>4 dari 5 request · KV Ramadan, Feed 001 Lemon, +2</small></div></button>
-            <button class="pick on" data-pic="Awan"><img src="../assets/people/awan.webp" alt=""><div><b>Awan <span>60%</span></b><div class="bar"><i style="width:60%"></i></div><small>3 dari 5 request · Banner 12.12, Thumbnail Bokem, +1</small></div></button>
+            <button class="pick on" data-pic="Awan"><img src="../assets/people/awan.webp" alt=""><div><b>Awan <span>60%</span></b><div class="bar"><i style="width:60%"></i></div><small>3 dari 5 request · Promo 12.12, Thumbnail Bokem, +1</small></div></button>
           </div>
           <div class="row" style="margin-top:16px"><button class="btn" id="kirim">Kirim request</button><button class="btn ghost" data-toast="Aset terlampir (contoh)">＋ Lampirkan aset</button></div>
         </div>
@@ -305,12 +322,12 @@
           <div class="warn" id="warn"></div>
         </div>
       </div>
-      <h2 style="margin-top:28px">Antrean</h2>
+      <div class="between" style="margin-top:28px"><h2 style="margin:0">Antrean</h2><span class="sub" style="font-size:12.5px">Desainer mengisi <b>estimasi jadi</b> di kolom Masuk, peminta langsung dapat notif.</span></div>
       <div class="kanban">
-        <div class="col"><h4>Masuk <span>2</span></h4><div class="kc">Poster dealer Bandung<small><span style="color:#B5401A">Belum ada PIC</span><span>6 hari</span></small><div class="prog"><div class="bar"><i style="width:0%"></i></div><b>0%</b></div></div><div class="kc">Story promo Natal<small><span style="color:#B5401A">Belum ada PIC</span><span>8 hari</span></small><div class="prog"><div class="bar"><i style="width:0%"></i></div><b>0%</b></div></div></div>
-        <div class="col"><h4>Dikerjakan <span>3</span></h4><div class="kc">KV Ramadan & Lebaran 2027<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>15 Jan</span></small><div class="prog"><div class="bar"><i style="width:46%"></i></div><b>46%</b></div></div><div class="kc">Banner 12.12 · GD 003 Hijau<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span><span style="color:#B5401A">3 hari</span></span></small><div class="prog"><div class="bar"><i style="width:70%"></i></div><b>70%</b></div></div><div class="kc">Thumbnail Bokem EP 3<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>4 hari</span></small><div class="prog"><div class="bar"><i style="width:20%"></i></div><b>20%</b></div></div></div>
+        <div class="col" id="col-masuk"></div>
+        <div class="col"><h4>Dikerjakan <span>3</span></h4><div class="kc">KV Ramadan & Lebaran 2027<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>15 Jan</span></small><div class="prog"><div class="bar"><i style="width:46%"></i></div><b>46%</b></div></div><div class="kc">Promo 12.12 · GD 003 Hijau<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span><span style="color:#B5401A">3 hari</span></span></small><div class="prog"><div class="bar"><i style="width:70%"></i></div><b>70%</b></div></div><div class="kc">Thumbnail Bokem EP 3<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>4 hari</span></small><div class="prog"><div class="bar"><i style="width:20%"></i></div><b>20%</b></div></div></div>
         <div class="col"><h4>Revisi <span>1</span></h4><div class="kc">Feed promo 001 Lemon · revisi 1/2<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>5 hari</span></small><div class="prog"><div class="bar"><i style="width:40%"></i></div><b>40%</b></div></div></div>
-        <div class="col"><h4>Selesai <span>14</span></h4><div class="kc">Banner 11.11 Shopee<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>✓ 2,1 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div><div class="kc">Infografis spek 007 Sky<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>✓ 1,5 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div></div>
+        <div class="col"><h4>Selesai <span>14</span></h4><div class="kc">Feed 11.11 · promo<small><span>Awan <span class="loadc md" style="--w:60%">60%<i></i></span></span><span>✓ 2,1 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div><div class="kc">Infografis spek 007 Sky<small><span>Raihan <span class="loadc hi" style="--w:80%">80%<i></i></span></span><span>✓ 1,5 hari</span></small><div class="prog"><div class="bar"><i style="width:100%"></i></div><b>100%</b></div></div></div>
       </div>
     </section>
 
@@ -395,53 +412,132 @@ document.addEventListener('click', (e) => {
   const n = e.target.closest('#nav button'); if (n) return show(n.dataset.v);
   const g = e.target.closest('[data-go]'); if (g) return show(g.dataset.go);
   const t = e.target.closest('[data-toast]'); if (t) return toast(t.dataset.toast);
-  const ch = e.target.closest('.chips button'); if (ch) { ch.parentNode.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b === ch)); if (ch.parentNode.id === 'f-urg') brief(); if (ch.dataset.k !== undefined) renderAssets(); }
+  const ch = e.target.closest('.chips button'); if (ch) { ch.parentNode.querySelectorAll('button').forEach((b) => b.classList.toggle('on', b === ch)); if (ch.dataset.k !== undefined) renderAssets(); }
   const a = e.target.closest('.asset'); if (a) openAsset(+a.dataset.i);
   if (e.target.closest('[data-close]') || (!e.target.closest('#drawer') && !a && $('#drawer').classList.contains('on'))) $('#drawer').classList.remove('on');
 });
 
-/* ---- jenis output: bisa pilih banyak, tiap jenis punya pilihan ukuran (fix = ukuran tetap, custom = isi sendiri) ---- */
+/* ---- jenis output: bisa pilih banyak · tiap jenis punya ilustrasi mini, ukuran (fix/pilihan/custom) dan lama cetak p (hari kerja, 0 = digital) ---- */
 const JENIS = [
-  { n: 'Poster', u: ['A4', 'A3', 'A2', 'A1'], custom: true },
-  { n: 'Feed IG', fix: '1080×1350 px' },
-  { n: 'Story / Reels cover', fix: '1080×1920 px' },
-  { n: 'Banner e-com', u: ['Shopee', 'Tokopedia', 'TikTok Shop', 'Lazada'], custom: true },
-  { n: 'Flyer / brosur', u: ['1 muka A5', '1 muka A4', '2 lipat (bifold)', '3 lipat (trifold)'] },
-  { n: 'X-banner / roll-up', u: ['60×160 cm', '80×200 cm', '85×200 cm (roll-up)'], custom: true },
-  { n: 'Spanduk / baliho', custom: true, ph: 'contoh 300×100 cm' },
-  { n: 'Katalog / price list', u: ['A4', 'A5'], custom: true },
-  { n: 'Presentasi sales', fix: '16:9' },
-  { n: 'Kartu nama', fix: '9×5,5 cm' },
-  { n: 'Stiker / label', custom: true, ph: 'contoh 5×5 cm' },
-  { n: 'Voucher / kupon', u: ['DL (21×10 cm)', 'A6'], custom: true },
-  { n: 'Thumbnail YouTube', fix: '1280×720 px' },
-  { n: 'Video pendek', u: ['9:16', '1:1', '16:9'] },
-  { n: 'Merchandise', custom: true, ph: 'kaos, totebag, …' },
+  { n: 'Poster', k: 'poster', u: ['A4', 'A3', 'A2', 'A1'], custom: true, p: 2 },
+  { n: 'Feed IG', k: 'feed', fix: '1080×1350 px', p: 0 },
+  { n: 'Story / Reels cover', k: 'story', fix: '1080×1920 px', p: 0 },
+  { n: 'Flyer / brosur', k: 'flyer', u: ['1 muka A5', '1 muka A4', '2 lipat (bifold)', '3 lipat (trifold)'], p: 3 },
+  { n: 'X-banner / roll-up', k: 'xban', u: ['60×160 cm', '80×200 cm', '85×200 cm (roll-up)'], custom: true, p: 2 },
+  { n: 'Spanduk / baliho', k: 'spanduk', custom: true, ph: 'contoh 300×100 cm', p: 2 },
+  { n: 'Katalog / price list', k: 'katalog', u: ['A4', 'A5'], custom: true, p: 4 },
+  { n: 'Kartu nama', k: 'kartu', fix: '9×5,5 cm', p: 2 },
+  { n: 'Stiker / label', k: 'stiker', custom: true, ph: 'contoh 5×5 cm', p: 3 },
+  { n: 'Voucher / kupon', k: 'voucher', u: ['DL (21×10 cm)', 'A6'], custom: true, p: 3 },
+  { n: 'Thumbnail YouTube', k: 'yt', fix: '1280×720 px', p: 0 },
+  { n: 'Video pendek', k: 'video', u: ['9:16', '1:1', '16:9'], p: 0 },
+  { n: 'Merchandise', k: 'merch', custom: true, ph: 'kaos, totebag, …', p: 7 },
 ];
+// ilustrasi mini (SVG 64×48, proporsi kira-kira sesuai aslinya): kertas putih, blok gambar ungu, matahari lime, baris teks, tombol jingga
+const fillBox = (x, y, w, h) => { const ih = h * 0.5; return `<rect x="${x + 2}" y="${y + 2}" width="${w - 4}" height="${ih}" rx="1.5" fill="#A99FF7"/><circle cx="${x + w / 2}" cy="${y + 2 + ih / 2}" r="${Math.min(w, ih) / 4}" fill="#D9F25B"/>`
+  + `<rect x="${x + 3}" y="${y + ih + 4.5}" width="${w - 6}" height="2.4" rx="1" fill="#111"/><rect x="${x + 3}" y="${y + ih + 8.5}" width="${(w - 6) * 0.6}" height="1.8" rx="1" fill="#c9c9d1"/>`
+  + (h > 22 ? `<rect x="${x + 3}" y="${y + h - 6}" width="${(w - 6) * 0.45}" height="3" rx="1.5" fill="#FF8A1F"/>` : ''); };
+const page = (x, y, w, h, r = 2) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="#fff" stroke="#111" stroke-width="1.3"/>` + fillBox(x, y, w, h);
+const MOCK = {
+  poster: page(17, 3, 30, 42),
+  feed: page(16, 4, 32, 40),
+  story: page(20, 2, 24, 44, 4) + '<rect x="28" y="3.6" width="8" height="1.6" rx=".8" fill="#111"/>',
+  flyer: page(5, 8, 18, 32) + page(23, 8, 18, 32) + page(41, 8, 18, 32) + '<path d="M23 9v30M41 9v30" stroke="#111" stroke-dasharray="2 2"/>',
+  xban: page(24, 2, 16, 38) + '<path d="M32 40v4M24 47l8-3 8 3" stroke="#111" stroke-width="1.5" fill="none" stroke-linecap="round"/>',
+  spanduk: page(4, 13, 56, 22) + '<path d="M4 13 1 9M60 13l3-4M4 35l-3 4M60 35l3 4" stroke="#111" stroke-width="1.2"/>',
+  katalog: '<rect x="10" y="3" width="44" height="42" rx="2" fill="#fff" stroke="#111" stroke-width="1.3"/><rect x="13" y="6" width="24" height="3" rx="1" fill="#111"/>'
+    + [0, 1, 2, 3].map((i) => { const x = 13 + (i % 2) * 20, y = 12 + Math.floor(i / 2) * 16; return `<rect x="${x}" y="${y}" width="18" height="10" rx="1.5" fill="#ECE9FF"/><circle cx="${x + 9}" cy="${y + 5}" r="3" fill="#D9F25B" stroke="#111" stroke-width=".8"/><rect x="${x}" y="${y + 12}" width="12" height="1.8" rx="1" fill="#FF8A1F"/>`; }).join(''),
+  kartu: '<rect x="8" y="12" width="48" height="26" rx="2.5" fill="#fff" stroke="#111" stroke-width="1.3"/><circle cx="19" cy="25" r="6" fill="#D9F25B" stroke="#111"/><rect x="29" y="19" width="20" height="2.6" rx="1" fill="#111"/><rect x="29" y="25" width="15" height="1.8" rx="1" fill="#c9c9d1"/><rect x="29" y="29" width="17" height="1.8" rx="1" fill="#c9c9d1"/>',
+  stiker: '<circle cx="32" cy="24" r="20" fill="none" stroke="#111" stroke-dasharray="2.5 2"/><circle cx="32" cy="24" r="16" fill="#D9F25B" stroke="#111" stroke-width="1.3"/><circle cx="32" cy="21" r="6" fill="#7C6CF2"/><rect x="24" y="30" width="16" height="2.4" rx="1" fill="#111"/>',
+  voucher: '<path d="M5 12h54v8a4 4 0 0 0 0 8v8H5v-8a4 4 0 0 0 0-8z" fill="#fff" stroke="#111" stroke-width="1.3"/><path d="M44 13v22" stroke="#111" stroke-dasharray="2 2"/><text x="24" y="28" font-size="11" font-weight="800" text-anchor="middle" fill="#7C6CF2" font-family="sans-serif">50%</text><rect x="47" y="19" width="8" height="2" rx="1" fill="#FF8A1F"/><rect x="47" y="24" width="6" height="2" rx="1" fill="#c9c9d1"/>',
+  yt: '<rect x="4" y="8" width="56" height="32" rx="2.5" fill="#A99FF7" stroke="#111" stroke-width="1.3"/><circle cx="16" cy="18" r="5" fill="#D9F25B"/><rect x="8" y="31" width="22" height="5" rx="1" fill="#fff" stroke="#111" stroke-width=".8"/><rect x="25" y="17" width="14" height="10" rx="3" fill="#e8414e"/><path d="M30 19.5v5l4.5-2.5z" fill="#fff"/>',
+  video: '<rect x="21" y="2" width="22" height="44" rx="4" fill="#111"/><rect x="23" y="5" width="18" height="38" rx="2" fill="#A99FF7"/><circle cx="32" cy="24" r="6" fill="#fff"/><path d="M30 21v6l5-3z" fill="#7C6CF2"/><rect x="25" y="36" width="10" height="2" rx="1" fill="#fff"/>',
+  merch: '<path d="M22 6l-12 7 4 8 5-2v23h26V19l5 2 4-8-12-7c-1 4-5 6-10 6s-9-2-10-6z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/><circle cx="32" cy="24" r="5" fill="#D9F25B" stroke="#111"/><rect x="26" y="32" width="12" height="2" rx="1" fill="#7C6CF2"/>',
+  add: '<rect x="12" y="6" width="40" height="36" rx="4" fill="none" stroke="#9a9aa5" stroke-width="1.3" stroke-dasharray="3 2.5"/><path d="M32 16v16M24 24h16" stroke="#111" stroke-width="2.4" stroke-linecap="round"/>',
+};
+const mock = (k) => `<svg viewBox="0 0 64 48" aria-hidden="true">${MOCK[k]}</svg>`;
+
 const SEL = { Poster: { u: new Set(['A3']), c: '' }, 'Feed IG': { u: new Set(), c: '' } };   // contoh isian sesuai cerita
+const CUST = [];   // jenis di luar daftar: { n: nama, c: ukuran, p: perlu dicetak }
 function renderJenis() {
-  $('#f-jenis').innerHTML = JENIS.map((j) => `<button type="button" data-j="${j.n}" class="${SEL[j.n] ? 'on' : ''}">${j.n}</button>`).join('');
+  $('#f-jenis').innerHTML = JENIS.map((j) => `<button type="button" data-j="${j.n}" class="${SEL[j.n] ? 'on' : ''}">${mock(j.k)}<span>${j.n}</span></button>`).join('')
+    + `<button type="button" class="add" id="addc" title="Jenis yang tidak ada di daftar">${mock('add')}<span>Jenis lain (custom)</span></button>`;
   $('#f-ukuran').innerHTML = JENIS.filter((j) => SEL[j.n]).map((j) => `<div class="uk"><b>${j.n}</b><div>
     ${j.fix ? `<span class="fix">ukuran tetap · ${j.fix}</span>` : ''}${(j.u || []).map((u) => `<button type="button" data-j="${j.n}" data-u="${u}" class="${SEL[j.n].u.has(u) ? 'on' : ''}">${u}</button>`).join('')}
-    ${j.custom ? `<input data-c="${j.n}" value="${esc(SEL[j.n].c)}" placeholder="${j.ph || 'custom, contoh 120×60 cm'}">` : ''}</div></div>`).join('');
+    ${j.custom ? `<input data-c="${j.n}" value="${esc(SEL[j.n].c)}" placeholder="${j.ph || 'custom, contoh 120×60 cm'}">` : ''}</div></div>`).join('')
+    + CUST.map((c, i) => `<div class="uk"><b>Custom ${i + 1}</b><div><input class="cx" data-cn="${i}" value="${esc(c.n)}" placeholder="nama, contoh: backdrop booth"><input data-cc="${i}" value="${esc(c.c)}" placeholder="ukuran, contoh 3×2 m">
+      <label class="ck"><input type="checkbox" data-cp="${i}" ${c.p ? 'checked' : ''}> perlu dicetak</label><button type="button" class="rm" data-cr="${i}" title="Hapus">✕</button></div></div>`).join('');
 }
-const outputs = () => JENIS.filter((j) => SEL[j.n]).flatMap((j) => { const x = SEL[j.n], list = [...(j.u || []).filter((u) => x.u.has(u))];
-  if (x.c.trim()) list.push(x.c.trim()); if (j.fix) list.push(j.fix); return list.length ? list.map((u) => `${j.n} ${u}`) : [`${j.n} <span class="empty">(ukuran?)</span>`]; });
-$('#f-jenis').addEventListener('click', (e) => { const b = e.target.closest('[data-j]'); if (!b) return; if (SEL[b.dataset.j]) delete SEL[b.dataset.j]; else SEL[b.dataset.j] = { u: new Set(), c: '' }; renderJenis(); brief(); });
-$('#f-ukuran').addEventListener('click', (e) => { const b = e.target.closest('[data-u]'); if (!b) return; const set = SEL[b.dataset.j].u; set.has(b.dataset.u) ? set.delete(b.dataset.u) : set.add(b.dataset.u); renderJenis(); brief(); });
-$('#f-ukuran').addEventListener('input', (e) => { const i = e.target.closest('[data-c]'); if (i) { SEL[i.dataset.c].c = i.value; brief(); } });
+const outputs = () => [...JENIS.filter((j) => SEL[j.n]).flatMap((j) => { const x = SEL[j.n], list = [...(j.u || []).filter((u) => x.u.has(u))];
+  if (x.c.trim()) list.push(esc(x.c.trim())); if (j.fix) list.push(j.fix); return list.length ? list.map((u) => `${j.n} ${u}`) : [`${j.n} <span class="empty">(ukuran?)</span>`]; }),
+  ...CUST.map((c) => `${c.n.trim() ? esc(c.n.trim()) : '<span class="empty">(nama jenis?)</span>'} ${c.c.trim() ? esc(c.c.trim()) : '<span class="empty">(ukuran?)</span>'}`)];
+$('#f-jenis').addEventListener('click', (e) => {
+  if (e.target.closest('#addc')) { CUST.push({ n: '', c: '', p: false }); renderJenis(); brief(); return $(`[data-cn="${CUST.length - 1}"]`).focus(); }
+  const b = e.target.closest('[data-j]'); if (!b) return; if (SEL[b.dataset.j]) delete SEL[b.dataset.j]; else SEL[b.dataset.j] = { u: new Set(), c: '' }; renderJenis(); brief(); });
+$('#f-ukuran').addEventListener('click', (e) => {
+  const r = e.target.closest('[data-cr]'); if (r) { CUST.splice(+r.dataset.cr, 1); renderJenis(); return brief(); }
+  const b = e.target.closest('[data-u]'); if (!b) return; const set = SEL[b.dataset.j].u; set.has(b.dataset.u) ? set.delete(b.dataset.u) : set.add(b.dataset.u); renderJenis(); brief(); });
+$('#f-ukuran').addEventListener('input', (e) => { const t = e.target, d = t.dataset;
+  if (d.c) SEL[d.c].c = t.value; else if (d.cn) CUST[+d.cn].n = t.value; else if (d.cc) CUST[+d.cc].c = t.value; else if (d.cp) CUST[+d.cp].p = t.checked; else return; brief(); });
+
+/* ---- jadwal: peminta isi TANGGAL DIPAKAI; batas final dihitung mundur = dipakai − lama cetak − 1 hari kerja cek & ACC ---- */
+const TODAY = new Date(new Date().toDateString());
+const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const fmt = (d) => d.toLocaleDateString('id-ID', { weekday: 'short', day: 'numeric', month: 'short' });
+const addWD = (d, n) => { d = new Date(d); const s = Math.sign(n); while (n) { d.setDate(d.getDate() + s); if (d.getDay() % 6) n -= s; } return d; };   // hari kerja, Sabtu/Minggu dilewati
+const wd = (a, b) => { let n = 0; for (const d = new Date(a); d < b; ) { d.setDate(d.getDate() + 1); if (d.getDay() % 6) n++; } return n; };
+function jadwal() {
+  const v = $('#f-dl').value; if (!v) return null;
+  const pakai = new Date(v + 'T00:00'), cetak = Math.max(0, ...JENIS.filter((j) => SEL[j.n]).map((j) => j.p), ...CUST.map((c) => (c.p ? 3 : 0)));
+  const kirim = addWD(pakai, -cetak), fin = addWD(kirim, -1);
+  return { pakai, cetak, kirim, fin, sisa: wd(TODAY, fin) };
+}
+// ponytail: perkiraan kasar = 2 hari kerja + 1 per 2 output tambahan + antrean PIC (Raihan 2, Awan 1). Versi nyata baca antrean asli.
+const estimasi = (pic) => addWD(TODAY, 2 + Math.ceil(Math.max(0, outputs().length - 1) / 2) + (pic === 'Raihan' ? 2 : 1));
+function renderTL(J, pic) {
+  if (!J) { $('#f-tl').innerHTML = '<span class="muted" style="font-size:12.5px">Isi tanggal dipakai untuk melihat jadwal mundurnya.</span>'; return; }
+  const e = estimasi(pic);
+  $('#f-tl').innerHTML = `<div class="steps">
+      <div class="st"><i>●</i><b>Hari ini</b>${fmt(TODAY)}</div>
+      <div class="st ${e > J.fin ? 'bad' : 'fin'}"><i>✦</i><b>Perkiraan jadi</b>${fmt(e)} · ${pic}</div>
+      <div class="st fin"><i>✓</i><b>Final paling lambat</b>${fmt(J.fin)}<br>${J.cetak ? `kirim cetak ${fmt(J.kirim)}` : 'lalu 1 hari cek & ACC'}</div>
+      <div class="st use"><i>★</i><b>Dipakai</b>${fmt(J.pakai)}</div></div>
+    <div class="vd">${J.fin < TODAY ? '⚠ Batas final sudah lewat. Mundurkan tanggal dipakai atau kurangi yang perlu dicetak.'
+      : `Waktu desain tersedia <b>${J.sisa} hari kerja</b> (dipotong ${J.cetak ? `cetak ${J.cetak} hari kerja + ` : ''}1 hari cek & ACC).`}</div>`;
+}
+
+/* ---- antrean kolom Masuk: desainer mengisi estimasi jadi, dibandingkan dengan batas final dari tanggal dipakai ---- */
+const QUEUE = [
+  { t: 'Poster dealer Bandung', dari: 'Dimas · Sales', n: 2, pic: '', pakai: addWD(TODAY, 8), fin: addWD(TODAY, 5), est: '' },
+  { t: 'Story promo Natal', dari: 'Nanduy · E-com', n: 1, pic: 'Awan', pakai: addWD(TODAY, 10), fin: addWD(TODAY, 9), est: ymd(addWD(TODAY, 6)) },
+];
+function renderQueue() {
+  $('#col-masuk').innerHTML = `<h4>Masuk <span>${QUEUE.length}</span></h4>` + QUEUE.map((q, i) => {
+    const e = q.est && new Date(q.est + 'T00:00');
+    const st = !e ? '<span class="pill">Menunggu estimasi desainer</span>'
+      : e >= q.pakai ? '<span class="pill urg">⚠ Tidak keburu dipakai · nego tanggal atau kurangi output</span>'
+      : e > q.fin ? `<span class="pill urg">⚠ Lewat batas final ${wd(q.fin, e)} hari kerja · perlu nego</span>`
+      : `<span class="pill ok">✓ Aman · ${wd(e, q.fin)} hari kerja sebelum batas</span>`;
+    return `<div class="kc q"${q.baru ? ' style="box-shadow:0 0 0 3px var(--lime)"' : ''}>${esc(q.t)}<small><span>${esc(q.dari)} · ${q.n} output</span><span>${q.pic ? esc(q.pic) : '<span style="color:#B5401A">Belum ada PIC</span>'}</span></small>
+      <div class="qd"><span>★ Dipakai <b>${fmt(q.pakai)}</b></span><span>✓ Final paling lambat <b>${fmt(q.fin)}</b></span></div>
+      <label>Estimasi jadi · diisi desainer</label><input type="date" data-est="${i}" value="${q.est}" min="${ymd(TODAY)}">${st}</div>`;
+  }).join('');
+}
+$('#col-masuk').addEventListener('change', (e) => { const i = e.target.dataset.est; if (i === undefined) return; const q = QUEUE[+i]; q.est = e.target.value; renderQueue();
+  if (q.est) toast(`Estimasi jadi ${fmt(new Date(q.est + 'T00:00'))} dikirim ke ${q.dari.split(' · ')[0]} (notif)`); });
 
 /* ---- brief AI (simulasi): merapikan isian form jadi 6 poin ---- */
 function brief() {
   const nama = $('#f-nama').value.trim() || '—', div = $('#f-div').value, cerita = $('#f-cerita').value.trim(), pesan = $('#f-pesan').value.trim();
-  const jenis = Object.keys(SEL), outs = outputs();
-  const urg = $('#f-urg .on').textContent.startsWith('Mendesak') ? 'Mendesak' : 'Normal';
+  const jenis = [...Object.keys(SEL), ...CUST.filter((c) => c.n.trim()).map((c) => esc(c.n.trim()))], outs = outputs(), J = jadwal();
+  const urg = !J ? 'tanggal dipakai belum diisi' : J.sisa < 2 ? 'Mepet' : J.sisa <= 4 ? 'Mendesak' : 'Normal';
   const c = cerita.toLowerCase();
   const untuk = /dealer|pameran/.test(c) ? 'Pengunjung pameran & calon pembeli di dealer' : /ig|instagram|feed/.test(c) ? 'Follower Instagram GODA' : 'Calon pembeli GODA';
   const produk = (cerita.match(/(GD ?\d{3}|00\d ?\w+|\d{3} ?Sky|Lemon)/i) || [])[0];
   const promo = /cicilan|0%|diskon|promo/.test(c) ? (cerita.match(/(cicilan[^,.]*|diskon[^,.]*|promo[^,.]*)/i) || [''])[0] : '';
   const items = [
-    ['Buat apa?', `${jenis.join(', ') || '<span class="empty">jenis belum dipilih</span>'} untuk ${/pameran/.test(c) ? 'pameran akhir tahun' : 'kebutuhan ' + div} (${urg})`],
+    ['Buat apa?', `${jenis.join(', ') || '<span class="empty">jenis belum dipilih</span>'} untuk ${esc($('#f-acara').value.trim() || 'kebutuhan ' + div)} (${urg})`],
+    ['Jadwal', J ? `Dipakai <b>${fmt(J.pakai)}</b> · desain final paling lambat <b>${fmt(J.fin)}</b>${J.cetak ? ` (cetak ${J.cetak} hari kerja)` : ''}` : '<span class="empty">isi tanggal dipakai</span>'],
     ['Untuk siapa?', untuk],
     ['Pesan utama', pesan || '<span class="empty">belum diisi peminta</span>'],
     ['Wajib ada', ['Produk: ' + (produk || '—'), promo && 'Promo: ' + promo, 'Logo GODA + kontak dealer'].filter(Boolean).join(' · ')],
@@ -450,9 +546,13 @@ function brief() {
   ];
   $('#brief').innerHTML = items.map(([k, v]) => `<li><div><b>${k}</b>${v}</div></li>`).join('');
   const w = $('#warn'), pic = ($('#picks .on') || {}).dataset?.pic || 'Awan';
+  renderTL(J, pic);
   if (!jenis.length) { w.className = 'warn'; w.innerHTML = '⚠ <b>Jenis output belum dipilih.</b> Pilih satu atau lebih: poster, feed, flyer, dll.'; }
   else if (!pesan) { w.className = 'warn'; w.innerHTML = '⚠ <b>Pesan utama belum jelas.</b> Saran AI: "Cicilan 0% GD 003, cuma di pameran ini". Request ditahan sampai pesan utama diisi.'; }
-  else { w.className = 'warn okk'; w.innerHTML = `✓ Brief lengkap dan siap masuk antrean · ${outs.length} output. PIC: <b>${pic}</b> ${pic === 'Raihan' ? '(beban 80%, deadline bisa mundur)' : '(beban 60%, paling longgar)'}${outs.length > 4 ? '. Output banyak, AI menyarankan deadline +1 hari.' : '.'}`; }
+  else if (!J) { w.className = 'warn'; w.innerHTML = '⚠ <b>Tanggal dipakai belum diisi.</b> Tanpa itu desainer tidak bisa menghitung kapan harus final.'; }
+  else { const e = estimasi(pic), telat = e > J.fin; w.className = telat ? 'warn' : 'warn okk';
+    w.innerHTML = telat ? `⚠ <b>Mepet.</b> Perkiraan AI desain jadi ${fmt(e)} (PIC ${pic}, ${outs.length} output), lewat batas final ${fmt(J.fin)}. Pilih tanggal dipakai lebih mundur, kurangi output, atau tetap kirim dan nego dengan desainer.`
+      : `✓ Brief lengkap & jadwal aman · ${outs.length} output. Perkiraan AI jadi <b>${fmt(e)}</b> (PIC <b>${pic}</b>), sebelum batas final ${fmt(J.fin)}. Estimasi pastinya diisi desainer setelah request masuk.`; }
 }
 renderJenis();
 
@@ -493,10 +593,19 @@ $('#drop').addEventListener('drop', (e) => { e.preventDefault(); $('#drop').clas
 $('#f-link').addEventListener('keydown', (e) => { const v = e.target.value.trim(); if (e.key !== 'Enter' || !v) return; e.preventDefault();
   if (!/^https?:\/\//.test(v)) return toast('Link harus diawali http(s)://'); if (REFS.length >= 3) return toast('Maksimal 3 referensi'); REFS.push({ name: v, link: v, img: '' }); e.target.value = ''; renderRefs(); });
 $('#refs').addEventListener('click', (e) => { const b = e.target.closest('[data-rm]'); if (!b) return; const [r] = REFS.splice(+b.dataset.rm, 1); if (r.img) URL.revokeObjectURL(r.img); renderRefs(); });
-['#f-nama', '#f-div', '#f-cerita', '#f-pesan'].forEach((s) => $(s).addEventListener('input', brief));
-$('#kirim').addEventListener('click', () => { if (!Object.keys(SEL).length) toast('Pilih jenis output dulu ya'); else if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); $('#f-pesan').focus(); } else toast('Request masuk antrean · PIC: ' + (($('#picks .on') || {}).dataset?.pic || 'Awan')); });
+['#f-nama', '#f-div', '#f-cerita', '#f-pesan', '#f-acara', '#f-dl'].forEach((s) => $(s).addEventListener('input', brief));
+$('#kirim').addEventListener('click', () => {
+  const J = jadwal(), pic = ($('#picks .on') || {}).dataset?.pic || 'Awan', n = outputs().length;
+  if (!n) return toast('Pilih jenis output dulu ya');
+  if (!$('#f-pesan').value.trim()) { toast('Isi pesan utama dulu ya'); return $('#f-pesan').focus(); }
+  if (!J) { toast('Isi tanggal dipakai dulu ya'); return $('#f-dl').focus(); }
+  QUEUE.unshift({ t: $('#f-acara').value.trim() || $('#f-pesan').value.trim(), dari: `${$('#f-nama').value.trim() || '—'} · ${$('#f-div').value}`, n, pic, pakai: J.pakai, fin: J.fin, est: '', baru: true });
+  renderQueue(); toast(`Request masuk antrean · PIC ${pic} tinggal isi estimasi jadi`);
+  $('#col-masuk').scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
 $('#picks').addEventListener('click', (e) => { const b = e.target.closest('.pick'); if (!b) return; $$('#picks .pick').forEach((x) => x.classList.toggle('on', x === b)); brief(); });
-brief();
+$('#f-dl').value = ymd(addWD(TODAY, 9));
+brief(); renderQueue();
 
 /* ---- bank aset (simulasi) ---- */
 const ASSETS = [
@@ -525,7 +634,7 @@ function openAsset(i) {
   $('#drawer').innerHTML = `<div class="between"><b>Detail aset</b><button class="btn ghost" data-close style="padding:5px 12px">✕</button></div><br><img src="${a.img}" alt=""><p class="fn" style="font-family:ui-monospace,Consolas,monospace;font-size:12px;margin:12px 0 6px">${a.fn}</p>
     <div class="tg" style="display:flex;gap:5px;flex-wrap:wrap">${a.tags.map((t) => `<span class="pill vi">${t}</span>`).join('')}</div>
     <h2 style="margin-top:20px">✦ Auto-format</h2><p class="sub" style="margin:0 0 4px">1 master → semua kanal. Hasil tetap dicek desainer.</p>
-    <div class="fmts">${['Feed 1080×1350', 'Story 1080×1920', 'Banner Shopee', 'Cetak A4'].map((f) => `<button class="btn ghost" data-toast="Versi ${f} dibuat (simulasi)">${f}</button>`).join('')}</div>`;
+    <div class="fmts">${['Feed 1080×1350', 'Story 1080×1920', 'Poster A3', 'Cetak A4'].map((f) => `<button class="btn ghost" data-toast="Versi ${f} dibuat (simulasi)">${f}</button>`).join('')}</div>`;
   $('#drawer').classList.add('on');
 }
 renderAssets();
