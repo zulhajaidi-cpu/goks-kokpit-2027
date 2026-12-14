@@ -1,6 +1,6 @@
 {
  "version": 3,
- "updatedAt": "2026-12-07T03:54:48.334Z",
+ "updatedAt": "2026-12-14T10:23:16.903Z",
  "country": "ID",
  "ai": false,
  "source": "TikTok via Apify",
@@ -9,18 +9,39 @@
    "id": "joget",
    "label": "Joget / dance",
    "query": "tren joget",
-   "count": 1,
-   "creators": 1,
-   "tags": [],
+   "count": 3,
+   "creators": 3,
+   "tags": [
+    {
+     "name": "danceterbaru",
+     "creators": 2
+    }
+   ],
    "sounds": [],
    "videos": [
     {
-     "url": "https://www.tiktok.com/@tifah_suka_cokelat/video/7715322098897489160",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQoAoJB0iFn3iVSpzIPAAAWCO25IIuBfw1SJ4i~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=c6f914c3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=bPdoqdF8IlvXPAj%2BPvaZSOD4gnU%3D",
-     "views": 11898,
-     "text": "gini ta trend nya #trendance #danc #brazil #4u #fyp ",
-     "author": "tifah_suka_cokelat",
-     "created": "2026-12-04T05:50:19.000Z"
+     "url": "https://www.tiktok.com/@hestidy6/video/7718665678491864327",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocrmU2eZBBAQjAFR8B8QkZtHVHExgzfohWNDEI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=71d9d83f&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=4lOUhHxHnhmfGGwcoLBZskVtLUA%3D",
+     "views": 46209,
+     "text": "asik nih dcnya, gas cobain #dancetiktok #danceterbaru #trendingtiktok2026 #trendingvideo #fyp ",
+     "author": "hestidy6",
+     "created": "2026-12-13T06:05:14.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@dirvqxz/video/7718702164520062229",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogNeVT1Ia2jQEQRQkDLWAVAGAgSKjDcseKPIIe~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=999c3041&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=Jh6QzAqIakqfTsov5RokuK2bd9w%3D",
+     "views": 28219,
+     "text": "DC tren baru lagi nih?gas cobain dcnya seru buat pr #trendtiktok #danceterbaru #velocity #trendingvideo #slowmopatahpatah ",
+     "author": "dirvqxz",
+     "created": "2026-12-13T08:26:39.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@.itssdill/video/7717154868481346834",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/owWs4exAeCnQaAFjwDFQQwzCZMIQAZfYB3rDEC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=a3b531bc&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=tvgGvyRa5u5pI00uUtDBJRAgVG4%3D",
+     "views": 6445,
+     "text": "asikin aja🤪 #dancebrazil🇧🇷 #tren #dance #masukberanda #fyp ",
+     "author": ".itssdill",
+     "created": "2026-12-09T04:22:26.000Z"
     }
    ]
   },
@@ -28,37 +49,67 @@
    "id": "horor",
    "label": "Horor",
    "query": "tren horor",
-   "count": 1,
-   "creators": 1,
-   "tags": [],
-   "sounds": [],
-   "videos": [
+   "count": 10,
+   "creators": 9,
+   "tags": [
     {
-     "url": "https://www.tiktok.com/@gerozreacts/video/7715444956688698642",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAXVwSIqWi8AD7Y5BQMw3LtxE9iAQMiaCaAPl~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=f7985389&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=0lMUIeinobx%2BWAIw%2BJ8tLLnkvNw%3D",
-     "views": 452,
-     "text": "⚠️DENGERIN LAGU INDONESIA TER-HORROR SEPANJANG MASA ⚠️P1 #GHINAEROZ #GEROZ #HORROR #GHOST #VIRAL #REACTION #PENAMPAKAN #LAGU",
-     "author": "gerozreacts",
-     "created": "2026-12-05T03:00:00.000Z"
+     "name": "ceritahoror",
+     "creators": 3
+    },
+    {
+     "name": "horror",
+     "creators": 3
     }
-   ]
-  },
-  {
-   "id": "pov",
-   "label": "POV / skit",
-   "query": "tren pov",
-   "count": 1,
-   "creators": 1,
-   "tags": [],
+   ],
    "sounds": [],
    "videos": [
     {
-     "url": "https://www.tiktok.com/@kasih.br.ginting/video/7715636363680386324",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osBEDftcEEWcQnciFMrgFBsTQHR3ANEm0BCe6U~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=bc71dd36&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=6eQ4%2BCQj5EkVcp1fSVb5E0IYEm4%3D",
-     "views": 991,
-     "text": "Akhir nya bisa ikut tren🙈🫠🖤",
-     "author": "kasih.br.ginting",
-     "created": "2026-12-05T02:09:50.000Z"
+     "url": "https://www.tiktok.com/@heruharto445/video/7717952887451651349",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okCIIQIw0OAi3idrI6IA9jfc7ZBpgAMItEU17b~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=02cab97a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=xAjPXkg0Mnu4zN81Xghr3MR742k%3D",
+     "views": 141649,
+     "text": "Malam ini pukul 20:00 kita pecahkan mitos” yang beredar di kalangan masyarakat. #explorhoror #livehighlights #hihuexplorwsb #fyp ",
+     "author": "heruharto445",
+     "created": "2026-12-11T07:59:06.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@kismischannel26/video/7718250254574914834",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQEAc1ZCiBlA4wIm4CIAAiiA2uBB9jAndfx02K~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=8c7a2fdd&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=84%2Fz7gvVHVmYaL%2F4p7C6%2BpYbpi0%3D",
+     "views": 100074,
+     "text": "scurity dengan cerita horornya #CapCut #horror #ceritahoror ",
+     "author": "kismischannel26",
+     "created": "2026-12-12T03:13:09.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@sangkara.tv2/video/7717987358309747989",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okAByKDEFArhGzb1ARKhACXEei7EIcAfgr81FE~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=bbb2d0aa&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=ktS53Vo4s25jDNn5rTIV85UU0fM%3D",
+     "views": 52937,
+     "text": "Malam ini jam 20:00 WIB #explore #horor #storyhoror #fyp #trenggalek24jam ",
+     "author": "sangkara.tv2",
+     "created": "2026-12-11T10:12:51.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@teguhbom_/video/7718741851884227858",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okFltHRrHArzBTWDExqnAReBUm8fQoqqEMkgQD~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=b29f8d23&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=HVqE6vk7MM4YODyyKjdd41XJRGA%3D",
+     "views": 20369,
+     "text": "ternyata selama ini gak sendirian #fyp #foryou #horror #horrortok #creepy ",
+     "author": "teguhbom_",
+     "created": "2026-12-13T11:00:40.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@heruharto445/video/7718358882950614324",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/osQb6rvEjBRsogRSqOQAwFEB3PDS6HGfdfAHRU~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=4469d819&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=rx6y7%2FKIPVhrLoDSewb2K%2FLizys%3D",
+     "views": 11232,
+     "text": "konon di petilasan ini banyak sosok yang sering menampakan diri. kita pecahkan mitos” yang beredar. live malam ini pukul 20:00 .#explorhoror #livehighlights #hi",
+     "author": "heruharto445",
+     "created": "2026-12-12T10:14:35.000Z"
+    },
+    {
+     "url": "https://www.tiktok.com/@its.fly20/video/7718943928606625045",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocgjMSWAmurKflYeGDgyOPLBudLDrAenIZIUUV~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=a82ae81b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=RaJ%2FIRlqEFGlc%2BqFu5V3k5ys1i0%3D",
+     "views": 8870,
+     "text": "Pulau Kabut, map horor yang isinya lawakan sama tawuran #trendroblox #pulaukabutrobloxhoror #robloxfyp #pppppppppppppppp ",
+     "author": "its.fly20",
+     "created": "2026-12-14T00:04:53.000Z"
     }
    ]
   },
@@ -66,79 +117,83 @@
    "id": "drama",
    "label": "Drama pendek",
    "query": "drama pendek indonesia",
-   "count": 13,
-   "creators": 12,
+   "count": 18,
+   "creators": 15,
    "tags": [
     {
-     "name": "dramapendek",
-     "creators": 4
-    },
-    {
      "name": "dramaindonesia",
-     "creators": 4
+     "creators": 11
     },
     {
-     "name": "dramaai",
-     "creators": 2
+     "name": "dramapendek",
+     "creators": 9
+    },
+    {
+     "name": "ceritapendek",
+     "creators": 3
     },
     {
      "name": "dramatiktok",
      "creators": 2
     },
     {
-     "name": "dramachina",
+     "name": "dramaviral",
+     "creators": 2
+    },
+    {
+     "name": "dramaseriesterbaik",
      "creators": 2
     }
    ],
    "sounds": [],
    "videos": [
     {
-     "url": "https://www.tiktok.com/@dramaindonesia.official/video/7714638436430286087",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-v-89e0aa-sg/o4zfPQEMA0AJa6yW8AW7GAS0QffIoHgf8HbAkw~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=289190bb&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=EBHKVk%2BZPYhOEWoDCjAobmA%2F3EA%3D",
-     "views": 377471,
-     "text": "Perawat Spesial Sang Tuan Muda Part 11: Gelang Di Kakiku Naya datang bawa bukti, tapi gelang Selina tiba tiba jatuh dari tasnya dan dia dituduh maling. Penasara",
-     "author": "dramaindonesia.official",
-     "created": "2026-12-02T09:39:15.000Z"
+     "url": "https://www.tiktok.com/@officialrcti/video/7717246299539574022",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUVjaFpAYkEB5BA6AAqExIi2naiqZyxAEKSAP~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=57b981d2&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=RUdOGGjDy9d4RIXHkRoPyAWKQzY%3D",
+     "views": 2142369,
+     "text": "Aseekk Kenzi bakalan dikenalin nih ke Sena, maap banget tapi ngakak sama percakapan mereka Saksikan “Terbaik Itu Kamu” SETIAP HARI pukul 20.30 WIB ekslusif hany",
+     "author": "officialrcti",
+     "created": "2026-12-09T10:17:10.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@mnc_pictures/video/7716054553229004053",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8AiY7FrEH7EUAFCOU1BfBuR6eAiAAOgADwrIC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=01a1bff1&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=KEOneNrkMMtGvm%2Bh0oCUNjkP9pM%3D",
-     "views": 130471,
-     "text": "Marwan mencari cara mengeruk kekayaan Prayoga sebelum bebas dari penjara. Sementara itu, Sera ingin melakukan tes DNA dengan Larasati. Akankah Sera segera menem",
-     "author": "mnc_pictures",
-     "created": "2026-12-06T05:12:35.000Z"
+     "url": "https://www.tiktok.com/@saharagdl/video/7716568002564525318",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oAwh6FECEIAEgZFfsWfFqA5AVAEmrDc4BAvXCk~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=2d0bb098&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=lkQ%2BeDgc4VWygDirjYz4JJb9w%2BE%3D",
+     "views": 55652,
+     "text": "Sandal Sebelah di Sumur Dikira Tumbal! Ternyata Ulah Pemulung #DramaMisteri #FilmPendekIndonesia",
+     "author": "saharagdl",
+     "created": "2026-12-08T03:00:00.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@haneeva.studio/video/7714230200090791188",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o4gQhaDeIFAYIlCHhBE49cIhDxOLfj7OWe4QAM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=24dcca74&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=aGZvrxOV2ALxfe6H6VnAoWsXFCs%3D",
-     "views": 99180,
-     "text": "Kisah Ghina dan Nala 5 tahun kemudian… #dramaAI #minidrama #dramapendek #dramaindonesia #dramatiktok ",
-     "author": "haneeva.studio",
-     "created": "2026-12-01T07:13:11.000Z"
+     "url": "https://www.tiktok.com/@cahayadramaverse/video/7717929675217128711",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oUmbKcs21EKABAA5mBjiZAwiI4BAVmAsMwf8BM~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=a6515781&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=F3V8FvPyVlV8MXL5wK8KYsxr4Q8%3D",
+     "views": 42124,
+     "text": "EPISODE 8 — PENGKHIANATAN TERBONGKAR! MAYA AKHIRNYA MENCERAIKAN SUAMI YANG DULU MENGUSIRNYA! Setelah semua pengorbanannya dibalas dengan pengkhianatan, Maya akh",
+     "author": "cahayadramaverse",
+     "created": "2026-12-12T09:00:00.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@nanikprastiyanti/video/7716022793397095687",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ogTCBEfDUQ11RvrExo8UYFgNpBfAREGgFC2KQg~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=28f6d55a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=rGwj1JAuGIuDQ295Ol7y65M8MMM%3D",
-     "views": 60013,
-     "text": "Cinta Palsu Sang Pengawal Bab 21 #fyp #dramaAI #shortdramaAI #viral #jangkauanluas",
-     "author": "nanikprastiyanti",
-     "created": "2026-12-06T03:09:28.000Z"
+     "url": "https://www.tiktok.com/@cahayadramaverse/video/7718243417548934452",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oQEonAVCEBAfOIAcArAgfLa1UCFTltHDLC9qTp~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=ceb11ea4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=0%2BHC5QldmjMijvR6uF6sZvdQOkw%3D",
+     "views": 36113,
+     "text": "Episode 4 — Ditantang di Depan Seluruh Kampus, Jawabannya Membuat Semua Terdiam! Rangga menantang Arga membuktikan kemampuannya di depan seluruh mahasiswa. Semu",
+     "author": "cahayadramaverse",
+     "created": "2026-12-14T00:00:00.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@videoqqc2/video/7714574904011656479",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/o4LiQGEWIAAgfAjoAIMgeATAfPDGHLbo1qQWtI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=d9615999&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=rXvUeQcUqb%2BXnlbH12M0y3sCDu8%3D",
-     "views": 58325,
-     "text": "Dia cacat dan tidak ingin membebani pacarnya, sengaja mengusirnya, tapi hatinya tidak mau lepas #thestoryuntold #jinchen #TikTokTainment #BahasDrama #BWRZDGS ",
-     "author": "videoqqc2",
-     "created": "2026-12-02T05:30:52.000Z"
+     "url": "https://www.tiktok.com/@_balqiiiss/video/7719067060289965320",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/os2pQgoifGATRdAeAoLBMNYABiqANSIfg9eWfI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=9f942ce3&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=n6kUwdJVbg%2BIvCjSWC0TEzz1wI0%3D",
+     "views": 36038,
+     "text": "Part 11-12 Bisa bisanya istri sah di bilang pelakor #Aisha #dramapendek #dramatiktok #dramaindonesia #drama ",
+     "author": "_balqiiiss",
+     "created": "2026-12-14T08:02:42.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@arofmedia/video/7715083318533885202",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oofTijIABACEAdgStBDsUrQ0EIAtNeV2XFcCA4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=967c124e&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=iqrcv%2FwpL4XvfGdjLpcNzAcO0nI%3D",
-     "views": 32253,
-     "text": "Ardi, seorang anak yang hidup dalam keterbatasan, datang ke warung nasi dengan membawa uang seribu rupiah terakhirnya. Ia hanya ingin membeli makanan untuk ibun",
-     "author": "arofmedia",
-     "created": "2026-12-04T00:00:00.000Z"
+     "url": "https://www.tiktok.com/@lily.series0/video/7716913168055831860",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0gRvXs9fF1TGfMEg8g9eQIAQce4YXWZoIcAG7~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=8f92f88d&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=wkDZZFfXgaM7m2USlWyJqTr6WzM%3D",
+     "views": 18888,
+     "text": "BARU KAYA SUDAH SOMBONG! SEOLAH-OLAH DUNIA MILIK SENDIRI! Menurut kalian, bagaimana menghadapi orang yang seperti Ibu Susi? Tulis pendapat kalian di kolom komen",
+     "author": "lily.series0",
+     "created": "2026-12-08T12:44:25.000Z"
     }
    ]
   },
@@ -150,10 +205,6 @@
    "creators": 11,
    "tags": [
     {
-     "name": "transisioutfit",
-     "creators": 5
-    },
-    {
      "name": "transisimakeup",
      "creators": 2
     }
@@ -161,52 +212,52 @@
    "sounds": [],
    "videos": [
     {
-     "url": "https://www.tiktok.com/@spalspilloutfit4/video/7716348467953569030",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o8vhI5cVAKCGAQNhsVQYfhLJRFGrQfeeFmDCG4~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=104ef388&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=y9gwcvvUdx6lUZavJq23NIRQrvI%3D",
-     "views": 3083,
-     "text": "Iya deh iya nih bergaya lagi #transisi #transisioutfit #ootdfashion #inspirasioutfit #outfitideas ",
-     "author": "spalspilloutfit4",
-     "created": "2026-12-07T00:13:10.000Z"
+     "url": "https://www.tiktok.com/@amor_maer/video/7717085789175172404",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooSxQvEIIDAWtzMf5mFgYTs1YKf76IAfDCSjBp~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=b8a622c4&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=lbKXs%2BiK%2F99v%2FwYVKhe5Pff39Nw%3D",
+     "views": 3946,
+     "text": "ikut tren dudut #fyp #transisi #fashion #",
+     "author": "amor_maer",
+     "created": "2026-12-08T23:54:18.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@ptrikirey_/video/7715969269070138625",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oczoolimBI8TTU6BA0iAuDItAAfb11AIiBwFCi~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=bb256a1c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=mcWwUrzz5ysZMUOhrQzu9R06b0Q%3D",
-     "views": 2151,
-     "text": "join trend transisi lilin✨ #makeuptransition #transisi #makeup #trend #fyp ",
-     "author": "ptrikirey_",
-     "created": "2026-12-05T23:41:43.000Z"
+     "url": "https://www.tiktok.com/@kejiinomm/video/7718648910012550420",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/okrJJiWMDQAlgesYALFCcyRPzBflr9BQEbgGEH~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=90a3a97a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=amNahMkJ1uHS92Pck7XqPv69SKc%3D",
+     "views": 1698,
+     "text": "transisi again!!!! #transition #transisi #spintransition #natal #transisi",
+     "author": "kejiinomm",
+     "created": "2026-12-13T05:00:04.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@.galau_25/video/7715652103183584520",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ooEOIcMf4MAIl1EREgErbCFBei5DIkgBAV5cTB~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=a952765c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=faId%2BILJXoDc3%2F3wPmh6fxRUMp8%3D",
-     "views": 1711,
-     "text": "transisi make up#foryou#masukberanda#fyf ",
-     "author": ".galau_25",
-     "created": "2026-12-05T03:10:58.000Z"
+     "url": "https://www.tiktok.com/@kak_mea58/video/7718027662815481108",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oooJCeYvGGQsLg9R73I4ewQqbFQQOeHAoRGeGA~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=ff50e656&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=e4AEug5xr9r3TODSPFmqScpI%2FJg%3D",
+     "views": 1070,
+     "text": "Tren dudut #tren #transisi #ngakak ",
+     "author": "kak_mea58",
+     "created": "2026-12-11T12:49:13.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@kak.zikok/video/7714179186298064146",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/ocEMqeREQBAfSQ0OFrqg90i2cBFT4RDDk6THmq~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=8615c81b&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=qxRwm%2B%2F0kw5jRjdV786IR9ungo4%3D",
-     "views": 970,
-     "text": "Ikut tren dudut ala emak2 teteuup dgn peralatan perangnya #creatorsearchinsights #trendingvideo #transisivideo #transisi ",
-     "author": "kak.zikok",
-     "created": "2026-12-01T03:55:13.000Z"
+     "url": "https://www.tiktok.com/@aquarius04.__/video/7718650209173032210",
+     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYFLJiOIDQw4OegcApFBcDRKiBforxBQEOgTEH~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=09e5ae44&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=PKUz6H9lMgkHf9P8fV9h2nP%2BFag%3D",
+     "views": 941,
+     "text": "POV: Ikot trend sesuai mood🤏🏻 #trendingtiktok #trendtransisi #transisimakeup ",
+     "author": "aquarius04.__",
+     "created": "2026-12-13T05:05:05.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@iinurkamilah/video/7716357527855779093",
-     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oYxAEBAFYIAtARAgBGEF6JQgf6BQDf6CUKEr5s~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=2b7fa57c&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=m7kwXiGvNesrcRz8rYMqsRyYApw%3D",
-     "views": 871,
-     "text": "Transisi outfit B aja ke WOOWW ala emak 30++th cekk👉👉 #transisioutfit #transisimakeup #emak30tahun #trendviral #fy ",
-     "author": "iinurkamilah",
-     "created": "2026-12-07T00:48:21.000Z"
+     "url": "https://www.tiktok.com/@lilshiee_/video/7718244252697791765",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/os1rotYG0Aw4ARmigIFDHtcDQffmGkLEBEBIcI~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=0923a12a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=UfZ3ERSAC7focJdrzxxwyfC56P8%3D",
+     "views": 505,
+     "text": "transisi mekaup#tren#4u #fypppppppppppppp ",
+     "author": "lilshiee_",
+     "created": "2026-12-12T02:49:46.000Z"
     },
     {
-     "url": "https://www.tiktok.com/@ren_juve/video/7716037184003935508",
-     "cover": "https://p19-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/o0g5RCUDrB3wlymFEpJNqAIfEBUUfFsgzRIvoC~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=3027f5d6&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1796634000&x-signature=5oKlUxQuGCI2NzFWfpADR1P2uCE%3D",
-     "views": 618,
-     "text": "transisi lagiii❤️❤️ #transisi #transisioutfit ",
-     "author": "ren_juve",
-     "created": "2026-12-06T04:05:13.000Z"
+     "url": "https://www.tiktok.com/@yunifashion28/video/7718611296664505618",
+     "cover": "https://p16-common-sign.tiktokcdn-us.com/tos-alisg-p-0037/oA2uLzCCQEDzSb4BgBrEeDCBHQckcvZfgAcFoR~tplv-tiktokx-cropcenter:500:800.jpeg?biz_tag=musically_video.video_cover&dr=9638&idc=useast5&ps=13740610&refresh_token=6803b91a&shcp=9b759fb9&shp=c1333099&t=4d5b0474&x-expires=1797264000&x-signature=bWJYPbJllH889%2Bail4ET17qbDfs%3D",
+     "views": 490,
+     "text": "Perdana di tren transisi, gaya masih kaku banget #affiliate #affiliatepemula ",
+     "author": "yunifashion28",
+     "created": "2026-12-13T02:34:11.000Z"
     }
    ]
   }
@@ -214,273 +265,273 @@
  "hashtags": [
   {
    "rank": 1,
-   "name": "mlbbxatla",
-   "views": 435662202,
-   "posts": 148532,
+   "name": "promomakan1212",
+   "views": 442202527,
+   "posts": 516630,
    "trend": "rising",
-   "momentum": 79,
-   "url": "https://www.tiktok.com/tag/mlbbxatla"
+   "momentum": 24,
+   "url": "https://www.tiktok.com/tag/promomakan1212"
   },
   {
    "rank": 2,
-   "name": "mlbbfriendfest",
-   "views": 567185852,
-   "posts": 239864,
-   "trend": "rising",
-   "momentum": 134,
-   "url": "https://www.tiktok.com/tag/mlbbfriendfest"
+   "name": "bulanrajab",
+   "views": 266734813,
+   "posts": 36551,
+   "trend": "declining",
+   "momentum": -71,
+   "url": "https://www.tiktok.com/tag/bulanrajab"
   },
   {
    "rank": 3,
-   "name": "farmpals",
-   "views": 424263162,
-   "posts": 108489,
-   "trend": "rising",
-   "momentum": 77,
-   "url": "https://www.tiktok.com/tag/farmpals"
+   "name": "malam1rajab",
+   "views": 138435381,
+   "posts": 19134,
+   "trend": "declining",
+   "momentum": -85,
+   "url": "https://www.tiktok.com/tag/malam1rajab"
   },
   {
    "rank": 4,
-   "name": "promo1212",
-   "views": 32860283,
-   "posts": 50748,
+   "name": "roburbia",
+   "views": 43549193,
+   "posts": 1486,
    "trend": "rising",
-   "momentum": 18,
-   "url": "https://www.tiktok.com/tag/promo1212"
+   "momentum": 65,
+   "url": "https://www.tiktok.com/tag/roburbia"
   },
   {
    "rank": 5,
-   "name": "asas",
-   "views": 25383913,
-   "posts": 8520,
-   "trend": "declining",
-   "momentum": -60,
-   "url": "https://www.tiktok.com/tag/asas"
+   "name": "momen5rajab",
+   "views": 36794102,
+   "posts": 7357,
+   "trend": "rising",
+   "momentum": 146,
+   "url": "https://www.tiktok.com/tag/momen5rajab"
   },
   {
    "rank": 6,
-   "name": "hampersnatal",
-   "views": 9793142,
-   "posts": 6401,
-   "trend": "steady",
-   "momentum": -8,
-   "url": "https://www.tiktok.com/tag/hampersnatal"
+   "name": "1212sale",
+   "views": 24989566,
+   "posts": 11054,
+   "trend": "rising",
+   "momentum": 109,
+   "url": "https://www.tiktok.com/tag/1212sale"
   },
   {
    "rank": 7,
-   "name": "trendiphone",
-   "views": 8288347,
-   "posts": 1848,
-   "trend": "declining",
-   "momentum": -40,
-   "url": "https://www.tiktok.com/tag/trendiphone"
+   "name": "cattok",
+   "views": 15204122,
+   "posts": 600,
+   "trend": "rising",
+   "momentum": 173,
+   "url": "https://www.tiktok.com/tag/cattok"
   },
   {
    "rank": 8,
-   "name": "rinjani3726mdpl♥",
-   "views": 6453373,
-   "posts": 2210,
-   "trend": "rising",
-   "momentum": 134,
-   "url": "https://www.tiktok.com/tag/rinjani3726mdpl%E2%99%A5"
-  },
-  {
-   "rank": 9,
-   "name": "rrkc",
-   "views": 6083096,
-   "posts": 2193,
-   "trend": "declining",
-   "momentum": -83,
-   "url": "https://www.tiktok.com/tag/rrkc"
-  },
-  {
-   "rank": 10,
-   "name": "tiberias",
-   "views": 3733144,
-   "posts": 1421,
-   "trend": "rising",
-   "momentum": 274,
-   "url": "https://www.tiktok.com/tag/tiberias"
-  },
-  {
-   "rank": 11,
-   "name": "nabungkolagen",
-   "views": 3484956,
-   "posts": 4914,
-   "trend": "steady",
-   "momentum": 44,
-   "url": "https://www.tiktok.com/tag/nabungkolagen"
-  },
-  {
-   "rank": 12,
-   "name": "adven",
-   "views": 1654239,
-   "posts": 752,
-   "trend": "declining",
-   "momentum": 195,
-   "url": "https://www.tiktok.com/tag/adven"
-  },
-  {
-   "rank": 13,
-   "name": "cucupertama",
-   "views": 930281,
-   "posts": 891,
-   "trend": "declining",
-   "momentum": -78,
-   "url": "https://www.tiktok.com/tag/cucupertama"
-  },
-  {
-   "rank": 14,
-   "name": "ujiansekolah",
-   "views": 101370885,
-   "posts": 11380,
-   "trend": "declining",
-   "momentum": -74,
-   "url": "https://www.tiktok.com/tag/ujiansekolah"
-  },
-  {
-   "rank": 15,
-   "name": "guncang1212",
-   "views": 49861075,
-   "posts": 88140,
-   "trend": "rising",
-   "momentum": 22,
-   "url": "https://www.tiktok.com/tag/guncang1212"
-  },
-  {
-   "rank": 16,
-   "name": "flashlight",
-   "views": 44848659,
-   "posts": 797,
-   "trend": "steady",
-   "momentum": 6,
-   "url": "https://www.tiktok.com/tag/flashlight"
-  },
-  {
-   "rank": 17,
-   "name": "rinjanimountain",
-   "views": 18480864,
-   "posts": 3544,
-   "trend": "rising",
-   "momentum": 166,
-   "url": "https://www.tiktok.com/tag/rinjanimountain"
-  },
-  {
-   "rank": 18,
    "name": "latarbelakang",
-   "views": 16518280,
-   "posts": 7377,
-   "trend": "peaking",
-   "momentum": 58,
+   "views": 12400568,
+   "posts": 12441,
+   "trend": "declining",
+   "momentum": -26,
    "url": "https://www.tiktok.com/tag/latarbelakang"
   },
   {
-   "rank": 19,
-   "name": "jaketbulu",
-   "views": 13324986,
-   "posts": 568,
-   "trend": "declining",
+   "rank": 9,
+   "name": "raport",
+   "views": 8761991,
+   "posts": 1901,
+   "trend": "steady",
+   "momentum": 8,
+   "url": "https://www.tiktok.com/tag/raport"
+  },
+  {
+   "rank": 10,
+   "name": "hsimax",
+   "views": 6729267,
+   "posts": 1947,
+   "trend": "rising",
    "momentum": 128,
-   "url": "https://www.tiktok.com/tag/jaketbulu"
+   "url": "https://www.tiktok.com/tag/hsimax"
+  },
+  {
+   "rank": 11,
+   "name": "tembusrayo🤔",
+   "views": 2926447,
+   "posts": 2987,
+   "trend": "declining",
+   "momentum": -85,
+   "url": "https://www.tiktok.com/tag/tembusrayo%F0%9F%A4%94"
+  },
+  {
+   "rank": 12,
+   "name": "bersihlangsungberasa",
+   "views": 2301290,
+   "posts": 953,
+   "trend": "rising",
+   "momentum": 31,
+   "url": "https://www.tiktok.com/tag/bersihlangsungberasa"
+  },
+  {
+   "rank": 13,
+   "name": "1212megasale",
+   "views": 33016085,
+   "posts": 17213,
+   "trend": "rising",
+   "momentum": 122,
+   "url": "https://www.tiktok.com/tag/1212megasale"
+  },
+  {
+   "rank": 14,
+   "name": "petsoftiktok",
+   "views": 12780733,
+   "posts": 602,
+   "trend": "declining",
+   "momentum": -52,
+   "url": "https://www.tiktok.com/tag/petsoftiktok"
+  },
+  {
+   "rank": 15,
+   "name": "rangkarebah",
+   "views": 6150639,
+   "posts": 2333,
+   "trend": "rising",
+   "momentum": 6445,
+   "url": "https://www.tiktok.com/tag/rangkarebah"
+  },
+  {
+   "rank": 16,
+   "name": "ayonaikkereta",
+   "views": 4234696,
+   "posts": 1382,
+   "trend": "rising",
+   "momentum": 78,
+   "url": "https://www.tiktok.com/tag/ayonaikkereta"
+  },
+  {
+   "rank": 17,
+   "name": "anakibu",
+   "views": 3999577,
+   "posts": 700,
+   "trend": "peaking",
+   "momentum": 20,
+   "url": "https://www.tiktok.com/tag/anakibu"
+  },
+  {
+   "rank": 18,
+   "name": "classmeeting2026",
+   "views": 3743506,
+   "posts": 1986,
+   "trend": "steady",
+   "momentum": -9,
+   "url": "https://www.tiktok.com/tag/classmeeting2026"
+  },
+  {
+   "rank": 19,
+   "name": "curugciampea",
+   "views": 3326247,
+   "posts": 642,
+   "trend": "declining",
+   "momentum": 1176,
+   "url": "https://www.tiktok.com/tag/curugciampea"
   },
   {
    "rank": 20,
-   "name": "suprakph",
-   "views": 7268118,
-   "posts": 1784,
-   "trend": "declining",
-   "momentum": -20,
-   "url": "https://www.tiktok.com/tag/suprakph"
+   "name": "advanindonesia",
+   "views": 1788427,
+   "posts": 1131,
+   "trend": "rising",
+   "momentum": 416,
+   "url": "https://www.tiktok.com/tag/advanindonesia"
   },
   {
    "rank": 21,
-   "name": "promoguncang12",
-   "views": 3886861,
-   "posts": 3262,
-   "trend": "peaking",
-   "momentum": 29,
-   "url": "https://www.tiktok.com/tag/promoguncang12"
+   "name": "gelasmurah",
+   "views": 1304019,
+   "posts": 752,
+   "trend": "rising",
+   "momentum": 10,
+   "url": "https://www.tiktok.com/tag/gelasmurah"
   },
   {
    "rank": 22,
-   "name": "youthfulbouncyskin",
-   "views": 3453066,
-   "posts": 4669,
-   "trend": "steady",
-   "momentum": 58,
-   "url": "https://www.tiktok.com/tag/youthfulbouncyskin"
+   "name": "topleslebaran",
+   "views": 28461902,
+   "posts": 16952,
+   "trend": "rising",
+   "momentum": 186,
+   "url": "https://www.tiktok.com/tag/topleslebaran"
   },
   {
    "rank": 23,
-   "name": "toplescalista",
-   "views": 1276958,
-   "posts": 859,
-   "trend": "peaking",
-   "momentum": 86,
-   "url": "https://www.tiktok.com/tag/toplescalista"
+   "name": "sarjana",
+   "views": 14798506,
+   "posts": 2705,
+   "trend": "declining",
+   "momentum": -50,
+   "url": "https://www.tiktok.com/tag/sarjana"
   },
   {
    "rank": 24,
-   "name": "promoguncang1212",
-   "views": 1144033016,
-   "posts": 637865,
-   "trend": "rising",
-   "momentum": 18,
-   "url": "https://www.tiktok.com/tag/promoguncang1212"
+   "name": "xiaomi18promax",
+   "views": 9438584,
+   "posts": 965,
+   "trend": "declining",
+   "momentum": -46,
+   "url": "https://www.tiktok.com/tag/xiaomi18promax"
   },
   {
    "rank": 25,
-   "name": "rinjani",
-   "views": 210795480,
-   "posts": 27110,
-   "trend": "rising",
-   "momentum": 99,
-   "url": "https://www.tiktok.com/tag/rinjani"
+   "name": "kulitlembap",
+   "views": 8439837,
+   "posts": 6719,
+   "trend": "declining",
+   "momentum": -86,
+   "url": "https://www.tiktok.com/tag/kulitlembap"
   },
   {
    "rank": 26,
-   "name": "ujian",
-   "views": 186190565,
-   "posts": 16199,
-   "trend": "declining",
-   "momentum": -78,
-   "url": "https://www.tiktok.com/tag/ujian"
+   "name": "libursekolah",
+   "views": 7098857,
+   "posts": 1244,
+   "trend": "peaking",
+   "momentum": 62,
+   "url": "https://www.tiktok.com/tag/libursekolah"
   },
   {
    "rank": 27,
-   "name": "superbrandday",
-   "views": 137474167,
-   "posts": 44688,
+   "name": "kontesmotor",
+   "views": 6601540,
+   "posts": 1129,
    "trend": "peaking",
-   "momentum": 12,
-   "url": "https://www.tiktok.com/tag/superbrandday"
+   "momentum": 26,
+   "url": "https://www.tiktok.com/tag/kontesmotor"
   },
   {
    "rank": 28,
-   "name": "kph",
-   "views": 24556039,
-   "posts": 11798,
-   "trend": "steady",
-   "momentum": 1,
-   "url": "https://www.tiktok.com/tag/kph"
+   "name": "doglife",
+   "views": 3994099,
+   "posts": 574,
+   "trend": "declining",
+   "momentum": -99,
+   "url": "https://www.tiktok.com/tag/doglife"
   },
   {
    "rank": 29,
-   "name": "capybara",
-   "views": 9149578,
-   "posts": 506,
-   "trend": "steady",
-   "momentum": 8,
-   "url": "https://www.tiktok.com/tag/capybara"
+   "name": "dexterbaby",
+   "views": 2803642,
+   "posts": 803,
+   "trend": "declining",
+   "momentum": 14,
+   "url": "https://www.tiktok.com/tag/dexterbaby"
   },
   {
    "rank": 30,
-   "name": "vivoindonesia",
-   "views": 4657204,
-   "posts": 2228,
-   "trend": "peaking",
-   "momentum": 59,
-   "url": "https://www.tiktok.com/tag/vivoindonesia"
+   "name": "tanahlot",
+   "views": 2503191,
+   "posts": 554,
+   "trend": "declining",
+   "momentum": 255,
+   "url": "https://www.tiktok.com/tag/tanahlot"
   }
  ]
 }
