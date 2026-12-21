@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:53:28.123Z",
+ "updatedAt": "2026-12-21T02:25:09.724Z",
  "ai": false,
  "sources": [
   {
@@ -44,11 +44,263 @@
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Liquid Characters | Red & Grey",
-   "url": "https://www.behance.net/gallery/259630961/Liquid-Characters-Red-Grey",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/a33ba0259630961.Y3JvcCwxNzU3LDEzNzQsNTMwLDU3OA.jpg",
-   "date": "2026-12-12T23:00:07.000Z",
+   "title": "?????????",
+   "url": "https://www.behance.net/gallery/260031093/_",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/8d1b11260031093.Y3JvcCwyODc2LDIyNTAsNjQsMA.jpg",
+   "date": "2026-12-20T06:30:06.000Z",
    "id": "d0"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "We’ve teamed up with CapCut for a design challenge with $10,000 and more prizes up for grabs.💰 Turn your creative process into Skills in Ca",
+   "url": "https://www.pinterest.com/pin/565342559498981840/",
+   "img": "https://i.pinimg.com/564x/a3/d2/65/a3d265d2874d625c6a8e0f371b39f545.jpg",
+   "date": "2026-12-18T14:20:35.000Z",
+   "id": "d1"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete wi",
+   "url": "https://www.pinterest.com/pin/59883870041264185/",
+   "img": "https://i.pinimg.com/564x/59/93/42/5993423091c53fe54835af3dd48079c4.jpg",
+   "date": "2026-12-18T16:00:01.000Z",
+   "id": "d2"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Some of our favourite festive 3D models from Makerworld this month 🎄⛄🎁 How much of your gifting will be 3D printed this year? Do you see i",
+   "url": "https://www.pinterest.com/pin/130252614219445420/",
+   "img": "https://i.pinimg.com/564x/70/a4/ae/70a4ae7c54f2ebe1eb503838eaacae88.jpg",
+   "date": "2026-12-20T18:31:19.000Z",
+   "id": "d3"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "How Koto Reimagined the AWS Brand Identity",
+   "url": "https://abduzeedo.com/how-koto-reimagined-aws-brand-identity/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/aws-hero-1600.jpg",
+   "date": "2026-12-20T16:06:24.000Z",
+   "id": "d4"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "marie chemorin on gelatin, food rituals and the beauty of the ephemeral",
+   "url": "https://www.designboom.com/art/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/marie-chemorin-gelatin-food-rituals-beauty-ephemeral-interview-designboom-700-500x400-22b08q85r654.jpg",
+   "date": "2026-12-20T15:15:12.000Z",
+   "id": "d5"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "How illustrator Jake Foreman swapped agency life for 4am sketching sessions and a global client list",
+   "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/",
+   "img": "https://media.creativeboom.com/aa83aa52-0a0d-48bc-80ff-27bbdd143995/conversions/dbd04feeb164cc8867202bcf9b64840f853542e1-medium.webp",
+   "date": "2026-12-17T07:30:00.000Z",
+   "id": "d6"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "The Spring Anthology",
+   "url": "https://www.behance.net/gallery/259937135/The-Spring-Anthology",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/c59adb259937135.Y3JvcCwxMTkzLDkzMywxMDMsNDQz.jpg",
+   "date": "2026-12-20T02:30:04.000Z",
+   "id": "d7"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "Get a head start on 2027.",
+   "url": "https://www.pinterest.com/pin/565342559498974981/",
+   "img": "https://i.pinimg.com/564x/c5/7f/0f/c57f0fd936c756794e2b1b6cdd8f5c0a.jpg",
+   "date": "2026-12-17T14:15:24.000Z",
+   "id": "d8"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete wi",
+   "url": "https://www.pinterest.com/pin/59883870041264184/",
+   "img": "https://i.pinimg.com/564x/41/7a/73/417a7313121b3f8787be714f0e203665.jpg",
+   "date": "2026-12-18T16:00:01.000Z",
+   "id": "d9"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "We’ve been treated to the very best IEM, the best closed-back AND the best open-back headphones.",
+   "url": "https://www.pinterest.com/pin/130252614219439692/",
+   "img": "https://i.pinimg.com/564x/f7/ef/01/f7ef017e7552c0be3ce75099091f92d9.jpg",
+   "date": "2026-12-18T13:29:08.000Z",
+   "id": "d10"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Best of the Week: Pentagram, Klim Type Foundry, and AREA 17",
+   "url": "https://abduzeedo.com/best-week-pentagram-klim-type-foundry-and-area-17/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W51.jpg",
+   "date": "2026-12-20T14:04:04.000Z",
+   "id": "d11"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+   "url": "https://www.designboom.com/design/two-corner-hinged-doors-configuration-brushed-aluminum-steel-cabinet-d-i-georgi-djongarski/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/georgi-djongarski-d-i-cabinet-aluminum-steel-designboom-700-500x400-22b08q85r553.jpg",
+   "date": "2026-12-20T06:45:10.000Z",
+   "id": "d12"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Following an ‘Alien philosophy’, Evi O believes that every book needs its own language",
+   "url": "https://www.creativeboom.com/inspiration/following-an-alien-philosophy-evi-o-believes-that-every-book-needs-its-own-language/",
+   "img": "https://media.creativeboom.com/a1bbb0ce-042b-442d-9531-1a7a64fc0b9a/conversions/7fd996c78e49b29effd4072066a7f9428e09a465-medium.webp",
+   "date": "2026-12-17T07:15:00.000Z",
+   "id": "d13"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "THE MODERN NOMADS for Sicky Magazine",
+   "url": "https://www.behance.net/gallery/260195143/THE-MODERN-NOMADS-for-Sicky-Magazine",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/83bb16260195143.Y3JvcCwxMTE4LDg3NCwwLDE4OA.jpg",
+   "date": "2026-12-19T22:30:05.000Z",
+   "id": "d14"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "imagination will always endure 🩷",
+   "url": "https://www.pinterest.com/pin/565342559498967297/",
+   "img": "https://i.pinimg.com/564x/ea/81/f3/ea81f315724ac6ead5e832948e971037.jpg",
+   "date": "2026-12-16T14:15:23.000Z",
+   "id": "d15"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "Pastels for winter? Groundbreaking. 🌸☃️ In Friends in the Middle of Winter, Roger Roque gives winter a spring-inspired makeover complete wi",
+   "url": "https://www.pinterest.com/pin/59883870041264183/",
+   "img": "https://i.pinimg.com/564x/34/40/d5/3440d594e1b8988362f991011c01e4d7.jpg",
+   "date": "2026-12-18T16:00:01.000Z",
+   "id": "d16"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "Stuck for what to get your creative friend this year? We've put together a gift guide with 8 suggestions from our resident artist 🎨 Let us ",
+   "url": "https://www.pinterest.com/pin/130252614219439461/",
+   "img": "https://i.pinimg.com/564x/3f/b3/bb/3fb3bbe779c87d6124c1cb993e9fb588.jpg",
+   "date": "2026-12-18T09:11:53.000Z",
+   "id": "d17"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Typography: Shuffle Variable by Local Type Co.",
+   "url": "https://abduzeedo.com/typography-shuffle-variable-local-type-co/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_shuffle.jpg",
+   "date": "2026-12-20T05:45:49.000Z",
+   "id": "d18"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+   "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/can-catford-london-house-tropicalia-designboom-700-500x400-22b08q85r336.jpg",
+   "date": "2026-12-19T08:45:15.000Z",
+   "id": "d19"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "How Valeria Duque turns photographs into embroidered works of art",
+   "url": "https://www.creativeboom.com/inspiration/how-valeria-duque-turns-photographs-into-embroidered-works-of-art/",
+   "img": "https://media.creativeboom.com/cdc1d9eb-f387-47a8-98f8-a6f9f209b682/conversions/87f59a79366368866cb1456cd69c54c6ea7ea3fa-medium.webp",
+   "date": "2026-12-17T06:30:00.000Z",
+   "id": "d20"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "Butterfree, Digital illustration",
+   "url": "https://www.behance.net/gallery/260159335/Butterfree-Digital-illustration",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/192dcd260159335.Y3JvcCwxNDAwLDEwOTUsMCwxNTk.png",
+   "date": "2026-12-19T17:30:07.000Z",
+   "id": "d21"
+  },
+  {
+   "src": "Dribbble",
+   "from": "Dribbble",
+   "title": "your next moodboard is gonna like this 🎨",
+   "url": "https://www.pinterest.com/pin/565342559498961911/",
+   "img": "https://i.pinimg.com/564x/d0/94/eb/d094ebcf730d6421d7dfd8f0950b6c29.jpg",
+   "date": "2026-12-15T14:15:06.000Z",
+   "id": "d22"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Behance di Pinterest",
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260313/",
+   "img": "https://i.pinimg.com/564x/db/3e/c5/db3ec5d0e08365ab07ddcbdb9e586d00.jpg",
+   "date": "2026-12-16T16:02:04.000Z",
+   "id": "d23"
+  },
+  {
+   "src": "Pinterest",
+   "from": "Creative Bloq",
+   "title": "The logo design for the inaugural Hawaiian Islands Comic Art Festival (left) was made by the famed Marvel comic book artist Bill Sienkiewicz",
+   "url": "https://www.pinterest.com/pin/130252614219438797/",
+   "img": "https://i.pinimg.com/564x/58/0e/d4/580ed478dda8796bbd915e91bc0c922d.jpg",
+   "date": "2026-12-17T23:00:07.000Z",
+   "id": "d24"
+  },
+  {
+   "src": "Blog",
+   "from": "Abduzeedo",
+   "title": "Field Unit: Disciplined Minimalist Web Design",
+   "url": "https://abduzeedo.com/field-unit-disciplined-minimalist-web-design/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_field-unit-minimal-gallery-minimal-gallery.jpg",
+   "date": "2026-12-20T04:01:41.000Z",
+   "id": "d25"
+  },
+  {
+   "src": "Blog",
+   "from": "Designboom",
+   "title": "TOP 10 installations of 2026",
+   "url": "https://www.designboom.com/art/top-10-installations-2026/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/11/top-10-installations-2026-designboom-700-500x400-22b08q85r202.jpg",
+   "date": "2026-12-18T21:35:32.000Z",
+   "id": "d26"
+  },
+  {
+   "src": "Blog",
+   "from": "Creative Boom",
+   "title": "Say hello to the founding partners backing independent journalism",
+   "url": "https://www.creativeboom.com/news/founding-partners-launch/",
+   "img": "https://media.creativeboom.com/0ba399e7-c377-48ae-81ab-e4d8c99a21b7/conversions/42b725bedff66568aa412efcf476ce4af0394bf3-medium.webp",
+   "date": "2026-12-16T15:00:00.000Z",
+   "id": "d27"
+  },
+  {
+   "src": "Behance",
+   "from": "Behance · proyek pilihan",
+   "title": "JML",
+   "url": "https://www.behance.net/gallery/260150903/JML",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/795033260150903.Y3JvcCw1MzI3LDQxNjcsNzI1LDA.jpg",
+   "date": "2026-12-19T13:30:05.000Z",
+   "id": "d28"
   },
   {
    "src": "Dribbble",
@@ -57,61 +309,61 @@
    "url": "https://www.pinterest.com/pin/565342559498935018/",
    "img": "https://i.pinimg.com/564x/33/65/ae/3365aeee70b8918818344a7eaa03183f.jpg",
    "date": "2026-12-11T14:02:04.000Z",
-   "id": "d1"
+   "id": "d29"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250017/",
-   "img": "https://i.pinimg.com/564x/c8/41/f1/c841f1fbc05d6be5066338940a2d5066.jpg",
-   "date": "2026-12-11T16:00:03.000Z",
-   "id": "d2"
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260312/",
+   "img": "https://i.pinimg.com/564x/47/06/d5/4706d5b6559d97f2229e97a802f24d87.jpg",
+   "date": "2026-12-16T16:02:04.000Z",
+   "id": "d30"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Would you drink this? ☕️ #formnext2026 #BIQU #BIQUpandatreat #bambulab #3dprinting",
-   "url": "https://www.pinterest.com/pin/130252614219427185/",
-   "img": "https://i.pinimg.com/564x/02/5b/02/025b020f4ec62a8c9da18a50be719ff7.jpg",
-   "date": "2026-12-13T08:59:10.000Z",
-   "id": "d3"
+   "title": "Designers should stop being snobby about Cricut, and start having fun! | Creative Bloq",
+   "url": "https://www.pinterest.com/pin/130252614219438204/",
+   "img": "https://i.pinimg.com/564x/a2/51/0e/a2510ef19d2f9384fd80b694231b45d4.jpg",
+   "date": "2026-12-17T18:42:45.000Z",
+   "id": "d31"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Branding: Heisman Brand Identity by Sibling Rivalry",
-   "url": "https://abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg",
-   "date": "2026-12-13T16:05:52.000Z",
-   "id": "d4"
+   "title": "Book Design: Gold-Foil Craft for This Is Absolutely Real",
+   "url": "https://abduzeedo.com/book-design-gold-foil-craft-absolutely-real/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_this-absolutely-real-packaging-world.jpg",
+   "date": "2026-12-19T22:01:22.000Z",
+   "id": "d32"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "mcintosh realizes virgil abloh’s previously unseen turntable design",
-   "url": "https://www.designboom.com/design/mcintosh-virgil-abloh-archive-turntable-design-codes-shed-new-york-exhibition/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/mcintosh-virgil-abloh-archive-turntable-design-codes-shed-new-york-exhibition-designboom-700-500x400-22b08q85r261.jpg",
-   "date": "2026-12-14T10:40:58.000Z",
-   "id": "d5"
+   "title": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
+   "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/through-everything-999-one-piece-sunglass-3d-print-magnetic-temple-tips-sweet-n-savoury-studio-designboom-700-500x400-22b08q85r816.jpg",
+   "date": "2026-12-18T19:10:24.000Z",
+   "id": "d33"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Booms & Shakes: 2026 wrapped – a year of consolidation and a fresh focus on craft",
-   "url": "https://www.creativeboom.com/news/booms-shakes-2026-wrapped-from-industry-consolidation-to-a-new-focus-on-craft-and-why-suddenly-wanted-a-strategist-this-year/",
-   "img": "https://media.creativeboom.com/9f71a22e-0bd7-44e0-a3dc-35265a52e5e8/conversions/26981c424c85b29c9b931f5465f8e4d96480fe61-medium.webp",
-   "date": "2026-12-14T06:45:00.000Z",
-   "id": "d6"
+   "title": "Adobe gives creative pros an ‘off switch’ for generative AI",
+   "url": "https://www.creativeboom.com/news/adobe-gives-creative-pros-an-off-switch-for-generative-ai/",
+   "img": "https://media.creativeboom.com/2ad67d13-5001-4d83-820f-ba9c10256961/conversions/d8e5a0808f7452abc8f17b97d7e098fac8d67247-medium.webp",
+   "date": "2026-12-16T14:00:00.000Z",
+   "id": "d34"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Humanoid",
-   "url": "https://www.behance.net/gallery/259470083/Humanoid",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/9fc698259470083.Y3JvcCwxMDA3LDc4OCwxOTcsMA.png",
-   "date": "2026-12-12T14:30:07.000Z",
-   "id": "d7"
+   "title": "Day Tripper 2",
+   "url": "https://www.behance.net/gallery/259987795/Day-Tripper-2",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/0c4d54259987795.Y3JvcCwxNTAwLDExNzMsMCwyNjc.jpg",
+   "date": "2026-12-19T09:30:05.000Z",
+   "id": "d35"
   },
   {
    "src": "Dribbble",
@@ -120,61 +372,61 @@
    "url": "https://www.pinterest.com/pin/565342559498928363/",
    "img": "https://i.pinimg.com/564x/69/a9/4c/69a94ca52bd85f0e032805cfc0a4dac2.jpg",
    "date": "2026-12-10T14:15:20.000Z",
-   "id": "d8"
+   "id": "d36"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250016/",
-   "img": "https://i.pinimg.com/564x/f1/9e/85/f19e850c0c5f6a85e2fc49c7e3a54843.jpg",
-   "date": "2026-12-11T16:00:02.000Z",
-   "id": "d9"
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260309/",
+   "img": "https://i.pinimg.com/564x/49/94/87/49948742c8f2463aca3fe5ee3dd844fd.jpg",
+   "date": "2026-12-16T16:01:23.000Z",
+   "id": "d37"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Our resident artist recently took the new iPad mini (A20) Pro for a spin and loved the portability it brings for creativity on the go. \"Just",
-   "url": "https://www.pinterest.com/pin/130252614219424155/",
-   "img": "https://i.pinimg.com/564x/8b/7d/32/8b7d32419666c96100f083c373c1897d.jpg",
-   "date": "2026-12-12T08:44:44.000Z",
-   "id": "d10"
+   "title": "Clutch is a new racing game from former Forza developers, built in Unreal Engine 5 and aiming for something the genre doesn't always get rig",
+   "url": "https://www.pinterest.com/pin/130252614219437920/",
+   "img": "https://i.pinimg.com/564x/6d/f6/08/6df608c148e063758c1037221e2cbb5f.jpg",
+   "date": "2026-12-17T17:00:46.000Z",
+   "id": "d38"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Best of the Week: Royal Copenhagen, Ledger Stax, and NY Phil",
-   "url": "https://abduzeedo.com/best-week-royal-copenhagen-ledger-stax-and-ny-phil/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_best-of-week-2026-W50.jpg",
-   "date": "2026-12-13T14:05:32.000Z",
-   "id": "d11"
+   "title": "Byron 2.0 Brand Identity by Interstate Creative Partners",
+   "url": "https://abduzeedo.com/byron-20-brand-identity-interstate-creative-partners/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_byron-rebrand-interstate-creative-partners.jpg",
+   "date": "2026-12-19T21:17:40.000Z",
+   "id": "d39"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "alastair philip wiper on photographing the machinery of human life",
-   "url": "https://www.designboom.com/architecture/alastair-philip-wiper-photographing-machinery-human-life-guest-essay/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/alastair-philip-wiper-photographing-machinery-human-life-guest-essay-designboom-700-500x400-22b08q85r904.jpg",
-   "date": "2026-12-14T08:32:32.000Z",
-   "id": "d12"
+   "title": "TOP 10 cars of 2026",
+   "url": "https://www.designboom.com/technology/top-10-cars-of-2026/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/audi-zero-5-6a5622ebde9ee-500x400-22b08q85r595.jpg",
+   "date": "2026-12-18T12:22:42.000Z",
+   "id": "d40"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Lucas Dorado’s visual world for Racquet Magazine is full of beauty, mystery and nostalgia",
-   "url": "https://www.creativeboom.com/inspiration/lucas-dorados-visual-world-for-racquet-magazine-is-full-of-beauty-mystery-and-nostalgia/",
-   "img": "https://media.creativeboom.com/d7e8e48d-9912-4cd2-9c2c-34fb5f26b137/conversions/ec6fa8dfebc795548e7f5961327e423c11817209-medium.webp",
-   "date": "2026-12-14T06:30:00.000Z",
-   "id": "d13"
+   "title": "Spark 2027: learn from the people behind Eurovision, Twitch and Red Bull Symphonic in Barcelona",
+   "url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/",
+   "img": "https://media.creativeboom.com/224c1369-b05f-47d7-818d-16d7e90df9b8/conversions/3c0929d05ad1511cf024e65a0129fe08cd4f2bf3-medium.webp",
+   "date": "2026-12-16T08:00:00.000Z",
+   "id": "d41"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "10 Sports & Portrait Illustrations",
-   "url": "https://www.behance.net/gallery/259642535/10-Sports-Portrait-Illustrations",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/a4c5ca259642535.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
-   "date": "2026-12-12T10:30:06.000Z",
-   "id": "d14"
+   "title": "Gmund Brand Strategy & Identity Design",
+   "url": "https://www.behance.net/gallery/259326159/Gmund-Brand-Strategy-Identity-Design",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/cd3f3d259326159.Y3JvcCwxNDAwLDEwOTUsMCwzMjk.jpg",
+   "date": "2026-12-19T05:30:06.000Z",
+   "id": "d42"
   },
   {
    "src": "Dribbble",
@@ -183,61 +435,61 @@
    "url": "https://www.pinterest.com/pin/565342559498922107/",
    "img": "https://i.pinimg.com/564x/54/4d/8e/544d8e68cfde93331b9f3068f1d3bbc2.jpg",
    "date": "2026-12-09T14:15:17.000Z",
-   "id": "d15"
+   "id": "d43"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250015/",
-   "img": "https://i.pinimg.com/564x/09/d7/22/09d722bf168e7d90a94f4ee888e68f6f.jpg",
-   "date": "2026-12-11T16:00:02.000Z",
-   "id": "d16"
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260306/",
+   "img": "https://i.pinimg.com/564x/5d/fb/10/5dfb1018bb0e3f765759f21700950e55.jpg",
+   "date": "2026-12-16T16:00:01.000Z",
+   "id": "d44"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Our resident artist recently took the new iPad mini (A20) Pro for a spin and loved the portability it brings for creativity on the go. \"Just",
-   "url": "https://www.pinterest.com/pin/130252614219422473/",
-   "img": "https://i.pinimg.com/564x/21/5f/3d/215f3dc7cbc4c88f08fb3f136f810f84.jpg",
-   "date": "2026-12-11T14:04:14.000Z",
-   "id": "d17"
+   "title": "What if Elden Ring met The Legend of Zelda: Breath of the Wild, but with less punishment? That's the idea behind Winds of Viridia, an ambiti",
+   "url": "https://www.pinterest.com/pin/130252614219437561/",
+   "img": "https://i.pinimg.com/564x/ac/e3/ac/ace3ac909aecf22a54b160dfdfd05cd0.jpg",
+   "date": "2026-12-17T14:00:08.000Z",
+   "id": "d45"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Book Design: Pentagram's Archival Monograph for Anna Sui",
-   "url": "https://abduzeedo.com/book-design-pentagrams-archival-monograph-anna-sui/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nineties-x-anna-sui-pentagram.jpg",
-   "date": "2026-12-13T04:01:19.000Z",
-   "id": "d18"
+   "title": "Design Harder Book Design by No Ideas for Erik Carter",
+   "url": "https://abduzeedo.com/design-harder-book-design-no-ideas-erik-carter/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_design-harder-erik-carter-book-ideas.jpg",
+   "date": "2026-12-19T21:17:31.000Z",
+   "id": "d46"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "cars that breathe, bend and change color: the evolution of a living automotive skin",
-   "url": "https://www.designboom.com/technology/car-breathe-bend-change-color-evolution-living-automotive-skin/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/car-living-skin-automotive-designboom-700-500x400-22b08q85r310.jpg",
-   "date": "2026-12-13T21:35:26.000Z",
-   "id": "d19"
+   "title": "angela cappetta photographs wedding rituals and the unruly pleasures of gathering",
+   "url": "https://www.designboom.com/art/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/angela-cappetta-wedding-rituals-unruly-pleasures-gathering-lartiere-designboom-700-500x400-22b08q85r294.jpg",
+   "date": "2026-12-18T11:50:33.000Z",
+   "id": "d47"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Ellen Hanson stretches, twists and distorts fabric to make paintings that mess with your head",
-   "url": "https://www.creativeboom.com/inspiration/ellen-hanson-stretches-twists-and-distorts-fabric-to-make-paintings-that-mess-with-your-head/",
-   "img": "https://media.creativeboom.com/91940bc9-ddcc-4d10-95f3-1918da23e8ce/conversions/9df3adb2221c74c1549a2aca2369030a8e7fb2d6-medium.webp",
-   "date": "2026-12-14T06:15:00.000Z",
-   "id": "d20"
+   "title": "Come in and sit down: DNCO delivers a welcoming identity for Kettle’s Yard at 70",
+   "url": "https://www.creativeboom.com/news/come-in-and-sit-down-dnco-delivers-a-welcoming-identity-for-kettles-yard-at-70/",
+   "img": "https://media.creativeboom.com/800b1ece-0646-4cb8-a7b3-91d0e1957ecd/conversions/4e743610b1f08a0825508b14b6fd8d35e29df18d-medium.webp",
+   "date": "2026-12-16T07:30:00.000Z",
+   "id": "d48"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "MIONHT??????????",
-   "url": "https://www.behance.net/gallery/259675293/MIONHT",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/76b9e3259675293.Y3JvcCwyODc2LDIyNTAsNjQsMA.jpg",
-   "date": "2026-12-12T06:30:05.000Z",
-   "id": "d21"
+   "title": "FT x NiCE conceptual illustrations",
+   "url": "https://www.behance.net/gallery/260047539/FT-x-NiCE-conceptual-illustrations",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/ebdac9260047539.Y3JvcCw5OTQsNzc4LDQwMyww.png",
+   "date": "2026-12-19T01:30:06.000Z",
+   "id": "d49"
   },
   {
    "src": "Dribbble",
@@ -246,61 +498,61 @@
    "url": "https://www.pinterest.com/pin/565342559498916053/",
    "img": "https://i.pinimg.com/564x/04/63/f5/0463f5d44eda6158806adaa12fbe24fd.jpg",
    "date": "2026-12-08T14:15:13.000Z",
-   "id": "d22"
+   "id": "d50"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250014/",
-   "img": "https://i.pinimg.com/564x/7d/67/ec/7d67ec6eeaa026907cc853a1392ce004.jpg",
-   "date": "2026-12-11T16:00:02.000Z",
-   "id": "d23"
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260305/",
+   "img": "https://i.pinimg.com/564x/4c/dc/45/4cdc454788ebb0764b763cf162a2163d.jpg",
+   "date": "2026-12-16T16:00:01.000Z",
+   "id": "d51"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Spaceballs: The New One is the one sequel we didn't see coming. After all, Mel Brooks is 100 and Rick Moranis hasn't been in a live-action f",
-   "url": "https://www.pinterest.com/pin/130252614219421260/",
-   "img": "https://i.pinimg.com/564x/66/45/c9/6645c93519b9588085cc09960fc8047f.jpg",
-   "date": "2026-12-11T00:00:08.000Z",
-   "id": "d24"
+   "title": "Stuck for what to get your creative friend this year? We've put together a gift guide with 8 suggestions from our resident artist 🎨 Let us ",
+   "url": "https://www.pinterest.com/pin/130252614219437468/",
+   "img": "https://i.pinimg.com/564x/ea/4f/1a/ea4f1a8a4e5e0d0b0deb9895194cb590.jpg",
+   "date": "2026-12-17T13:04:06.000Z",
+   "id": "d52"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Serena Congiu: Editorial Scale-Scroll Web Design on Hover States",
-   "url": "https://abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg",
-   "date": "2026-12-12T22:01:30.000Z",
-   "id": "d25"
+   "title": "Interactive Design for IBM Quantum Client Stories by FIELD.IO",
+   "url": "https://abduzeedo.com/interactive-design-ibm-quantum-client-stories-fieldio/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_ibm-quantum-client-stories-field-io.jpg",
+   "date": "2026-12-19T21:17:22.000Z",
+   "id": "d53"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "how the guggenheim abu dhabi rises to meet the scale of contemporary art",
-   "url": "https://www.designboom.com/art/iguggenheim-abu-dhabi-rises-scale-contemporary-art/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/guggenheim-scale-designboom-700-01-500x400-22b08q85r721.jpg",
-   "date": "2026-12-13T15:15:21.000Z",
-   "id": "d26"
+   "title": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
+   "url": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/icex_designboom-700-2-500x400-22b08q85r692.jpg",
+   "date": "2026-12-18T11:20:04.000Z",
+   "id": "d54"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Lurpak celebrates the imperfection of real cooking with a gloriously chaotic campaign",
-   "url": "https://www.creativeboom.com/news/lurpak-celebrates-the-imperfection-of-real-cooking-with-a-gloriously-chaotic-campaign/",
-   "img": "https://media.creativeboom.com/d993d968-2a6b-4fc1-bd0e-f0f51c8a3298/conversions/414e2dc1368f47ea8450f7740eca818bd4f610c1-medium.webp",
-   "date": "2026-12-14T06:00:00.000Z",
-   "id": "d27"
+   "title": "‘Not taking everything quite so seriously’: inside Sqwashed’s bold, comic-book collages",
+   "url": "https://www.creativeboom.com/inspiration/not-taking-everything-quite-so-seriously-inside-sqwasheds-bold-comic-book-collages/",
+   "img": "https://media.creativeboom.com/77053652-ac20-4ad9-87bf-3cdba88e8b85/conversions/7b28fb1c213ec477c11f721e9991a571895864e7-medium.webp",
+   "date": "2026-12-16T07:00:00.000Z",
+   "id": "d55"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Mercedes AMG - Vice City",
-   "url": "https://www.behance.net/gallery/259378419/Mercedes-AMG-Vice-City",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/c9d458259378419.Y3JvcCwzNTA4LDI3NDMsMCw3OTA.jpg",
-   "date": "2026-12-12T02:30:05.000Z",
-   "id": "d28"
+   "title": "PORSCHE CARRERA GT - RM SOTHEBYS",
+   "url": "https://www.behance.net/gallery/258719093/PORSCHE-CARRERA-GT-RM-SOTHEBYS",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/5ee2dc258719093.Y3JvcCwyMzAxLDE4MDAsMTk5LDA.jpg",
+   "date": "2026-12-18T21:02:22.000Z",
+   "id": "d56"
   },
   {
    "src": "Dribbble",
@@ -309,61 +561,61 @@
    "url": "https://www.pinterest.com/pin/565342559498909360/",
    "img": "https://i.pinimg.com/564x/14/86/52/148652a172e22133503bc538b05c26ba.jpg",
    "date": "2026-12-07T14:18:29.000Z",
-   "id": "d29"
+   "id": "d57"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250013/",
-   "img": "https://i.pinimg.com/564x/67/71/52/677152564a4a5e5c694ea4a71dba29c9.jpg",
-   "date": "2026-12-11T16:00:02.000Z",
-   "id": "d30"
+   "title": "A passion project powered by curiosity. 🪩 In Raising Moxy, Ana Gómez Bernaus follows one creative idea to the next, building an ever-evolv",
+   "url": "https://www.pinterest.com/pin/59883870041260304/",
+   "img": "https://i.pinimg.com/564x/69/4a/9b/694a9be63a872e95a31314b17ec2f891.jpg",
+   "date": "2026-12-16T16:00:01.000Z",
+   "id": "d58"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Have you heard of Tripo Al? I was given a quick demo of this Al 3D modelling software at Formnext, and was really impressed with the speedy ",
-   "url": "https://www.pinterest.com/pin/130252614219419740/",
-   "img": "https://i.pinimg.com/564x/e2/ef/d7/e2efd70f2ce040f5d1bb4bd2553cd1a2.jpg",
-   "date": "2026-12-10T08:45:20.000Z",
-   "id": "d31"
+   "title": "From Dunc to design genius. The evolution of the Dune logo across the three movies in the trilogy. Images: Legendary Pictures",
+   "url": "https://www.pinterest.com/pin/130252614219435835/",
+   "img": "https://i.pinimg.com/564x/7b/aa/19/7baa19868c95b1bf93fb4c7415608d8e.jpg",
+   "date": "2026-12-16T19:00:06.000Z",
+   "id": "d59"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Graphic Design: Slightly Choppy's Handmade Holiday Flags",
-   "url": "https://abduzeedo.com/graphic-design-slightly-choppys-handmade-holiday-flags/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_hand-slightly-choppy_0.jpg",
-   "date": "2026-12-12T20:54:00.000Z",
-   "id": "d32"
+   "title": "STPI: Print-Inspired Brand Identity by Practice Theory",
+   "url": "https://abduzeedo.com/stpi-print-inspired-brand-identity-practice-theory/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_opening-up-contemporary-art-through-print-paper-visuelle.jpg",
+   "date": "2026-12-19T19:01:32.000Z",
+   "id": "d60"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "160 water-filled terracotta vessels on steel frames passively cool historic doha courtyard",
-   "url": "https://www.designboom.com/design/160-water-filled-terracotta-vessels-steel-frames-historic-doha-courtyard-cool-ing-pots-cruz-atelier/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/doha-biennial-cool-ing-pots-cruz-atelier-passive-evaporative-cooling-pavilion-designboom-700-500x400-22b08q85r388.jpg",
-   "date": "2026-12-13T08:45:39.000Z",
-   "id": "d33"
+   "title": "designboom readers mark 2026: meet the art winners voted by our community",
+   "url": "https://www.designboom.com/art/designboom-readers-mark-2026-art-winners/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/art_thumb_700x560-500x400-22b08q85r299.jpg",
+   "date": "2026-12-18T10:55:16.000Z",
+   "id": "d61"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Manual rebrands The Social Hub, and it’s about time",
-   "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/",
-   "img": "https://media.creativeboom.com/2289c76c-27b2-4089-af86-d9fb730c75df/conversions/e3563a93cb95c95bc7ec164701d1f82246025ea3-medium.webp",
-   "date": "2026-12-10T07:00:00.000Z",
-   "id": "d34"
+   "title": "‘That’s me! LET’S MEET!’ Stefani Nedelcheva on making it as a freelance designer",
+   "url": "https://www.creativeboom.com/inspiration/thats-me-lets-meet-stefani-nedelcheva-on-making-it-as-a-freelance-designer/",
+   "img": "https://media.creativeboom.com/491e08a2-3d0e-4a5c-acaa-5332b8a08644/conversions/3a78c1d96daf1fde00d1a7b30cb53f772ddeae21-medium.webp",
+   "date": "2026-12-16T06:45:00.000Z",
+   "id": "d62"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Ticino Park",
-   "url": "https://www.behance.net/gallery/259594669/Ticino-Park",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/7a3a06259594669.Y3JvcCw1NzI3LDQ0ODAsNjM3LDA.jpg",
-   "date": "2026-12-11T22:01:18.000Z",
-   "id": "d35"
+   "title": "Selected Vector Illustrations",
+   "url": "https://www.behance.net/gallery/94790741/Selected-Vector-Illustrations",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/64198394790741.Y3JvcCwyNDE3LDE4OTEsNDEsMA.jpg",
+   "date": "2026-12-18T17:00:06.000Z",
+   "id": "d63"
   },
   {
    "src": "Dribbble",
@@ -372,61 +624,61 @@
    "url": "https://www.pinterest.com/pin/565342559498887772/",
    "img": "https://i.pinimg.com/564x/a5/8e/06/a58e06c3530345777aeb233aba0db4c2.jpg",
    "date": "2026-12-04T14:15:13.000Z",
-   "id": "d36"
+   "id": "d64"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250012/",
-   "img": "https://i.pinimg.com/564x/a5/c6/74/a5c674dd5158b16d996c31501d427dff.jpg",
-   "date": "2026-12-11T16:00:01.000Z",
-   "id": "d37"
+   "title": "Cozy season, animated. ☃️ Doug Fuchs captures the little joys of winter from snow-covered rooftops to warmevenings by the fire. Brought to l",
+   "url": "https://www.pinterest.com/pin/59883870041258451/",
+   "img": "https://i.pinimg.com/564x/97/a7/ef/97a7efd1218602cbb67822c3cdbe555a.jpg",
+   "date": "2026-12-15T16:02:05.000Z",
+   "id": "d65"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "Festive decorations become a medium for satirical art in The Secret Handshake's latest installation, a 16-foot snow globe displaying a statu",
-   "url": "https://www.pinterest.com/pin/130252614219418301/",
-   "img": "https://i.pinimg.com/564x/d5/17/7d/d5177d87b98f16f65d958653209b606f.jpg",
-   "date": "2026-12-09T22:01:05.000Z",
-   "id": "d38"
+   "title": "The new euro banknotes were designed by Atelier Goppel-Toperngpong, run by illustrator Gisela Goppel and graphic designer Florian Toperngpon",
+   "url": "https://www.pinterest.com/pin/130252614219435349/",
+   "img": "https://i.pinimg.com/564x/6c/19/9b/6c199b4c88e0c74d94e5ad9ea94cb036.jpg",
+   "date": "2026-12-16T15:00:07.000Z",
+   "id": "d66"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "120ft: Modular Robotic Factory Brand Identity by Bedow",
-   "url": "https://abduzeedo.com/120ft-modular-robotic-factory-brand-identity-bedow/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_120ft-strategy-design-www-bedow-se.jpg",
-   "date": "2026-12-12T19:01:25.000Z",
-   "id": "d39"
+   "title": "Branding: Blanes Urigoitia Identity by Buenaventura",
+   "url": "https://abduzeedo.com/branding-blanes-urigoitia-identity-buenaventura/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/blanes-hero-1600.jpg",
+   "date": "2026-12-19T16:07:40.000Z",
+   "id": "d67"
   },
   {
    "src": "Blog",
    "from": "Designboom",
-   "title": "what if we designed transportation around the journey, not the destination?",
-   "url": "https://www.designboom.com/design/transportation-design-journey-destination-trains-airplanes/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/transportation-design-journey-not-destination-designboom-700-500x400-22b08q85r516.jpg",
-   "date": "2026-12-12T15:15:22.000Z",
-   "id": "d40"
+   "title": "at zeitz MOCAA, six artists reflect on the past and future of african cinema",
+   "url": "https://www.designboom.com/art/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw/",
+   "img": "https://www.designboom.com/wp-content/uploads/2026/12/zeitz-mocaa-six-artists-past-future-african-cinema-afmac-turning-sun-julie-mehretu-bmw-designboom-700-500x400-22b08q85r512.jpg",
+   "date": "2026-12-18T10:25:34.000Z",
+   "id": "d68"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Maev’s holiday campaign gives dogs a proper seat at the table",
-   "url": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/",
-   "img": "https://media.creativeboom.com/59628c5a-0f19-40e8-ac47-88c19282ed39/conversions/00c95b5e831f4ef64e7e5903f693d8b354d70d18-medium.webp",
-   "date": "2026-12-10T06:45:00.000Z",
-   "id": "d41"
+   "title": "Jussi Puikkonen captures the peculiar independence of Finland’s car culture",
+   "url": "https://www.creativeboom.com/inspiration/jussi-puikkonen-captures-the-peculiar-independence-of-finlands-car-culture/",
+   "img": "https://media.creativeboom.com/728297d6-470e-4208-bb2c-108585e27d91/conversions/63f336418210050e657e3f1fdc31240ccba1d7f0-medium.webp",
+   "date": "2026-12-15T07:30:00.000Z",
+   "id": "d69"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Detourists. Traveling mice.",
-   "url": "https://www.behance.net/gallery/259767277/Detourists-Traveling-mice",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/e0c8c6259767277.Y3JvcCw4MDgsNjMyLDAsMA.jpg",
-   "date": "2026-12-11T18:00:07.000Z",
-   "id": "d42"
+   "title": "Circuit",
+   "url": "https://www.behance.net/gallery/260078965/Circuit",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/7a6c27260078965.Y3JvcCwxNDAwLDEwOTUsMCwxNTI.jpeg",
+   "date": "2026-12-18T13:00:05.000Z",
+   "id": "d70"
   },
   {
    "src": "Dribbble",
@@ -435,61 +687,52 @@
    "url": "https://www.pinterest.com/pin/565342559498880623/",
    "img": "https://i.pinimg.com/564x/98/dc/e8/98dce80294e3f8b89f5d02122b4aeb79.jpg",
    "date": "2026-12-03T14:15:09.000Z",
-   "id": "d43"
+   "id": "d71"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250011/",
-   "img": "https://i.pinimg.com/564x/43/e0/2d/43e02d936bac16548828fd637ed399e0.jpg",
-   "date": "2026-12-11T16:00:01.000Z",
-   "id": "d44"
+   "title": "Cozy season, animated. ☃️ Doug Fuchs captures the little joys of winter from snow-covered rooftops to warmevenings by the fire. Brought to l",
+   "url": "https://www.pinterest.com/pin/59883870041258450/",
+   "img": "https://i.pinimg.com/564x/f0/ae/4d/f0ae4d6f40e4c36a99eb4452eca0f7b3.jpg",
+   "date": "2026-12-15T16:01:19.000Z",
+   "id": "d72"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "What's the best game of 2026?",
-   "url": "https://www.pinterest.com/pin/130252614219418300/",
-   "img": "https://i.pinimg.com/564x/d9/f3/0f/d9f30f1d15cacb27534861e2d9d0f55f.jpg",
-   "date": "2026-12-09T22:01:04.000Z",
-   "id": "d45"
+   "title": "Come with us for a murder mystery Xmas lunch to discover Packard Bell's new Tech it easy range 🎄 #packardbell #techiteasy #techgadgets #mur",
+   "url": "https://www.pinterest.com/pin/130252614219434849/",
+   "img": "https://i.pinimg.com/564x/da/be/5c/dabe5c9d0638c724fbe5eab08c0245aa.jpg",
+   "date": "2026-12-16T08:54:16.000Z",
+   "id": "d73"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "era Brand Identity Is a Five-Dot Hand Mark by Cotton",
-   "url": "https://abduzeedo.com/era-brand-identity-five-dot-hand-mark-cotton/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/era-hero-1600.jpg",
-   "date": "2026-12-12T16:03:29.000Z",
-   "id": "d46"
-  },
-  {
-   "src": "Blog",
-   "from": "Designboom",
-   "title": "17-meter-tall LED neon diving tower by atelier haute cuisine rises on amsterdam’s amstel river",
-   "url": "https://www.designboom.com/art/17-meter-tall-led-neon-diving-tower-atelier-haute-cuisine-amsterdam-amstel-river-leap/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/11/17-meter-tall-LED-neon-diving-tower-atelier-haute-cuisine-amsterdam-river-leap-designboom-700-500x400-22b08q85r751.jpg",
-   "date": "2026-12-12T08:45:58.000Z",
-   "id": "d47"
+   "title": "Typography: Arillatype Forges Magmæ Industrial Typeface",
+   "url": "https://abduzeedo.com/typography-arillatype-forges-magmae-industrial-typeface/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_industrial-typeface-forged-earth-s-core-visuelle.jpg",
+   "date": "2026-12-19T14:03:09.000Z",
+   "id": "d74"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Noah Gualtieri turns lunch breaks, backyard parties and everyday oddities into intricate drawings",
-   "url": "https://www.creativeboom.com/inspiration/noah-gualtieri-turns-lunch-breaks-backyard-parties-and-everyday-oddities-into-intricate-drawings/",
-   "img": "https://media.creativeboom.com/191e8226-8944-4a26-b1c6-5fa853b2ef88/conversions/c8bcae8b72976c3f624f2807656e17232ad08ba9-medium.webp",
-   "date": "2026-12-10T06:30:00.000Z",
-   "id": "d48"
+   "title": "‘Instead of selling the object, I turn the object itself into a piece of art’: Sainte Maria on finding beauty in the everyday",
+   "url": "https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday/",
+   "img": "https://media.creativeboom.com/2064d963-c51e-4ce3-9a84-196a3a70aace/conversions/ad109d184775cc11adc0cd6f80412a14192efe30-medium.webp",
+   "date": "2026-12-15T07:30:00.000Z",
+   "id": "d75"
   },
   {
    "src": "Behance",
    "from": "Behance · proyek pilihan",
-   "title": "Luum Textiles Brand Strategy & Identity Design",
-   "url": "https://www.behance.net/gallery/259327367/Luum-Textiles-Brand-Strategy-Identity-Design",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/0eb9ad259327367.Y3JvcCwxMDcwLDgzNywxNjQsMA.jpg",
-   "date": "2026-12-11T14:00:06.000Z",
-   "id": "d49"
+   "title": "ROTTEN INDUSTRIES",
+   "url": "https://www.behance.net/gallery/260022153/ROTTEN-INDUSTRIES",
+   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/e3031d260022153.Y3JvcCwzMzAwLDI1ODEsMCwzNTk.jpg",
+   "date": "2026-12-18T09:00:06.000Z",
+   "id": "d76"
   },
   {
    "src": "Dribbble",
@@ -498,285 +741,42 @@
    "url": "https://www.pinterest.com/pin/565342559498878783/",
    "img": "https://i.pinimg.com/564x/cb/59/b8/cb59b845c16c4f2d5c709040222b6989.jpg",
    "date": "2026-12-03T04:57:28.000Z",
-   "id": "d50"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250010/",
-   "img": "https://i.pinimg.com/564x/9d/f9/66/9df966d39c2020df32c4b3ef63d3dd29.jpg",
-   "date": "2026-12-11T16:00:01.000Z",
-   "id": "d51"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Creative Bloq",
-   "title": "Have you heard of Tripo AI? I was given a quick demo of this AI 3D modelling software at Formnext, and was really impressed with the speedy ",
-   "url": "https://www.pinterest.com/pin/130252614219417577/",
-   "img": "https://i.pinimg.com/564x/d9/0b/a7/d90ba78a04fd4199bfefc335af2b048b.jpg",
-   "date": "2026-12-09T19:02:16.000Z",
-   "id": "d52"
-  },
-  {
-   "src": "Blog",
-   "from": "Abduzeedo",
-   "title": "Typography: Pentagram's Humanist Brand Typeface for SMCC",
-   "url": "https://abduzeedo.com/typography-pentagrams-humanist-brand-typeface-smcc/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_smcc-pentagram.jpg",
-   "date": "2026-12-12T14:01:26.000Z",
-   "id": "d53"
-  },
-  {
-   "src": "Blog",
-   "from": "Designboom",
-   "title": "architectural ornament returns in wooden secretary desk referencing historic latvian homes",
-   "url": "https://www.designboom.com/design/architectural-ornament-wooden-secretary-desk-historic-latvian-homes-andrejs-sosenko/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/architectural-ornament-wooden-unsecretary-desk-historic-latvian-homes-Andrejs-Sosenko-designboom-700-500x400-22b08q85r534.jpg",
-   "date": "2026-12-12T02:45:33.000Z",
-   "id": "d54"
-  },
-  {
-   "src": "Blog",
-   "from": "Creative Boom",
-   "title": "What happens when you put The Shining in the world of Virtual Insanity? Lisett Ledón’s illustrations might have some answers",
-   "url": "https://www.creativeboom.com/inspiration/what-happens-when-you-put-the-shining-in-the-world-of-virtual-insanity-lisett-ledons-illustrations-might-have-some-answers/",
-   "img": "https://media.creativeboom.com/015dcd8b-01d3-4206-b970-f094c6334653/conversions/236254c32a900e83952cb2697898208031e3aaa3-medium.webp",
-   "date": "2026-12-09T07:00:00.000Z",
-   "id": "d55"
-  },
-  {
-   "src": "Behance",
-   "from": "Behance · proyek pilihan",
-   "title": "Figures in lines",
-   "url": "https://www.behance.net/gallery/258732879/Figures-in-lines",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/9eeadf258732879.Y3JvcCwyNTAwLDE5NTUsMCw2ODY.jpg",
-   "date": "2026-12-11T10:00:05.000Z",
-   "id": "d56"
-  },
-  {
-   "src": "Dribbble",
-   "from": "Dribbble",
-   "title": "with actual heartbeats and all🫀",
-   "url": "https://www.pinterest.com/pin/565342559498874656/",
-   "img": "https://i.pinimg.com/564x/77/3c/8d/773c8d7f69b15a7d962ddf488494dd20.jpg",
-   "date": "2026-12-02T14:15:07.000Z",
-   "id": "d57"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Behance di Pinterest",
-   "title": "An eye for the abstract. 👀 Harryson Ramirez, the artist at Trento Studio turns simple shapes into expressive characters in this personal co",
-   "url": "https://www.pinterest.com/pin/59883870041250009/",
-   "img": "https://i.pinimg.com/564x/92/36/4f/92364f69ddcaa6cb7eceeb557aff9d59.jpg",
-   "date": "2026-12-11T16:00:01.000Z",
-   "id": "d58"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Creative Bloq",
-   "title": "Ad/gifted: Have you checked out the new holiday collection from the Pokémon Center yet? We were sent a box of adorable goodies to check out,",
-   "url": "https://www.pinterest.com/pin/130252614219416644/",
-   "img": "https://i.pinimg.com/564x/07/64/0c/07640cfa254cd726edbc703ce89d19ad.jpg",
-   "date": "2026-12-09T08:52:53.000Z",
-   "id": "d59"
-  },
-  {
-   "src": "Blog",
-   "from": "Abduzeedo",
-   "title": "MOXIE Theatre: Zine-Driven Brand Identity by REUNION",
-   "url": "https://abduzeedo.com/moxie-theatre-zine-driven-brand-identity-reunion/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_moxie-visuelle.jpg",
-   "date": "2026-12-12T04:01:32.000Z",
-   "id": "d60"
-  },
-  {
-   "src": "Blog",
-   "from": "Designboom",
-   "title": "perforated terracotta wraps bechu & associés’ vertical university campus in senegal",
-   "url": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/baobab-ism-agence-darchitecture-bechu-associes-senegal-designboom-700-500x400-22b08q85r748.jpg",
-   "date": "2026-12-11T21:35:50.000Z",
-   "id": "d61"
-  },
-  {
-   "src": "Blog",
-   "from": "Creative Boom",
-   "title": "New York Philharmonic swaps its tilted monogram for a brand that belongs to the street",
-   "url": "https://www.creativeboom.com/news/new-york-philharmonic-swaps-its-tilted-monogram-for-a-brand-that-belongs-to-the-street/",
-   "img": "https://media.creativeboom.com/dc195c9f-d2da-4b74-92e8-f05e02014dfd/conversions/349479705c9557965310ae73c24d52eb0f900a84-medium.webp",
-   "date": "2026-12-09T06:45:00.000Z",
-   "id": "d62"
-  },
-  {
-   "src": "Behance",
-   "from": "Behance · proyek pilihan",
-   "title": "Dancing Queen ? ABBA The Museum",
-   "url": "https://www.behance.net/gallery/259611691/Dancing-Queen-ABBA-The-Museum",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/9f9170259611691.Y3JvcCwxMDAyLDc4NCwxOTYsNDAx.png",
-   "date": "2026-12-11T06:00:06.000Z",
-   "id": "d63"
-  },
-  {
-   "src": "Dribbble",
-   "from": "Dribbble",
-   "title": "how are you btw? ❤️‍🩹",
-   "url": "https://www.pinterest.com/pin/565342559498868084/",
-   "img": "https://i.pinimg.com/564x/9e/bd/3d/9ebd3ddbbc9c56f0a25e3188b021d6a9.jpg",
-   "date": "2026-12-01T14:15:18.000Z",
-   "id": "d64"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Behance di Pinterest",
-   "title": "Camera eats first. 📸 Lancengx Studio captures the beautiful artistry of Japanese fine dining for Hibana by Koki at Capella Hanoi, pairing d",
-   "url": "https://www.pinterest.com/pin/59883870041247585/",
-   "img": "https://i.pinimg.com/564x/cb/40/d7/cb40d7c330319a092eeb2794431faac4.jpg",
-   "date": "2026-12-10T16:00:03.000Z",
-   "id": "d65"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Creative Bloq",
-   "title": "Behold, AirFrance-KLM Group is now Aravel. There are some clever inspirations behind the rebrand. The group describes it as “embodying the A",
-   "url": "https://www.pinterest.com/pin/130252614219414408/",
-   "img": "https://i.pinimg.com/564x/bf/fa/4b/bffa4bf7a3f7c65c81e442652101be20.jpg",
-   "date": "2026-12-08T14:00:11.000Z",
-   "id": "d66"
-  },
-  {
-   "src": "Blog",
-   "from": "Abduzeedo",
-   "title": "Graphic Design: Studio Vacarme's Lettering & Celestial Worlds",
-   "url": "https://abduzeedo.com/graphic-design-studio-vacarmes-lettering-celestial-worlds/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_poster-kiss-studio-vacarme-has-flirtatious-approach-it-s-nice-that.jpg",
-   "date": "2026-12-11T22:01:12.000Z",
-   "id": "d67"
-  },
-  {
-   "src": "Blog",
-   "from": "Designboom",
-   "title": "sprayed cork envelope and catalan brick vaults shape rural residence in spain",
-   "url": "https://www.designboom.com/architecture/sprayed-cork-envelope-catalan-brick-vaults-rural-residence-spain-casa-vereda-laura-ortin-arquitectura/",
-   "img": "https://www.designboom.com/wp-content/uploads/2026/12/laura-ortin-arquitectura-murcia-spain-casa-vereda-catalan-brick-vaults-cork-aluminum-designboom-700-500x400-22b08q85r533.jpg",
-   "date": "2026-12-11T19:10:56.000Z",
-   "id": "d68"
-  },
-  {
-   "src": "Blog",
-   "from": "Creative Boom",
-   "title": "Schwartz swaps the fairytale gingerbread house for a very British street",
-   "url": "https://www.creativeboom.com/news/schwartz-swaps-the-fairytale-gingerbread-house-for-a-very-british-street/",
-   "img": "https://media.creativeboom.com/2a871002-8c6e-4702-94bf-72c6b64c06d9/conversions/e9a10781d8bf6d34d9f945b7e445ce71191dd80b-medium.webp",
-   "date": "2026-12-09T06:30:00.000Z",
-   "id": "d69"
-  },
-  {
-   "src": "Behance",
-   "from": "Behance · proyek pilihan",
-   "title": "Day Tripper 1",
-   "url": "https://www.behance.net/gallery/259753537/Day-Tripper-1",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/202/ba3b03259753537.Y3JvcCwxMjkyLDEwMTEsMTA1LDA.jpg",
-   "date": "2026-12-11T02:00:06.000Z",
-   "id": "d70"
-  },
-  {
-   "src": "Dribbble",
-   "from": "Dribbble",
-   "title": "Designers wanted! 🙌 Apply on Dribbble. 🏀",
-   "url": "https://www.pinterest.com/pin/565342559498842588/",
-   "img": "https://i.pinimg.com/564x/8e/a9/a8/8ea9a89a0ae1314cfc3b113c231e7b9e.jpg",
-   "date": "2026-11-27T14:15:06.000Z",
-   "id": "d71"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Behance di Pinterest",
-   "title": "Camera eats first. 📸 Lancengx Studio captures the beautiful artistry of Japanese fine dining for Hibana by Koki at Capella Hanoi, pairing d",
-   "url": "https://www.pinterest.com/pin/59883870041247584/",
-   "img": "https://i.pinimg.com/564x/08/03/8d/08038d16d2b8cd2b06aeb0f8139d618e.jpg",
-   "date": "2026-12-10T16:00:02.000Z",
-   "id": "d72"
-  },
-  {
-   "src": "Pinterest",
-   "from": "Creative Bloq",
-   "title": "Ad/gifted: Have you checked out the new holiday collection from the Pokémon Center yet? We were sent a box of adorable goodies to check out,",
-   "url": "https://www.pinterest.com/pin/130252614219414249/",
-   "img": "https://i.pinimg.com/564x/0a/95/a4/0a95a4c2bf66da97e621cad789746ccf.jpg",
-   "date": "2026-12-08T11:37:18.000Z",
-   "id": "d73"
-  },
-  {
-   "src": "Blog",
-   "from": "Abduzeedo",
-   "title": "SKINN Unveils the Aquafin Brand Identity",
-   "url": "https://abduzeedo.com/skinn-unveils-aquafin-brand-identity/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_93.jpg",
-   "date": "2026-12-11T16:03:39.000Z",
-   "id": "d74"
-  },
-  {
-   "src": "Blog",
-   "from": "Creative Boom",
-   "title": "Why are people shaping their beards like the Heinz logo?",
-   "url": "https://www.creativeboom.com/news/why-are-brazilians-wearing-beards-inspired-by-the-heinz-logo/",
-   "img": "https://media.creativeboom.com/49f0020f-d9e8-4db5-9205-04f64c690ab1/conversions/348e4f816962f32c8fa9bc052737234ef58a914e-medium.webp",
-   "date": "2026-12-09T06:15:00.000Z",
-   "id": "d75"
-  },
-  {
-   "src": "Behance",
-   "from": "Behance · proyek pilihan",
-   "title": "POLURRIAN",
-   "url": "https://www.behance.net/gallery/258685571/POLURRIAN",
-   "img": "https://mir-s3-cdn-cf.behance.net/projects/404/c3a755258685571.Y3JvcCwxMjkwLDEwMDksOTgsNTA3.jpg",
-   "date": "2026-12-10T22:00:05.000Z",
-   "id": "d76"
-  },
-  {
-   "src": "Dribbble",
-   "from": "Dribbble",
-   "title": "Do what you love AND invoice accordingly 💸 Get hired on Dribbble 🏀",
-   "url": "https://www.pinterest.com/pin/565342559498822622/",
-   "img": "https://i.pinimg.com/564x/b3/a1/a2/b3a1a2e180e31788c5da74611b8abf9d.jpg",
-   "date": "2026-11-24T14:15:10.000Z",
    "id": "d77"
   },
   {
    "src": "Pinterest",
    "from": "Behance di Pinterest",
-   "title": "Camera eats first. 📸 Lancengx Studio captures the beautiful artistry of Japanese fine dining for Hibana by Koki at Capella Hanoi, pairing d",
-   "url": "https://www.pinterest.com/pin/59883870041247583/",
-   "img": "https://i.pinimg.com/564x/b2/42/f4/b242f4ce0b4004c5bc2c7b6d013cf45f.jpg",
-   "date": "2026-12-10T16:00:02.000Z",
+   "title": "Cozy season, animated. ☃️ Doug Fuchs captures the little joys of winter from snow-covered rooftops to warmevenings by the fire. Brought to l",
+   "url": "https://www.pinterest.com/pin/59883870041258449/",
+   "img": "https://i.pinimg.com/564x/e0/d0/09/e0d009224fc57b08ce687b422d59cb67.jpg",
+   "date": "2026-12-15T16:01:19.000Z",
    "id": "d78"
   },
   {
    "src": "Pinterest",
    "from": "Creative Bloq",
-   "title": "InkLeaf e-ink tablet review: Looks great, fails in basic use. | Creative Bloq",
-   "url": "https://www.pinterest.com/pin/130252614219414242/",
-   "img": "https://i.pinimg.com/564x/14/01/f1/1401f140139c21c118a5d680b075f82d.jpg",
-   "date": "2026-12-08T11:31:05.000Z",
+   "title": "Anyone else taking a digital hiatus for Doomsday? I'll be unavailable and off socials for the foreseeable 👋🍿🎥",
+   "url": "https://www.pinterest.com/pin/130252614219434832/",
+   "img": "https://i.pinimg.com/564x/fe/79/f3/fe79f39491b1b2f93d98b228476260ea.jpg",
+   "date": "2026-12-16T08:40:48.000Z",
    "id": "d79"
   },
   {
    "src": "Blog",
    "from": "Abduzeedo",
-   "title": "Editorial Design: Pentagram’s Fluoro-Orange Circular 22",
-   "url": "https://abduzeedo.com/editorial-design-pentagrams-fluoro-orange-circular-22/",
-   "img": "https://cms.abduzeedo.com/sites/default/files/originals/hero_circular-22-pentagram.jpg",
-   "date": "2026-12-11T14:01:52.000Z",
+   "title": "March Foods Branding Takes Its Cue from the Line",
+   "url": "https://abduzeedo.com/march-foods-branding/",
+   "img": "https://cms.abduzeedo.com/sites/default/files/originals/march-foods-hero.jpg",
+   "date": "2026-12-19T06:52:36.000Z",
    "id": "d80"
   },
   {
    "src": "Blog",
    "from": "Creative Boom",
-   "title": "Bug funerals, anime eyes and traditional Korean paper: step inside Hyeon O’s tender painted worlds",
-   "url": "https://www.creativeboom.com/inspiration/bug-funerals-anime-eyes-and-traditional-korean-paper-step-inside-hyeon-os-tender-painted-worlds/",
-   "img": "https://media.creativeboom.com/0f180277-3ee2-407d-afca-2d0809ae2443/conversions/c2081f983c47b777be90f22af4e40485800ec8ec-medium.webp",
-   "date": "2026-12-08T07:00:00.000Z",
+   "title": "Made Identity brings the bend of the Rhine into Basel’s beautiful new city brand",
+   "url": "https://www.creativeboom.com/news/made-identity-brings-the-bend-of-the-rhine-into-basels-new-city-brand/",
+   "img": "https://media.creativeboom.com/f1e804f3-9c69-4dce-b1a6-67dbd8f3a996/conversions/afbb894ca705935b42ac63a0f40c06feb392f105-medium.webp",
+   "date": "2026-12-15T07:15:00.000Z",
    "id": "d81"
   }
  ]
