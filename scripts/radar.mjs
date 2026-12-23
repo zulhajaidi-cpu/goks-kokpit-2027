@@ -4,13 +4,15 @@
 //     Dari tiap kelompok: hashtag & suara yang dipakai ≥2 kreator berbeda = nama tren yang sedang ditiru.
 //  2. Hashtag naik TikTok Creative Center (ID, 7 hari) → actor automation-lab/tiktok-trends-scraper (±$0,06)
 //  3. (opsional) Gemini merangkum tiap format: tren apa, orang ngapain, cocok GODA 0–100, angle, aman/tidak.
-// Jalan tiap Senin (±$2,7/bulan dari kredit gratis Apify $5). Butuh APIFY_TOKEN; GEMINI_API_KEY opsional.
+// Jalan tiap Minggu malam (±$2,7/bulan dari kredit gratis Apify $5). Butuh APIFY_TOKEN; GEMINI_API_KEY opsional.
 // Ganti/ tambah kata kunci di FORMATS kalau mau memantau format lain (tiap format ±$0,10 per tarikan).
 import { writeFile, mkdir } from 'node:fs/promises';
+import { isLocal, saveCovers, topVideos, usefulHashtag } from './radar-lib.mjs';
 
 const APIFY = process.env.APIFY_TOKEN, GEMINI = process.env.GEMINI_API_KEY, MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
 if (!APIFY) { console.error('APIFY_TOKEN belum diisi (GitHub → Settings → Secrets → Actions).'); process.exit(1); }
 const OUT = new URL('../data/radar.json', import.meta.url);
+const COVER_URL = 'https://zulhajaidi-cpu.github.io/goks-kokpit-2027/data/covers/';
 const FORMATS = [
   { id: 'joget', label: 'Joget / dance', q: 'tren joget' },
   { id: 'horor', label: 'Horor', q: 'tren horor' },
@@ -31,9 +33,6 @@ const num = (...v) => { for (const x of v) { const n = Number(x); if (x !== null
 const str = (...v) => v.find((x) => typeof x === 'string' && x.trim()) || '';
 const safe = async (label, fn, fallback) => { try { return await fn(); } catch (e) { console.warn(`⚠ ${label}: ${e.message}`); return fallback; } };
 
-// video luar negeri ikut terbawa (Vietnam, Korea, Thailand…): buang berdasarkan bahasa & huruf
-const FOREIGN = /[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ฀-๿가-힯぀-ヿ一-鿿؀-ۿ]/i;
-const isLocal = (v) => ['id', 'ms', 'jv', 'su'].includes(v.textLanguage) && !FOREIGN.test(v.text || '');   // ponytail: caption cuma hashtag (bahasa 'un') ikut terbuang
 // hashtag umum yang tidak menjelaskan tren apa pun
 const GENERIC = /^(fy|for(you|u)|4u|viral|trend|tren|beranda|masuk|xyz|capcut$|tiktok|dance$|joget$|horor$|drama$|pov$|transisi$|template|pioneer|capcutpioneer|creatorsearch|ramein|jj$|video|fypage|explore|kontenkreator|bismillah)/i;
 
@@ -53,15 +52,15 @@ const formats = FORMATS.map((f) => {
     id: f.id, label: f.label, query: f.q, count: vids.length, creators: new Set(vids.map((v) => v.authorMeta?.name)).size,
     tags: rank(tagMap).slice(0, 6).map(([name, s]) => ({ name, creators: s.size })),
     sounds: rank(sndMap).slice(0, 3).map(([id, s]) => ({ id, name: sndMap[id].name, author: sndMap[id].author, play: sndMap[id].play, creators: s.size, url: `https://www.tiktok.com/music/x-${id}` })),
-    videos: vids.sort((a, b) => (b.playCount || 0) - (a.playCount || 0)).slice(0, 6).map((v) => ({ url: str(v.webVideoUrl), cover: str(v.videoMeta?.coverUrl), views: num(v.playCount),
+    videos: topVideos(vids).map((v) => ({ url: str(v.webVideoUrl), cover: str(v.videoMeta?.coverUrl), views: num(v.playCount),
       text: str(v.text).replace(/\\u[0-9a-f]{4}/gi, '').replace(/\s+/g, ' ').slice(0, 160), author: str(v.authorMeta?.name), created: str(v.createTimeISO) })),
   };
-}).filter((f) => f.count);
+}).filter((f) => f.creators > 1);   // satu kreator bukan tren
 
 // 2 · hashtag naik
 const hashtags = await safe('hashtag', async () => (await actor('automation-lab~tiktok-trends-scraper', { trendType: 'hashtag', countryCode: 'ID', period: 7, maxResults: 30 })).map((h, i) => ({
   rank: num(h.rank, h.listRank, i + 1), name: str(h.name, h.hashtagName).replace(/^#/, ''), views: num(h.videoViews, h.views), posts: num(h.publishedVideoCount, h.posts),
-  trend: str(h.trendStage, h.trend, h.trendDirection), momentum: num(h.momentumPct), url: str(h.hashtagUrl, h.url) })), []);
+  trend: str(h.trendStage, h.trend, h.trendDirection), momentum: num(h.momentumPct), url: str(h.hashtagUrl, h.url) })).filter(usefulHashtag), []);
 
 // 3 · rangkuman AI (Gemini, opsional)
 let ai = false;
@@ -92,8 +91,10 @@ Data: ${JSON.stringify(brief)}`;
   }
 }
 
-const out = { version: 3, updatedAt: new Date().toISOString(), country: 'ID', ai, source: 'TikTok via Apify' + (ai ? ' + Gemini' : ''), formats, hashtags };
+// tanpa video, data & sampul minggu lalu dibiarkan (GitHub mengirim email gagal)
+if (!formats.length) { console.error('Tidak ada video yang bisa dipakai; data lama dipertahankan.'); process.exit(1); }
+const covers = await saveCovers(formats, new URL('../data/covers/', import.meta.url), COVER_URL);
+const out = { version: 3, updatedAt: new Date().toISOString(), country: 'ID', ai, source: 'TikTok via Apify' + (ai ? ' + Gemini' : ''), formats, hashtags: hashtags.filter(usefulHashtag) };
 await mkdir(new URL('../data/', import.meta.url), { recursive: true });
 await writeFile(OUT, JSON.stringify(out, null, 1));
-console.log(`radar.json v3: ${formats.map((f) => `${f.id} ${f.count} video/${f.tags.length} tren`).join(' · ')} · ${hashtags.length} hashtag · AI: ${ai ? 'ya' : 'tidak'}`);
-if (!formats.length && !hashtags.length) process.exit(1);
+console.log(`radar.json v3: ${formats.map((f) => `${f.id} ${f.count} video/${f.tags.length} tren`).join(' · ')} · ${covers} sampul · ${out.hashtags.length} hashtag · AI: ${ai ? 'ya' : 'tidak'}`);

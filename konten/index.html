@@ -405,7 +405,7 @@ const HOOKS = (x) => [`POV: pertama kali ${x}`, `Ternyata ${x} itu semudah ini`,
 function genHooks() { $('#hooks').innerHTML = HOOKS($('#topic').value.trim() || 'naik motor listrik').map((h) => `<div class="hk"><span>${esc(h)}</span><button data-toast="Hook disimpan ke draf naskah">Pakai</button></div>`).join(''); }
 $('#gen').addEventListener('click', () => { genHooks(); toast('10 hook dibuat · pilih & tulis ulang'); }); genHooks();
 
-/* ---------- radar live v3: apa yang lagi banyak dibuat orang, per format (data/radar.json · Apify + Gemini, tiap Senin 06.00 WIB) ---------- */
+/* ---------- radar live v3: apa yang lagi banyak dibuat orang, per format (data/radar.json · Apify + Gemini, tiap Minggu malam) ---------- */
 const fmtN = (n) => n == null ? '—' : n >= 1e9 ? (n / 1e9).toFixed(1).replace('.', ',') + ' M' : n >= 1e6 ? (n / 1e6).toFixed(1).replace('.', ',') + ' jt' : n >= 1e3 ? Math.round(n / 1e3) + ' rb' : String(n);
 const TREND_ID = { rising: ['naik', 'l'], peaking: ['puncak', 'o'], steady: ['stabil', ''], declining: ['turun', 'gr'] };
 function trendChip(h) {
@@ -430,7 +430,7 @@ function fmtCard(f) {
 function renderLive() {
   const el = $('#live');
   if (!LIVE) { el.innerHTML = `<div class="lh"><b>Tren yang lagi banyak dibuat orang</b><span class="chip">belum ada data</span></div>
-    <div class="lempty">Tiap Senin pukul 06.00 WIB, Radar mengambil video TikTok Indonesia 7 hari terakhir per format (joget, horor, POV, drama, template CapCut, transisi) lewat Apify, lalu mencari hashtag & suara yang dipakai banyak kreator. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
+    <div class="lempty">Tiap Minggu malam, Radar mengambil video TikTok Indonesia 7 hari terakhir per format (joget, horor, POV, drama, template CapCut, transisi) lewat Apify, lalu mencari hashtag & suara yang dipakai banyak kreator. Sementara itu, tren di bawah adalah contoh.</div>`; return; }
   const when = new Date(LIVE.updatedAt).toLocaleString('id-ID', { weekday: 'long', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
   const formats = LIVE.version >= 3 ? LIVE.formats || [] : [], hasAi = !!LIVE.ai;
   let list = formats.slice();
